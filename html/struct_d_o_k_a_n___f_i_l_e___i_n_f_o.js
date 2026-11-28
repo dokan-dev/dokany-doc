@@ -1,5 +1,6 @@
 var struct_d_o_k_a_n___f_i_l_e___i_n_f_o =
 [
+    [ "CaseSensitive", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a9820ea831666cafe2ecabad4159a9de9", null ],
     [ "Context", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd", null ],
     [ "DeletePending", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b", null ],
     [ "DokanContext", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a208f636fe8d4ddd3340e51985a08d564", null ],

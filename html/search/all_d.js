@@ -6,6 +6,7 @@ var searchData=
   ['nocache_3',['Nocache',['../struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#ae714470f93942f19a73f9c15bc031746',1,'DOKAN_FILE_INFO']]],
   ['notify_4',['Dokan Notify',['../group___dokan_notify.html',1,'']]],
   ['notifyhandle_5',['NotifyHandle',['../struct_d_o_k_a_n___i_n_s_t_a_n_c_e.html#ac40c01f02223d35b03420dfe87273766',1,'DOKAN_INSTANCE']]],
-  ['numberofbytestransferred_6',['NumberOfBytesTransferred',['../struct_d_o_k_a_n___i_o___b_a_t_c_h.html#a84e5418b9545cb23f58803e85531d334',1,'DOKAN_IO_BATCH']]],
-  ['numberoflinks_7',['NumberOfLinks',['../struct_f_i_l_e___s_t_a_n_d_a_r_d___i_n_f_o_r_m_a_t_i_o_n.html#a5523b56228e171d7d99beb7b9edb5052',1,'FILE_STANDARD_INFORMATION']]]
+  ['numberofaccessiblelinks_6',['NumberOfAccessibleLinks',['../struct_f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html#a86dab8cb2069fef0b2b8cf88624226f5',1,'FILE_STANDARD_LINK_INFORMATION']]],
+  ['numberofbytestransferred_7',['NumberOfBytesTransferred',['../struct_d_o_k_a_n___i_o___b_a_t_c_h.html#a84e5418b9545cb23f58803e85531d334',1,'DOKAN_IO_BATCH']]],
+  ['numberoflinks_8',['NumberOfLinks',['../struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a57def4a4afa263d0263b38729204f338',1,'DOKAN_FILE_INFORMATION::NumberOfLinks'],['../struct_f_i_l_e___s_t_a_n_d_a_r_d___i_n_f_o_r_m_a_t_i_o_n.html#a5523b56228e171d7d99beb7b9edb5052',1,'FILE_STANDARD_INFORMATION::NumberOfLinks'],['../struct_f_i_l_e___s_t_a_t___i_n_f_o_r_m_a_t_i_o_n.html#abe92690c66605887273d46e2918acf83',1,'FILE_STAT_INFORMATION::NumberOfLinks'],['../struct_f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#a5b9198fb1f7577c85349a515b5da32d0',1,'FILE_STAT_LX_INFORMATION::NumberOfLinks']]]
 ];

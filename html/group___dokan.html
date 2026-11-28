@@ -154,8 +154,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:gae9ed3293f6830c8ace6419082434128a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmount a Dokan device from a driver letter.  <br /></td></tr>
 <tr class="memitem:ga5b47eeb4d113e9981b11e4c22890027f" id="r_ga5b47eeb4d113e9981b11e4c22890027f"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ga5b47eeb4d113e9981b11e4c22890027f">DokanRemoveMountPoint</a> (LPCWSTR MountPoint)</td></tr>
 <tr class="memdesc:ga5b47eeb4d113e9981b11e4c22890027f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmount a Dokan device from a mount point.  <br /></td></tr>
-<tr class="memitem:ga2e8585b8730ee74c0cd0cadf3e8cb01a" id="r_ga2e8585b8730ee74c0cd0cadf3e8cb01a"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ga2e8585b8730ee74c0cd0cadf3e8cb01a">DokanIsNameInExpression</a> (LPCWSTR Expression, LPCWSTR Name, BOOL IgnoreCase)</td></tr>
-<tr class="memdesc:ga2e8585b8730ee74c0cd0cadf3e8cb01a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether Name matches Expression.  <br /></td></tr>
+<tr class="memitem:gaaa153896a267e1347131c3036074786d" id="r_gaaa153896a267e1347131c3036074786d"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#gaaa153896a267e1347131c3036074786d">DokanIsNameInExpression</a> (_In_opt_ LPCWSTR Expression, _In_opt_ LPCWSTR Name, _In_ BOOL IgnoreCase)</td></tr>
+<tr class="memdesc:gaaa153896a267e1347131c3036074786d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether Name matches Expression per [MS-FSA 2.1.4.4].  <br /></td></tr>
 <tr class="memitem:gab90d8e0673436901756384a2ebe8ee18" id="r_gab90d8e0673436901756384a2ebe8ee18"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#gab90d8e0673436901756384a2ebe8ee18">DokanVersion</a> ()</td></tr>
 <tr class="memdesc:gab90d8e0673436901756384a2ebe8ee18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of Dokan. The returned ULONG is the version number without the dots.  <br /></td></tr>
 <tr class="memitem:ga51cbe6e697d53ecb91be1f3780d2bcca" id="r_ga51cbe6e697d53ecb91be1f3780d2bcca"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#ga51cbe6e697d53ecb91be1f3780d2bcca">DokanDriverVersion</a> ()</td></tr>
@@ -169,7 +169,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ga69a6f398c65b17c0ce908aaa23dd817c" id="r_ga69a6f398c65b17c0ce908aaa23dd817c"><td class="memItemLeft">VOID&#160;</td><td class="memItemRight"><a class="el" href="#ga69a6f398c65b17c0ce908aaa23dd817c">DokanReleaseMountPointList</a> (PDOKAN_MOUNT_POINT_INFO list)</td></tr>
 <tr class="memdesc:ga69a6f398c65b17c0ce908aaa23dd817c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release Mount point list resources from <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
 <tr class="memitem:gaf8272128a34921d9514861363f0e22c0" id="r_gaf8272128a34921d9514861363f0e22c0"><td class="memItemLeft">VOID&#160;</td><td class="memItemRight"><a class="el" href="#gaf8272128a34921d9514861363f0e22c0">DokanMapKernelToUserCreateFileFlags</a> (ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions, ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess, DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition)</td></tr>
-<tr class="memdesc:gaf8272128a34921d9514861363f0e22c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa1d34023f9187ed6b62c10003f7b99d5" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters.  <br /></td></tr>
+<tr class="memdesc:gaf8272128a34921d9514861363f0e22c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters.  <br /></td></tr>
 <tr class="memitem:ga1bcba8145ee5205cd41fa5eebdffaa82" id="r_ga1bcba8145ee5205cd41fa5eebdffaa82"><td class="memItemLeft">NTSTATUS&#160;</td><td class="memItemRight"><a class="el" href="#ga1bcba8145ee5205cd41fa5eebdffaa82">DokanNtStatusFromWin32</a> (DWORD Error)</td></tr>
 <tr class="memdesc:ga1bcba8145ee5205cd41fa5eebdffaa82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert WIN32 error to NTSTATUS.  <br /></td></tr>
 </table>
@@ -401,8 +401,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ga2e8585b8730ee74c0cd0cadf3e8cb01a" name="ga2e8585b8730ee74c0cd0cadf3e8cb01a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2e8585b8730ee74c0cd0cadf3e8cb01a">&#9670;&#160;</a></span>DokanIsNameInExpression()</h2>
+<a id="gaaa153896a267e1347131c3036074786d" name="gaaa153896a267e1347131c3036074786d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaaa153896a267e1347131c3036074786d">&#9670;&#160;</a></span>DokanIsNameInExpression()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -410,37 +410,38 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">BOOL DokanIsNameInExpression </td>
           <td>(</td>
-          <td class="paramtype">LPCWSTR</td>          <td class="paramname"><span class="paramname"><em>Expression</em></span>, </td>
+          <td class="paramtype">_In_opt_ LPCWSTR</td>          <td class="paramname"><span class="paramname"><em>Expression</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">LPCWSTR</td>          <td class="paramname"><span class="paramname"><em>Name</em></span>, </td>
+          <td class="paramtype">_In_opt_ LPCWSTR</td>          <td class="paramname"><span class="paramname"><em>Name</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">BOOL</td>          <td class="paramname"><span class="paramname"><em>IgnoreCase</em></span>&#160;)</td>
+          <td class="paramtype">_In_ BOOL</td>          <td class="paramname"><span class="paramname"><em>IgnoreCase</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Checks whether Name matches Expression. </p>
-<p>Behave like <code>FsRtlIsNameInExpression</code> routine from <a href="https://msdn.microsoft.com/en-us/library/ff546850(v=VS.85).aspx">Microsoft</a><br  />
-<code>*</code> (asterisk) Matches zero or more characters.<br  />
-<span class="tt">?</span> (question mark) Matches a single character.<br  />
-<code>DOS_DOT</code> (<code>"</code> quotation mark) Matches either a period or zero characters beyond the name string.<br  />
-<code>DOS_QM</code> (<code>&gt;</code> greater than) Matches any single character or, upon encountering a period or end of name string, advances the expression to the end of the set of contiguous DOS_QMs.<br  />
-<code>DOS_STAR</code> (<code>&lt;</code> less than) Matches zero or more characters until encountering and matching the final <code></code>. in the name.</p>
+<p>Checks whether Name matches Expression per [MS-FSA 2.1.4.4]. </p>
+<p>Matches <em class="arg">Name</em> against <em class="arg">Expression</em> using Windows MS-DOS/NTFS wildcard semantics (similar to <code>FsRtlIsNameInExpression</code>):<br  />
+<code>*</code> (asterisk) Matches zero or more characters (including <code></code>.).<br  />
+<span class="tt">?</span> (question mark) Matches any single character (including <code></code>.).<br  />
+<code>DOS_STAR</code> (<code>&lt;</code> less than) Matches zero or more characters without consuming the final <code></code>. in <em class="arg">Name</em>.<br  />
+<code>DOS_QM</code> (<code>&gt;</code> greater than) Matches any single non-<code></code>. character, or zero characters when positioned at <code></code>. or end of <em class="arg">Name</em>.<br  />
+<code>DOS_DOT</code> (<code>"</code> quotation mark) Matches a literal <code></code>., or zero characters at end of <em class="arg">Name</em>.<br  />
+When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-folded using the OS Unicode case-folding table (<code>RtlUpcaseUnicodeChar</code>).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">Expression</td><td>Expression can contain any of the above characters. </td></tr>
-    <tr><td class="paramname">Name</td><td>Name to check </td></tr>
-    <tr><td class="paramname">IgnoreCase</td><td>Case sensitive or not </td></tr>
+    <tr><td class="paramname">Expression</td><td>Expression that can contain any of the above wildcards. </td></tr>
+    <tr><td class="paramname">Name</td><td>Name to check. </td></tr>
+    <tr><td class="paramname">IgnoreCase</td><td><code>TRUE</code> for case-insensitive matching, <code>FALSE</code> for exact case matching. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>result if name matches the expression </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><code>TRUE</code> if <em class="arg">Name</em> matches <em class="arg">Expression</em>, <code>FALSE</code> otherwise. </dd></dl>
 
 </div>
 </div>
@@ -521,14 +522,14 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa1d34023f9187ed6b62c10003f7b99d5" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters. </p>
+<p>Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters. </p>
 <p>Dokan Kernel forward the DesiredAccess directly from the IRP_MJ_CREATE. This DesiredAccess has been converted from generic rights (user CreateFile request) to standard rights and will be converted back here. <a href="https://msdn.microsoft.com/windows/hardware/drivers/ifs/access-mask">https://msdn.microsoft.com/windows/hardware/drivers/ifs/access-mask</a></p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">DesiredAccess</td><td>DesiredAccess from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa1d34023f9187ed6b62c10003f7b99d5" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>. </td></tr>
-    <tr><td class="paramname">FileAttributes</td><td>FileAttributes from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa1d34023f9187ed6b62c10003f7b99d5" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>. </td></tr>
-    <tr><td class="paramname">CreateOptions</td><td>CreateOptions from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa1d34023f9187ed6b62c10003f7b99d5" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>. </td></tr>
-    <tr><td class="paramname">CreateDisposition</td><td>CreateDisposition from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa1d34023f9187ed6b62c10003f7b99d5" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>. </td></tr>
+    <tr><td class="paramname">DesiredAccess</td><td>DesiredAccess from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>. </td></tr>
+    <tr><td class="paramname">FileAttributes</td><td>FileAttributes from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>. </td></tr>
+    <tr><td class="paramname">CreateOptions</td><td>CreateOptions from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>. </td></tr>
+    <tr><td class="paramname">CreateDisposition</td><td>CreateDisposition from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>. </td></tr>
     <tr><td class="paramname">outDesiredAccess</td><td>New <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> dwDesiredAccess. </td></tr>
     <tr><td class="paramname">outFileAttributesAndFlags</td><td>New <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> dwFlagsAndAttributes. </td></tr>
     <tr><td class="paramname">outCreationDisposition</td><td>New <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> dwCreationDisposition. </td></tr>
@@ -582,7 +583,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Get the handle to Access Token. </p>
-<p>This method needs be called in <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa1d34023f9187ed6b62c10003f7b99d5" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> callback. The caller must call <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/ms724211(v=vs.85).aspx">CloseHandle</a> for the returned handle.</p>
+<p>This method needs be called in <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> callback. The caller must call <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/ms724211(v=vs.85).aspx">CloseHandle</a> for the returned handle.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">DokanFileInfo</td><td><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html" title="DOKAN_FILE_INFO">DOKAN_FILE_INFO</a> of the operation to extend. </td></tr>

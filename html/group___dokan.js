@@ -11,7 +11,7 @@ var group___dokan =
     [ "DokanGetMountPointList", "group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae", null ],
     [ "DokanInit", "group___dokan.html#ga601e46032af44a7053a0ed1cd7a8f910", null ],
     [ "DokanIsFileSystemRunning", "group___dokan.html#ga4de34ef862dd5e58017f93f971e4a45a", null ],
-    [ "DokanIsNameInExpression", "group___dokan.html#ga2e8585b8730ee74c0cd0cadf3e8cb01a", null ],
+    [ "DokanIsNameInExpression", "group___dokan.html#gaaa153896a267e1347131c3036074786d", null ],
     [ "DokanMain", "group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e", null ],
     [ "DokanMapKernelToUserCreateFileFlags", "group___dokan.html#gaf8272128a34921d9514861363f0e22c0", null ],
     [ "DokanNtStatusFromWin32", "group___dokan.html#ga1bcba8145ee5205cd41fa5eebdffaa82", null ],

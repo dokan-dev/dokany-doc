@@ -127,6 +127,10 @@ Data Structures</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dokan mount options used to describe Dokan device behavior.  <a href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PDOKAN_5FFILE_5FINFO" id="r_PDOKAN_5FFILE_5FINFO"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">PDOKAN_FILE_INFO</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dokan file information on the current operation.  <a href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PDOKAN_5FFILE_5FINFORMATION" id="r_PDOKAN_5FFILE_5FINFORMATION"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html">PDOKAN_FILE_INFORMATION</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">NT-native file metadata returned by <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab36255848b5c0ddb503d423b74f0c08e" title="DOKAN_OPERATIONS::GetFileInformation">DOKAN_OPERATIONS::GetFileInformation</a>.  <a href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PDOKAN_5FFIND_5FDATA" id="r_PDOKAN_5FFIND_5FDATA"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html">PDOKAN_FIND_DATA</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">NT-native directory entry passed to <a class="el" href="#a44d41ac68aeb2952b8360cbeda849217" title="PFillFindData">PFillFindData</a> during directory enumeration.  <a href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PDOKAN_5FOPERATIONS" id="r_PDOKAN_5FOPERATIONS"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html">PDOKAN_OPERATIONS</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dokan API callbacks interface.  <a href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
@@ -159,6 +163,9 @@ Macros</h2></td></tr>
 #define&#160;</td><td class="memItemRight"><b>DOKAN_EXCEPTION_INITIALIZATION_FAILED</b>&#160;&#160;&#160;0x0fbadbad</td></tr>
 <tr class="memitem:a1d85f1e14457e1765a27f609239c707e" id="r_a1d85f1e14457e1765a27f609239c707e"><td class="memItemLeft"><a id="a1d85f1e14457e1765a27f609239c707e" name="a1d85f1e14457e1765a27f609239c707e"></a>
 #define&#160;</td><td class="memItemRight"><b>DOKAN_EXCEPTION_SHUTDOWN_FAILED</b>&#160;&#160;&#160;0x0fbadf00</td></tr>
+<tr class="memitem:a8b63d74a624628be52153ee17ed3528d" id="r_a8b63d74a624628be52153ee17ed3528d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8b63d74a624628be52153ee17ed3528d">DOKAN_ALLOCATION_SIZE_ZERO</a>&#160;&#160;&#160;(-(LONGLONG)1)</td></tr>
+<tr class="memitem:ga0640a22207db87d770e79cdb651e796d" id="r_ga0640a22207db87d770e79cdb651e796d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___f_i_n_d.html#ga0640a22207db87d770e79cdb651e796d">DOKAN_FIND_RESTART_SCAN</a>&#160;&#160;&#160;0x00000001</td></tr>
+<tr class="memitem:gaa48004c1035809a0f6a41f3ce20f6245" id="r_gaa48004c1035809a0f6a41f3ce20f6245"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___f_i_n_d.html#gaa48004c1035809a0f6a41f3ce20f6245">DOKAN_FIND_SINGLE_ENTRY</a>&#160;&#160;&#160;0x00000002</td></tr>
 <tr class="memitem:gacf7f86a6eaf5fe282d7a119344feb895" id="r_gacf7f86a6eaf5fe282d7a119344feb895"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___dokan_main_result.html#gacf7f86a6eaf5fe282d7a119344feb895">DOKAN_SUCCESS</a>&#160;&#160;&#160;0</td></tr>
 <tr class="memitem:ga39e6334f1cca7437400660e123c7d98f" id="r_ga39e6334f1cca7437400660e123c7d98f"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___dokan_main_result.html#ga39e6334f1cca7437400660e123c7d98f">DOKAN_ERROR</a>&#160;&#160;&#160;-1</td></tr>
 <tr class="memitem:gaedf29630c5e86f527d04b1359920ae2d" id="r_gaedf29630c5e86f527d04b1359920ae2d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___dokan_main_result.html#gaedf29630c5e86f527d04b1359920ae2d">DOKAN_DRIVE_LETTER_ERROR</a>&#160;&#160;&#160;-2</td></tr>
@@ -174,10 +181,10 @@ Typedefs</h2></td></tr>
 typedef VOID *&#160;</td><td class="memItemRight"><b>DOKAN_HANDLE</b></td></tr>
 <tr class="memitem:a9fa8652bd65f8e2bf0f4fd046daa2ffb" id="r_a9fa8652bd65f8e2bf0f4fd046daa2ffb"><td class="memItemLeft"><a id="a9fa8652bd65f8e2bf0f4fd046daa2ffb" name="a9fa8652bd65f8e2bf0f4fd046daa2ffb"></a>
 typedef VOID **&#160;</td><td class="memItemRight"><b>PDOKAN_HANDLE</b></td></tr>
-<tr class="memitem:ac4cbd4a8c5a57ead61c1bbe25abe2213" id="r_ac4cbd4a8c5a57ead61c1bbe25abe2213"><td class="memItemLeft">typedef int(WINAPI *)&#160;</td><td class="memItemRight"><a class="el" href="#ac4cbd4a8c5a57ead61c1bbe25abe2213">PFillFindData</a>(PWIN32_FIND_DATAW, PDOKAN_FILE_INFO)</td></tr>
-<tr class="memdesc:ac4cbd4a8c5a57ead61c1bbe25abe2213"><td class="mdescLeft">&#160;</td><td class="mdescRight">FillFindData Used to add an entry in FindFiles operation.  <br /></td></tr>
-<tr class="memitem:a18b63b19c1e62b204a62c2f5ba1a9d36" id="r_a18b63b19c1e62b204a62c2f5ba1a9d36"><td class="memItemLeft">typedef BOOL(WINAPI *)&#160;</td><td class="memItemRight"><a class="el" href="#a18b63b19c1e62b204a62c2f5ba1a9d36">PFillFindStreamData</a>(PWIN32_FIND_STREAM_DATA, PVOID)</td></tr>
-<tr class="memdesc:a18b63b19c1e62b204a62c2f5ba1a9d36"><td class="mdescLeft">&#160;</td><td class="mdescRight">FillFindStreamData Used to add an entry in FindStreams.  <br /></td></tr>
+<tr class="memitem:a44d41ac68aeb2952b8360cbeda849217" id="r_a44d41ac68aeb2952b8360cbeda849217"><td class="memItemLeft">typedef int(WINAPI *)&#160;</td><td class="memItemRight"><a class="el" href="#a44d41ac68aeb2952b8360cbeda849217">PFillFindData</a>(_In_ const <a class="el" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html">DOKAN_FIND_DATA</a> *FindData, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a44d41ac68aeb2952b8360cbeda849217"><td class="mdescLeft">&#160;</td><td class="mdescRight">FillFindData Used to add an entry in FindFiles / FindFilesWithPattern operations.  <br /></td></tr>
+<tr class="memitem:a94f0efbe335c0cd9dce15218d358a7f6" id="r_a94f0efbe335c0cd9dce15218d358a7f6"><td class="memItemLeft">typedef BOOL(WINAPI *)&#160;</td><td class="memItemRight"><a class="el" href="#a94f0efbe335c0cd9dce15218d358a7f6">PFillFindStreamData</a>(_In_ PWIN32_FIND_STREAM_DATA FindStreamData, _In_ PVOID FindStreamContext)</td></tr>
+<tr class="memdesc:a94f0efbe335c0cd9dce15218d358a7f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">FillFindStreamData Used to add an entry in FindStreams.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -203,8 +210,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:gae9ed3293f6830c8ace6419082434128a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmount a Dokan device from a driver letter.  <br /></td></tr>
 <tr class="memitem:ga5b47eeb4d113e9981b11e4c22890027f" id="r_ga5b47eeb4d113e9981b11e4c22890027f"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga5b47eeb4d113e9981b11e4c22890027f">DokanRemoveMountPoint</a> (LPCWSTR MountPoint)</td></tr>
 <tr class="memdesc:ga5b47eeb4d113e9981b11e4c22890027f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmount a Dokan device from a mount point.  <br /></td></tr>
-<tr class="memitem:ga2e8585b8730ee74c0cd0cadf3e8cb01a" id="r_ga2e8585b8730ee74c0cd0cadf3e8cb01a"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga2e8585b8730ee74c0cd0cadf3e8cb01a">DokanIsNameInExpression</a> (LPCWSTR Expression, LPCWSTR Name, BOOL IgnoreCase)</td></tr>
-<tr class="memdesc:ga2e8585b8730ee74c0cd0cadf3e8cb01a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether Name matches Expression.  <br /></td></tr>
+<tr class="memitem:gaaa153896a267e1347131c3036074786d" id="r_gaaa153896a267e1347131c3036074786d"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gaaa153896a267e1347131c3036074786d">DokanIsNameInExpression</a> (_In_opt_ LPCWSTR Expression, _In_opt_ LPCWSTR Name, _In_ BOOL IgnoreCase)</td></tr>
+<tr class="memdesc:gaaa153896a267e1347131c3036074786d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether Name matches Expression per [MS-FSA 2.1.4.4].  <br /></td></tr>
 <tr class="memitem:gab90d8e0673436901756384a2ebe8ee18" id="r_gab90d8e0673436901756384a2ebe8ee18"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gab90d8e0673436901756384a2ebe8ee18">DokanVersion</a> ()</td></tr>
 <tr class="memdesc:gab90d8e0673436901756384a2ebe8ee18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of Dokan. The returned ULONG is the version number without the dots.  <br /></td></tr>
 <tr class="memitem:ga51cbe6e697d53ecb91be1f3780d2bcca" id="r_ga51cbe6e697d53ecb91be1f3780d2bcca"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga51cbe6e697d53ecb91be1f3780d2bcca">DokanDriverVersion</a> ()</td></tr>
@@ -218,7 +225,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ga69a6f398c65b17c0ce908aaa23dd817c" id="r_ga69a6f398c65b17c0ce908aaa23dd817c"><td class="memItemLeft">VOID&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga69a6f398c65b17c0ce908aaa23dd817c">DokanReleaseMountPointList</a> (PDOKAN_MOUNT_POINT_INFO list)</td></tr>
 <tr class="memdesc:ga69a6f398c65b17c0ce908aaa23dd817c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release Mount point list resources from <a class="el" href="group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
 <tr class="memitem:gaf8272128a34921d9514861363f0e22c0" id="r_gaf8272128a34921d9514861363f0e22c0"><td class="memItemLeft">VOID&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gaf8272128a34921d9514861363f0e22c0">DokanMapKernelToUserCreateFileFlags</a> (ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions, ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess, DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition)</td></tr>
-<tr class="memdesc:gaf8272128a34921d9514861363f0e22c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa1d34023f9187ed6b62c10003f7b99d5" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters.  <br /></td></tr>
+<tr class="memdesc:gaf8272128a34921d9514861363f0e22c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters.  <br /></td></tr>
 <tr class="memitem:ga33176681a9f256fb83ad34fbac3f84d1" id="r_ga33176681a9f256fb83ad34fbac3f84d1"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="group___dokan_notify.html#ga33176681a9f256fb83ad34fbac3f84d1">DokanNotifyCreate</a> (_In_ DOKAN_HANDLE DokanInstance, _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory)</td></tr>
 <tr class="memdesc:ga33176681a9f256fb83ad34fbac3f84d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Notify dokan that a file or a directory has been created.  <br /></td></tr>
 <tr class="memitem:gaddbde25ed28d3a74dbb12695079f415a" id="r_gaddbde25ed28d3a74dbb12695079f415a"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="group___dokan_notify.html#gaddbde25ed28d3a74dbb12695079f415a">DokanNotifyDelete</a> (_In_ DOKAN_HANDLE DokanInstance, _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory)</td></tr>
@@ -233,6 +240,22 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga1bcba8145ee5205cd41fa5eebdffaa82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert WIN32 error to NTSTATUS.  <br /></td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
+<a id="a8b63d74a624628be52153ee17ed3528d" name="a8b63d74a624628be52153ee17ed3528d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b63d74a624628be52153ee17ed3528d">&#9670;&#160;</a></span>DOKAN_ALLOCATION_SIZE_ZERO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_ALLOCATION_SIZE_ZERO&#160;&#160;&#160;(-(LONGLONG)1)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Explicit zero-on-disk AllocationSize sentinel. When AllocationSize is 0 (or any negative value other than DOKAN_ALLOCATION_SIZE_ZERO) and EndOfFile &gt; 0, Dokan auto-computes a cluster-aligned AllocationSize from EndOfFile (making ZeroMemory-initialized structs safe by default). Set AllocationSize.QuadPart to DOKAN_ALLOCATION_SIZE_ZERO to report a literal 0-byte AllocationSize on a non-empty file (for example, cloud placeholders or sparse files).</p>
+<p>Note: the current <code>dokan3.sys</code> driver copies reported <code>AllocationSize</code> directly into <code>AdvancedFCBHeader.AllocationSize</code> (<code>sys/fileinfo.c</code>), which can affect kernel oplock, byte-range lock, and truncation header checks when <code>AllocationSize</code> &lt; <code>EndOfFile</code> until a future <code>dokan3.sys</code> update clamps the FCB header to <code>max(reported, RoundUp(FileSize))</code>. </p>
+
+</div>
+</div>
 <a id="abe5cd57775c2937fd7f40ca43a48779f" name="abe5cd57775c2937fd7f40ca43a48779f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abe5cd57775c2937fd7f40ca43a48779f">&#9670;&#160;</a></span>DOKAN_CALLBACK</h2>
 
@@ -279,37 +302,51 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
-<a id="ac4cbd4a8c5a57ead61c1bbe25abe2213" name="ac4cbd4a8c5a57ead61c1bbe25abe2213"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac4cbd4a8c5a57ead61c1bbe25abe2213">&#9670;&#160;</a></span>PFillFindData</h2>
+<a id="a44d41ac68aeb2952b8360cbeda849217" name="a44d41ac68aeb2952b8360cbeda849217"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44d41ac68aeb2952b8360cbeda849217">&#9670;&#160;</a></span>PFillFindData</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef int(WINAPI *) PFillFindData(PWIN32_FIND_DATAW, PDOKAN_FILE_INFO)</td>
+          <td class="memname">typedef int(WINAPI *) PFillFindData(_In_ const <a class="el" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html">DOKAN_FIND_DATA</a> *FindData, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>FillFindData Used to add an entry in FindFiles operation. </p>
-<dl class="section return"><dt>Returns</dt><dd>1 if buffer is full, otherwise 0 (currently it never returns 1) </dd></dl>
+<p>FillFindData Used to add an entry in FindFiles / FindFilesWithPattern operations. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FindData</td><td>Directory entry metadata to append. </td></tr>
+    <tr><td class="paramname">DokanFileInfo</td><td>Information about the directory handle being enumerated. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>1 if memory allocation failed, otherwise 0. </dd></dl>
 
 </div>
 </div>
-<a id="a18b63b19c1e62b204a62c2f5ba1a9d36" name="a18b63b19c1e62b204a62c2f5ba1a9d36"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a18b63b19c1e62b204a62c2f5ba1a9d36">&#9670;&#160;</a></span>PFillFindStreamData</h2>
+<a id="a94f0efbe335c0cd9dce15218d358a7f6" name="a94f0efbe335c0cd9dce15218d358a7f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94f0efbe335c0cd9dce15218d358a7f6">&#9670;&#160;</a></span>PFillFindStreamData</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef BOOL(WINAPI *) PFillFindStreamData(PWIN32_FIND_STREAM_DATA, PVOID)</td>
+          <td class="memname">typedef BOOL(WINAPI *) PFillFindStreamData(_In_ PWIN32_FIND_STREAM_DATA FindStreamData, _In_ PVOID FindStreamContext)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>FillFindStreamData Used to add an entry in FindStreams. </p>
-<dl class="section return"><dt>Returns</dt><dd>FALSE if the buffer is full, otherwise TRUE </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FindStreamData</td><td>Stream metadata entry to append. </td></tr>
+    <tr><td class="paramname">FindStreamContext</td><td>Opaque context passed to <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a1285df5fedda2272b9707b833ebf9b1c" title="DOKAN_OPERATIONS::FindStreams">DOKAN_OPERATIONS::FindStreams</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>FALSE if the buffer is full, otherwise TRUE. </dd></dl>
 
 </div>
 </div>

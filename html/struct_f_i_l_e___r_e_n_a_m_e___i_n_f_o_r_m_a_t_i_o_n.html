@@ -120,16 +120,21 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_f_i_l_e
 
 <p><code>#include &lt;<a class="el" href="fileinfo_8h_source.html">fileinfo.h</a>&gt;</code></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Data Structures</h2></td></tr>
+<tr class="memitem:_5Bunion_5D_2E_5F_5Funnamed0_5F_5F" id="r__5Bunion_5D_2E_5F_5Funnamed0_5F_5F"><td class="memItemLeft">union &#160;</td><td class="memItemRight"><a class="el" href="union_f_i_l_e___r_e_n_a_m_e___i_n_f_o_r_m_a_t_i_o_n_1_1_0funion_0e_8____unnamed0____.html">[union].__unnamed0__</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
-<tr class="memitem:ac81fd5664d2186f2a7b8dbc56b7db817" id="r_ac81fd5664d2186f2a7b8dbc56b7db817"><td class="memItemLeft">BOOLEAN&#160;</td><td class="memItemRight"><a class="el" href="#ac81fd5664d2186f2a7b8dbc56b7db817">ReplaceIfExists</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft"><a id="ac8f91779d1fb676044e267795a2b571b" name="ac8f91779d1fb676044e267795a2b571b"></a>
+<a class="el" href="union_f_i_l_e___r_e_n_a_m_e___i_n_f_o_r_m_a_t_i_o_n_1_1_0funion_0e_8____unnamed0____.html">union </a>&#160;</td><td class="memItemRight"></td></tr>
 <tr class="memitem:a371cd89db86ee741ec233bac72747efc" id="r_a371cd89db86ee741ec233bac72747efc"><td class="memItemLeft">HANDLE&#160;</td><td class="memItemRight"><a class="el" href="#a371cd89db86ee741ec233bac72747efc">RootDirectory</a></td></tr>
 <tr class="memitem:aa767817985227581d6af7ba09da3b39c" id="r_aa767817985227581d6af7ba09da3b39c"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#aa767817985227581d6af7ba09da3b39c">FileNameLength</a></td></tr>
 <tr class="memitem:ae05874ab867343b793127b9c6cdec309" id="r_ae05874ab867343b793127b9c6cdec309"><td class="memItemLeft">WCHAR&#160;</td><td class="memItemRight"><a class="el" href="#ae05874ab867343b793127b9c6cdec309">FileName</a> [1]</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Used to rename a file. </p>
-<p>The struct is requested during IRP_MJ_SET_INFORMATION with query FileRenameInformation </p>
+<p>The struct is requested during IRP_MJ_SET_INFORMATION with query FileRenameInformation or FileRenameInformationEx </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
 <a id="ae05874ab867343b793127b9c6cdec309" name="ae05874ab867343b793127b9c6cdec309"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae05874ab867343b793127b9c6cdec309">&#9670;&#160;</a></span>FileName</h2>
@@ -158,21 +163,6 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Length, in bytes, of the new name for the file. </p>
-
-</div>
-</div>
-<a id="ac81fd5664d2186f2a7b8dbc56b7db817" name="ac81fd5664d2186f2a7b8dbc56b7db817"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac81fd5664d2186f2a7b8dbc56b7db817">&#9670;&#160;</a></span>ReplaceIfExists</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">BOOLEAN PFILE_RENAME_INFORMATION::ReplaceIfExists</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Set to TRUE to specify that if a file with the given name already exists, it should be replaced with the given file. Set to FALSE if the rename operation should fail if a file with the given name already exists. </p>
 
 </div>
 </div>

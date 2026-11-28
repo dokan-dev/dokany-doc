@@ -122,78 +122,76 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
-<tr class="memitem:aa1d34023f9187ed6b62c10003f7b99d5" id="r_aa1d34023f9187ed6b62c10003f7b99d5"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#aa1d34023f9187ed6b62c10003f7b99d5">ZwCreateFile</a> (LPCWSTR FileName, PDOKAN_IO_SECURITY_CONTEXT SecurityContext, ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG ShareAccess, ULONG CreateDisposition, ULONG CreateOptions, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:aa1d34023f9187ed6b62c10003f7b99d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">CreateFile Dokan API callback.  <br /></td></tr>
-<tr class="memitem:ac083a7245aea5ac05b46f095928eac9c" id="r_ac083a7245aea5ac05b46f095928eac9c"><td class="memItemLeft">void(*)&#160;</td><td class="memItemRight"><a class="el" href="#ac083a7245aea5ac05b46f095928eac9c">Cleanup</a> (LPCWSTR FileName, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:ac083a7245aea5ac05b46f095928eac9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cleanup Dokan API callback.  <br /></td></tr>
-<tr class="memitem:a7a8c752909072600148139849cf1f746" id="r_a7a8c752909072600148139849cf1f746"><td class="memItemLeft">void(*)&#160;</td><td class="memItemRight"><a class="el" href="#a7a8c752909072600148139849cf1f746">CloseFile</a> (LPCWSTR FileName, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:a7a8c752909072600148139849cf1f746"><td class="mdescLeft">&#160;</td><td class="mdescRight">CloseFile Dokan API callback.  <br /></td></tr>
-<tr class="memitem:a395ea30a11214edd113b3cd55b5759cd" id="r_a395ea30a11214edd113b3cd55b5759cd"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a395ea30a11214edd113b3cd55b5759cd">ReadFile</a> (LPCWSTR FileName, LPVOID Buffer, DWORD BufferLength, LPDWORD ReadLength, LONGLONG Offset, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:a395ea30a11214edd113b3cd55b5759cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">ReadFile Dokan API callback.  <br /></td></tr>
-<tr class="memitem:a2ee913b25034827f6b35c43a1225666c" id="r_a2ee913b25034827f6b35c43a1225666c"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a2ee913b25034827f6b35c43a1225666c">WriteFile</a> (LPCWSTR FileName, LPCVOID Buffer, DWORD NumberOfBytesToWrite, LPDWORD NumberOfBytesWritten, LONGLONG Offset, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:a2ee913b25034827f6b35c43a1225666c"><td class="mdescLeft">&#160;</td><td class="mdescRight">WriteFile Dokan API callback.  <br /></td></tr>
-<tr class="memitem:aa7c547a9716eaea111cf678dc6c274c5" id="r_aa7c547a9716eaea111cf678dc6c274c5"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#aa7c547a9716eaea111cf678dc6c274c5">FlushFileBuffers</a> (LPCWSTR FileName, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:aa7c547a9716eaea111cf678dc6c274c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">FlushFileBuffers Dokan API callback.  <br /></td></tr>
-<tr class="memitem:af06c8ed5752d74b620499fa439f8c094" id="r_af06c8ed5752d74b620499fa439f8c094"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#af06c8ed5752d74b620499fa439f8c094">GetFileInformation</a> (LPCWSTR FileName, LPBY_HANDLE_FILE_INFORMATION Buffer, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:af06c8ed5752d74b620499fa439f8c094"><td class="mdescLeft">&#160;</td><td class="mdescRight">GetFileInformation Dokan API callback.  <br /></td></tr>
-<tr class="memitem:ae7424ea30de7816a86d1411b686b550b" id="r_ae7424ea30de7816a86d1411b686b550b"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ae7424ea30de7816a86d1411b686b550b">FindFiles</a> (LPCWSTR FileName, <a class="el" href="dokan_8h.html#ac4cbd4a8c5a57ead61c1bbe25abe2213">PFillFindData</a> FillFindData, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:ae7424ea30de7816a86d1411b686b550b"><td class="mdescLeft">&#160;</td><td class="mdescRight">FindFiles Dokan API callback.  <br /></td></tr>
-<tr class="memitem:a06f2c18d8c0e083e629d0133f4ded84d" id="r_a06f2c18d8c0e083e629d0133f4ded84d"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a06f2c18d8c0e083e629d0133f4ded84d">FindFilesWithPattern</a> (LPCWSTR PathName, LPCWSTR SearchPattern, <a class="el" href="dokan_8h.html#ac4cbd4a8c5a57ead61c1bbe25abe2213">PFillFindData</a> FillFindData, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:a06f2c18d8c0e083e629d0133f4ded84d"><td class="mdescLeft">&#160;</td><td class="mdescRight">FindFilesWithPattern Dokan API callback.  <br /></td></tr>
-<tr class="memitem:a393752dca2136a99034a0d6ad0205b22" id="r_a393752dca2136a99034a0d6ad0205b22"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a393752dca2136a99034a0d6ad0205b22">SetFileAttributes</a> (LPCWSTR FileName, DWORD FileAttributes, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:a393752dca2136a99034a0d6ad0205b22"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetFileAttributes Dokan API callback.  <br /></td></tr>
-<tr class="memitem:ae373e5369085317204389c7aaaf6edb8" id="r_ae373e5369085317204389c7aaaf6edb8"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ae373e5369085317204389c7aaaf6edb8">SetFileTime</a> (LPCWSTR FileName, CONST FILETIME *CreationTime, CONST FILETIME *LastAccessTime, CONST FILETIME *LastWriteTime, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:ae373e5369085317204389c7aaaf6edb8"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetFileTime Dokan API callback.  <br /></td></tr>
-<tr class="memitem:a6637d01503c215e319afbc269ac8cb79" id="r_a6637d01503c215e319afbc269ac8cb79"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a6637d01503c215e319afbc269ac8cb79">DeleteFile</a> (LPCWSTR FileName, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:a6637d01503c215e319afbc269ac8cb79"><td class="mdescLeft">&#160;</td><td class="mdescRight">DeleteFile Dokan API callback.  <br /></td></tr>
-<tr class="memitem:aead58f066a6aaed6dc649b663c70c83e" id="r_aead58f066a6aaed6dc649b663c70c83e"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#aead58f066a6aaed6dc649b663c70c83e">DeleteDirectory</a> (LPCWSTR FileName, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:aead58f066a6aaed6dc649b663c70c83e"><td class="mdescLeft">&#160;</td><td class="mdescRight">DeleteDirectory Dokan API callback.  <br /></td></tr>
-<tr class="memitem:a0989285967183b17042aa02b20d83254" id="r_a0989285967183b17042aa02b20d83254"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a0989285967183b17042aa02b20d83254">MoveFile</a> (LPCWSTR FileName, LPCWSTR NewFileName, BOOL ReplaceIfExisting, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:a0989285967183b17042aa02b20d83254"><td class="mdescLeft">&#160;</td><td class="mdescRight">MoveFile Dokan API callback.  <br /></td></tr>
-<tr class="memitem:a757fbbc2fe4f96a2cf26a53ec5118e03" id="r_a757fbbc2fe4f96a2cf26a53ec5118e03"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a757fbbc2fe4f96a2cf26a53ec5118e03">SetEndOfFile</a> (LPCWSTR FileName, LONGLONG ByteOffset, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:a757fbbc2fe4f96a2cf26a53ec5118e03"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetEndOfFile Dokan API callback.  <br /></td></tr>
-<tr class="memitem:abeebaa9c90c0fdf635a87e841831bef9" id="r_abeebaa9c90c0fdf635a87e841831bef9"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#abeebaa9c90c0fdf635a87e841831bef9">SetAllocationSize</a> (LPCWSTR FileName, LONGLONG AllocSize, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:abeebaa9c90c0fdf635a87e841831bef9"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetAllocationSize Dokan API callback.  <br /></td></tr>
-<tr class="memitem:aeb1651667cadf8068ca802236b2978ec" id="r_aeb1651667cadf8068ca802236b2978ec"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#aeb1651667cadf8068ca802236b2978ec">LockFile</a> (LPCWSTR FileName, LONGLONG ByteOffset, LONGLONG Length, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:aeb1651667cadf8068ca802236b2978ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">LockFile Dokan API callback.  <br /></td></tr>
-<tr class="memitem:ab181becb6f42bdbd65dabd7ad0152bd7" id="r_ab181becb6f42bdbd65dabd7ad0152bd7"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ab181becb6f42bdbd65dabd7ad0152bd7">UnlockFile</a> (LPCWSTR FileName, LONGLONG ByteOffset, LONGLONG Length, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:ab181becb6f42bdbd65dabd7ad0152bd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">UnlockFile Dokan API callback.  <br /></td></tr>
-<tr class="memitem:ae326255ebe49db70b3cd545542500b07" id="r_ae326255ebe49db70b3cd545542500b07"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ae326255ebe49db70b3cd545542500b07">GetDiskFreeSpace</a> (PULONGLONG FreeBytesAvailable, PULONGLONG TotalNumberOfBytes, PULONGLONG TotalNumberOfFreeBytes, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:ae326255ebe49db70b3cd545542500b07"><td class="mdescLeft">&#160;</td><td class="mdescRight">GetDiskFreeSpace Dokan API callback.  <br /></td></tr>
-<tr class="memitem:acac43235fdff65ffd16493c128b8153b" id="r_acac43235fdff65ffd16493c128b8153b"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#acac43235fdff65ffd16493c128b8153b">GetVolumeInformation</a> (LPWSTR VolumeNameBuffer, DWORD VolumeNameSize, LPDWORD VolumeSerialNumber, LPDWORD MaximumComponentLength, LPDWORD FileSystemFlags, LPWSTR FileSystemNameBuffer, DWORD FileSystemNameSize, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:acac43235fdff65ffd16493c128b8153b"><td class="mdescLeft">&#160;</td><td class="mdescRight">GetVolumeInformation Dokan API callback.  <br /></td></tr>
-<tr class="memitem:ae68fe49e7cb2cbde7aadc783fffa1307" id="r_ae68fe49e7cb2cbde7aadc783fffa1307"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ae68fe49e7cb2cbde7aadc783fffa1307">Mounted</a> (LPCWSTR MountPoint, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:ae68fe49e7cb2cbde7aadc783fffa1307"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mounted Dokan API callback.  <br /></td></tr>
-<tr class="memitem:ab150ca81060acffe6e5d0b87c9a9b90d" id="r_ab150ca81060acffe6e5d0b87c9a9b90d"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ab150ca81060acffe6e5d0b87c9a9b90d">Unmounted</a> (PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:ab150ca81060acffe6e5d0b87c9a9b90d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmounted Dokan API callback.  <br /></td></tr>
-<tr class="memitem:affd9645447dde8ff268ac7e0a7e3945a" id="r_affd9645447dde8ff268ac7e0a7e3945a"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#affd9645447dde8ff268ac7e0a7e3945a">GetFileSecurity</a> (LPCWSTR FileName, PSECURITY_INFORMATION SecurityInformation, PSECURITY_DESCRIPTOR SecurityDescriptor, ULONG BufferLength, PULONG LengthNeeded, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:affd9645447dde8ff268ac7e0a7e3945a"><td class="mdescLeft">&#160;</td><td class="mdescRight">GetFileSecurity Dokan API callback.  <br /></td></tr>
-<tr class="memitem:aaf96e8ff23df78ffe7b21e987bc7df1c" id="r_aaf96e8ff23df78ffe7b21e987bc7df1c"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#aaf96e8ff23df78ffe7b21e987bc7df1c">SetFileSecurity</a> (LPCWSTR FileName, PSECURITY_INFORMATION SecurityInformation, PSECURITY_DESCRIPTOR SecurityDescriptor, ULONG BufferLength, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:aaf96e8ff23df78ffe7b21e987bc7df1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetFileSecurity Dokan API callback.  <br /></td></tr>
-<tr class="memitem:ad477b6a763be8e0303b7d735563bba67" id="r_ad477b6a763be8e0303b7d735563bba67"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ad477b6a763be8e0303b7d735563bba67">FindStreams</a> (LPCWSTR FileName, <a class="el" href="dokan_8h.html#a18b63b19c1e62b204a62c2f5ba1a9d36">PFillFindStreamData</a> FillFindStreamData, PVOID FindStreamContext, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:ad477b6a763be8e0303b7d735563bba67"><td class="mdescLeft">&#160;</td><td class="mdescRight">FindStreams Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a2aee5e6875191c19018262cde2cc33f9" id="r_a2aee5e6875191c19018262cde2cc33f9"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a2aee5e6875191c19018262cde2cc33f9">ZwCreateFile</a> (_In_ LPCWSTR FileName, _In_ PDOKAN_IO_SECURITY_CONTEXT SecurityContext, _In_ ACCESS_MASK DesiredAccess, _In_ ULONG FileAttributes, _In_ ULONG ShareAccess, _In_ ULONG CreateDisposition, _In_ ULONG CreateOptions, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a2aee5e6875191c19018262cde2cc33f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">CreateFile Dokan API callback.  <br /></td></tr>
+<tr class="memitem:ab5751508119f873b5af476ac9ec505a9" id="r_ab5751508119f873b5af476ac9ec505a9"><td class="memItemLeft">void(*)&#160;</td><td class="memItemRight"><a class="el" href="#ab5751508119f873b5af476ac9ec505a9">Cleanup</a> (_In_ LPCWSTR FileName, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:ab5751508119f873b5af476ac9ec505a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cleanup Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a9313cca13b822f9593d0637c619d1526" id="r_a9313cca13b822f9593d0637c619d1526"><td class="memItemLeft">void(*)&#160;</td><td class="memItemRight"><a class="el" href="#a9313cca13b822f9593d0637c619d1526">CloseFile</a> (_In_ LPCWSTR FileName, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a9313cca13b822f9593d0637c619d1526"><td class="mdescLeft">&#160;</td><td class="mdescRight">CloseFile Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a88a8f7b7c69a7ae37cf8cd2f6f8f1950" id="r_a88a8f7b7c69a7ae37cf8cd2f6f8f1950"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a88a8f7b7c69a7ae37cf8cd2f6f8f1950">ReadFile</a> (_In_ LPCWSTR FileName, _Out_ LPVOID Buffer, _In_ DWORD BufferLength, _Out_ LPDWORD ReadLength, _In_ LONGLONG Offset, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a88a8f7b7c69a7ae37cf8cd2f6f8f1950"><td class="mdescLeft">&#160;</td><td class="mdescRight">ReadFile Dokan API callback.  <br /></td></tr>
+<tr class="memitem:ae1fd9222427e86f97b906bcf2350f264" id="r_ae1fd9222427e86f97b906bcf2350f264"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ae1fd9222427e86f97b906bcf2350f264">WriteFile</a> (_In_ LPCWSTR FileName, _In_ LPCVOID Buffer, _In_ DWORD NumberOfBytesToWrite, _Out_ LPDWORD NumberOfBytesWritten, _In_ LONGLONG Offset, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:ae1fd9222427e86f97b906bcf2350f264"><td class="mdescLeft">&#160;</td><td class="mdescRight">WriteFile Dokan API callback.  <br /></td></tr>
+<tr class="memitem:ac98e75bf96d97ff99b54314892b891f4" id="r_ac98e75bf96d97ff99b54314892b891f4"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ac98e75bf96d97ff99b54314892b891f4">FlushFileBuffers</a> (_In_ LPCWSTR FileName, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:ac98e75bf96d97ff99b54314892b891f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">FlushFileBuffers Dokan API callback.  <br /></td></tr>
+<tr class="memitem:ab36255848b5c0ddb503d423b74f0c08e" id="r_ab36255848b5c0ddb503d423b74f0c08e"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ab36255848b5c0ddb503d423b74f0c08e">GetFileInformation</a> (_In_ LPCWSTR FileName, _Out_ PDOKAN_FILE_INFORMATION Buffer, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:ab36255848b5c0ddb503d423b74f0c08e"><td class="mdescLeft">&#160;</td><td class="mdescRight">GetFileInformation Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a73507286df172c7cd1d494919ddcdc97" id="r_a73507286df172c7cd1d494919ddcdc97"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a73507286df172c7cd1d494919ddcdc97">FindFiles</a> (_In_ LPCWSTR FileName, _In_ <a class="el" href="dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217">PFillFindData</a> FillFindData, _In_ ULONG FindFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a73507286df172c7cd1d494919ddcdc97"><td class="mdescLeft">&#160;</td><td class="mdescRight">FindFiles Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a5b1745eaad0ad5e28a3ed6befaa4dbce" id="r_a5b1745eaad0ad5e28a3ed6befaa4dbce"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a5b1745eaad0ad5e28a3ed6befaa4dbce">FindFilesWithPattern</a> (_In_ LPCWSTR PathName, _In_ LPCWSTR SearchPattern, _In_ <a class="el" href="dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217">PFillFindData</a> FillFindData, _In_ ULONG FindFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a5b1745eaad0ad5e28a3ed6befaa4dbce"><td class="mdescLeft">&#160;</td><td class="mdescRight">FindFilesWithPattern Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a85d8432e5e702bca2a347eebe2f2eb02" id="r_a85d8432e5e702bca2a347eebe2f2eb02"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a85d8432e5e702bca2a347eebe2f2eb02">SetFileBasicInformation</a> (_In_ LPCWSTR FileName, _In_ const <a class="el" href="struct_f_i_l_e___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html">FILE_BASIC_INFORMATION</a> *BasicInfo, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a85d8432e5e702bca2a347eebe2f2eb02"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetFileBasicInformation Dokan API callback.  <br /></td></tr>
+<tr class="memitem:abf48f216beedfa4aef92563ccec636d4" id="r_abf48f216beedfa4aef92563ccec636d4"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#abf48f216beedfa4aef92563ccec636d4">SetFileDisposition</a> (_In_ LPCWSTR FileName, _In_ ULONG DispositionFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:abf48f216beedfa4aef92563ccec636d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetFileDisposition Dokan API callback.  <br /></td></tr>
+<tr class="memitem:af7f626f1675ef457ce101dd936a1318e" id="r_af7f626f1675ef457ce101dd936a1318e"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#af7f626f1675ef457ce101dd936a1318e">MoveFile</a> (_In_ LPCWSTR FileName, _In_ LPCWSTR NewFileName, _In_ ULONG RenameFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:af7f626f1675ef457ce101dd936a1318e"><td class="mdescLeft">&#160;</td><td class="mdescRight">MoveFile Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a64693bec4a74c41b9b2a2a7d0d48dbbb" id="r_a64693bec4a74c41b9b2a2a7d0d48dbbb"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a64693bec4a74c41b9b2a2a7d0d48dbbb">SetEndOfFile</a> (_In_ LPCWSTR FileName, _In_ LONGLONG ByteOffset, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a64693bec4a74c41b9b2a2a7d0d48dbbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetEndOfFile Dokan API callback.  <br /></td></tr>
+<tr class="memitem:ac08396cbdd833c85704337b16bfcf8aa" id="r_ac08396cbdd833c85704337b16bfcf8aa"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ac08396cbdd833c85704337b16bfcf8aa">SetAllocationSize</a> (_In_ LPCWSTR FileName, _In_ LONGLONG AllocSize, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:ac08396cbdd833c85704337b16bfcf8aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetAllocationSize Dokan API callback.  <br /></td></tr>
+<tr class="memitem:aa7f8cd1db27b53bb235e05f05f7e4bdf" id="r_aa7f8cd1db27b53bb235e05f05f7e4bdf"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#aa7f8cd1db27b53bb235e05f05f7e4bdf">SetValidDataLength</a> (_In_ LPCWSTR FileName, _In_ LONGLONG ValidDataLength, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:aa7f8cd1db27b53bb235e05f05f7e4bdf"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetValidDataLength Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a390ac0622537cd8cd61fad4a77e309ca" id="r_a390ac0622537cd8cd61fad4a77e309ca"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a390ac0622537cd8cd61fad4a77e309ca">LockFile</a> (_In_ LPCWSTR FileName, _In_ LONGLONG ByteOffset, _In_ LONGLONG Length, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a390ac0622537cd8cd61fad4a77e309ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">LockFile Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a7502b61384479e4a6c50f0e1ec6fab31" id="r_a7502b61384479e4a6c50f0e1ec6fab31"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a7502b61384479e4a6c50f0e1ec6fab31">UnlockFile</a> (_In_ LPCWSTR FileName, _In_ LONGLONG ByteOffset, _In_ LONGLONG Length, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a7502b61384479e4a6c50f0e1ec6fab31"><td class="mdescLeft">&#160;</td><td class="mdescRight">UnlockFile Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a2c6a5c89f21f531224388043ea3f03d9" id="r_a2c6a5c89f21f531224388043ea3f03d9"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a2c6a5c89f21f531224388043ea3f03d9">GetDiskFreeSpace</a> (_Out_ PULONGLONG FreeBytesAvailable, _Out_ PULONGLONG TotalNumberOfBytes, _Out_ PULONGLONG TotalNumberOfFreeBytes, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a2c6a5c89f21f531224388043ea3f03d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">GetDiskFreeSpace Dokan API callback.  <br /></td></tr>
+<tr class="memitem:ad2ca3e737ea5b65f5668c6f4d126310f" id="r_ad2ca3e737ea5b65f5668c6f4d126310f"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#ad2ca3e737ea5b65f5668c6f4d126310f">GetVolumeInformation</a> (_Out_ LPWSTR VolumeNameBuffer, _In_ DWORD VolumeNameSize, _Out_ LPDWORD VolumeSerialNumber, _Out_ LPDWORD MaximumComponentLength, _Out_ LPDWORD FileSystemFlags, _Out_ LPWSTR FileSystemNameBuffer, _In_ DWORD FileSystemNameSize, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:ad2ca3e737ea5b65f5668c6f4d126310f"><td class="mdescLeft">&#160;</td><td class="mdescRight">GetVolumeInformation Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a5098be0b11370b4d691be6ca3d0c130d" id="r_a5098be0b11370b4d691be6ca3d0c130d"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a5098be0b11370b4d691be6ca3d0c130d">Mounted</a> (_In_ LPCWSTR MountPoint, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a5098be0b11370b4d691be6ca3d0c130d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mounted Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a1972f54d084f59317934e8b50e24b0a2" id="r_a1972f54d084f59317934e8b50e24b0a2"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a1972f54d084f59317934e8b50e24b0a2">Unmounted</a> (_Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a1972f54d084f59317934e8b50e24b0a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmounted Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a4a44c946dd2859af0b54a70d2656c889" id="r_a4a44c946dd2859af0b54a70d2656c889"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a4a44c946dd2859af0b54a70d2656c889">GetFileSecurity</a> (_In_ LPCWSTR FileName, _In_ PSECURITY_INFORMATION SecurityInformation, _Out_opt_ PSECURITY_DESCRIPTOR SecurityDescriptor, _In_ ULONG BufferLength, _Out_ PULONG LengthNeeded, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a4a44c946dd2859af0b54a70d2656c889"><td class="mdescLeft">&#160;</td><td class="mdescRight">GetFileSecurity Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a27637e0d84a9fffc63bbe504a39675e7" id="r_a27637e0d84a9fffc63bbe504a39675e7"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a27637e0d84a9fffc63bbe504a39675e7">SetFileSecurity</a> (_In_ LPCWSTR FileName, _In_ PSECURITY_INFORMATION SecurityInformation, _In_ PSECURITY_DESCRIPTOR SecurityDescriptor, _In_ ULONG BufferLength, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a27637e0d84a9fffc63bbe504a39675e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetFileSecurity Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a1285df5fedda2272b9707b833ebf9b1c" id="r_a1285df5fedda2272b9707b833ebf9b1c"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a1285df5fedda2272b9707b833ebf9b1c">FindStreams</a> (_In_ LPCWSTR FileName, _In_ <a class="el" href="dokan_8h.html#a94f0efbe335c0cd9dce15218d358a7f6">PFillFindStreamData</a> FillFindStreamData, _In_ PVOID FindStreamContext, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a1285df5fedda2272b9707b833ebf9b1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">FindStreams Dokan API callback.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Dokan API callbacks interface. </p>
 <p><a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html" title="Dokan API callbacks interface.">DOKAN_OPERATIONS</a> is a struct of callbacks that describe all Dokan API operations that will be called when Windows access to the filesystem.</p>
 <p>If an error occurs, return NTSTATUS (<a href="https://support.microsoft.com/en-us/kb/113996">https://support.microsoft.com/en-us/kb/113996</a>). Win32 Error can be converted to <code>NTSTATUS</code> with <a class="el" href="group___dokan.html#ga1bcba8145ee5205cd41fa5eebdffaa82" title="DokanNtStatusFromWin32">DokanNtStatusFromWin32</a></p>
-<p>All callbacks can be set to <code>NULL</code> or return <code>STATUS_NOT_IMPLEMENTED</code> if supporting one of them is not desired. Be aware that returning such values to important callbacks such as <a class="el" href="#aa1d34023f9187ed6b62c10003f7b99d5" title="CreateFile Dokan API callback.">DOKAN_OPERATIONS.ZwCreateFile</a> / <a class="el" href="#a395ea30a11214edd113b3cd55b5759cd" title="ReadFile Dokan API callback.">DOKAN_OPERATIONS.ReadFile</a> / ... would make the filesystem not work or become unstable. </p>
+<p>All callbacks can be set to <code>NULL</code> or return <code>STATUS_NOT_IMPLEMENTED</code> if supporting one of them is not desired. Be aware that returning such values to important callbacks such as <a class="el" href="#a2aee5e6875191c19018262cde2cc33f9" title="CreateFile Dokan API callback.">DOKAN_OPERATIONS.ZwCreateFile</a> / <a class="el" href="#a88a8f7b7c69a7ae37cf8cd2f6f8f1950" title="ReadFile Dokan API callback.">DOKAN_OPERATIONS.ReadFile</a> / ... would make the filesystem not work or become unstable. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
-<a id="ac083a7245aea5ac05b46f095928eac9c" name="ac083a7245aea5ac05b46f095928eac9c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac083a7245aea5ac05b46f095928eac9c">&#9670;&#160;</a></span>Cleanup</h2>
+<a id="ab5751508119f873b5af476ac9ec505a9" name="ab5751508119f873b5af476ac9ec505a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5751508119f873b5af476ac9ec505a9">&#9670;&#160;</a></span>Cleanup</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void(*) PDOKAN_OPERATIONS::Cleanup(LPCWSTR FileName, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">void(*) PDOKAN_OPERATIONS::Cleanup(_In_ LPCWSTR FileName, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Cleanup Dokan API callback. </p>
-<p>Cleanup request before <a class="el" href="#a7a8c752909072600148139849cf1f746" title="CloseFile">CloseFile</a> is called.</p>
-<p>When <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b">DOKAN_FILE_INFO.DeletePending</a> is <code>TRUE</code>, the file in Cleanup must be deleted. The function cannot fail therefore the filesystem need to ensure ahead that a the delete can safely happen during Cleanup. See DeleteFile documentation for explanation.</p>
+<p>Cleanup request before <a class="el" href="#a9313cca13b822f9593d0637c619d1526" title="CloseFile">CloseFile</a> is called.</p>
+<p>When <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b">DOKAN_FILE_INFO.DeletePending</a> is <code>TRUE</code>, the file in Cleanup must be deleted. The function cannot fail therefore the filesystem needs to ensure ahead that the delete can safely happen during Cleanup. See <a class="el" href="#abf48f216beedfa4aef92563ccec636d4" title="SetFileDisposition">SetFileDisposition</a> documentation for explanation.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
@@ -201,20 +199,18 @@ Data Fields</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a6637d01503c215e319afbc269ac8cb79" title="DeleteFile Dokan API callback.">DeleteFile</a> </dd>
-<dd>
-<a class="el" href="#aead58f066a6aaed6dc649b663c70c83e" title="DeleteDirectory Dokan API callback.">DeleteDirectory</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#abf48f216beedfa4aef92563ccec636d4" title="SetFileDisposition Dokan API callback.">SetFileDisposition</a> </dd></dl>
 
 </div>
 </div>
-<a id="a7a8c752909072600148139849cf1f746" name="a7a8c752909072600148139849cf1f746"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7a8c752909072600148139849cf1f746">&#9670;&#160;</a></span>CloseFile</h2>
+<a id="a9313cca13b822f9593d0637c619d1526" name="a9313cca13b822f9593d0637c619d1526"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9313cca13b822f9593d0637c619d1526">&#9670;&#160;</a></span>CloseFile</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void(*) PDOKAN_OPERATIONS::CloseFile(LPCWSTR FileName, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">void(*) PDOKAN_OPERATIONS::CloseFile(_In_ LPCWSTR FileName, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -232,132 +228,77 @@ Data Fields</h2></td></tr>
 
 </div>
 </div>
-<a id="aead58f066a6aaed6dc649b663c70c83e" name="aead58f066a6aaed6dc649b663c70c83e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aead58f066a6aaed6dc649b663c70c83e">&#9670;&#160;</a></span>DeleteDirectory</h2>
+<a id="a73507286df172c7cd1d494919ddcdc97" name="a73507286df172c7cd1d494919ddcdc97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73507286df172c7cd1d494919ddcdc97">&#9670;&#160;</a></span>FindFiles</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::DeleteDirectory(LPCWSTR FileName, PDOKAN_FILE_INFO DokanFileInfo)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>DeleteDirectory Dokan API callback. </p>
-<p>Check if it is possible to delete a directory.</p>
-<p>DeleteDirectory will also be called with <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b">DOKAN_FILE_INFO.DeletePending</a> set to <code>FALSE</code> to notify the driver when the file is no longer requested to be deleted.</p>
-<p>The Directory in DeleteDirectory should not be deleted, but instead must be checked as to whether or not it can be deleted, and <code>STATUS_SUCCESS</code> should be returned (when it can be deleted) or appropriate error codes, such as <code>STATUS_ACCESS_DENIED</code>, <code>STATUS_OBJECT_PATH_NOT_FOUND</code>, or <code>STATUS_DIRECTORY_NOT_EMPTY</code>, should be returned.</p>
-<p>When <code>STATUS_SUCCESS</code> is returned, a Cleanup call is received afterwards on the last context open on this object with <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b">DOKAN_FILE_INFO.DeletePending</a> set to <code>TRUE</code>, Only then must the closing file be deleted.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
-    <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or <code>NTSTATUS</code> appropriate to the request result. <a class="el" href="#a6637d01503c215e319afbc269ac8cb79" title="DeleteFile">DeleteFile</a> <a class="el" href="#ac083a7245aea5ac05b46f095928eac9c" title="Cleanup">Cleanup</a> </dd></dl>
-
-</div>
-</div>
-<a id="a6637d01503c215e319afbc269ac8cb79" name="a6637d01503c215e319afbc269ac8cb79"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6637d01503c215e319afbc269ac8cb79">&#9670;&#160;</a></span>DeleteFile</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::DeleteFile(LPCWSTR FileName, PDOKAN_FILE_INFO DokanFileInfo)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>DeleteFile Dokan API callback. </p>
-<p>Check if it is possible to delete a file.</p>
-<p>DeleteFile will also be called with <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b">DOKAN_FILE_INFO.DeletePending</a> set to <code>FALSE</code> to notify the driver when the file is no longer requested to be deleted.</p>
-<p>The file in DeleteFile should not be deleted, but instead the file must be checked as to whether or not it can be deleted, and <code>STATUS_SUCCESS</code> should be returned (when it can be deleted) or appropriate error codes, such as <code>STATUS_ACCESS_DENIED</code> or <code>STATUS_OBJECT_NAME_NOT_FOUND</code>, should be returned.</p>
-<p>When <code>STATUS_SUCCESS</code> is returned, a Cleanup call is received afterwards on the last context open on this object with <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b">DOKAN_FILE_INFO.DeletePending</a> set to <code>TRUE</code>, Only then must the closing file be deleted.</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
-    <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#aead58f066a6aaed6dc649b663c70c83e" title="DeleteDirectory Dokan API callback.">DeleteDirectory</a> </dd>
-<dd>
-<a class="el" href="#ac083a7245aea5ac05b46f095928eac9c" title="Cleanup Dokan API callback.">Cleanup</a> </dd></dl>
-
-</div>
-</div>
-<a id="ae7424ea30de7816a86d1411b686b550b" name="ae7424ea30de7816a86d1411b686b550b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae7424ea30de7816a86d1411b686b550b">&#9670;&#160;</a></span>FindFiles</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::FindFiles(LPCWSTR FileName, <a class="el" href="dokan_8h.html#ac4cbd4a8c5a57ead61c1bbe25abe2213">PFillFindData</a> FillFindData, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::FindFiles(_In_ LPCWSTR FileName, _In_ <a class="el" href="dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217">PFillFindData</a> FillFindData, _In_ ULONG FindFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>FindFiles Dokan API callback. </p>
-<p>List all files in the requested path. <a class="el" href="#a06f2c18d8c0e083e629d0133f4ded84d" title="DOKAN_OPERATIONS::FindFilesWithPattern">DOKAN_OPERATIONS::FindFilesWithPattern</a> is checked first. If it is not implemented or returns <code>STATUS_NOT_IMPLEMENTED</code>, then FindFiles is called, if assigned. It is recommended to have this implemented for performance reason.</p>
+<p>List files in the requested directory. <a class="el" href="#a5b1745eaad0ad5e28a3ed6befaa4dbce" title="DOKAN_OPERATIONS::FindFilesWithPattern">DOKAN_OPERATIONS::FindFilesWithPattern</a> is checked first. If it is not implemented or returns <code>STATUS_NOT_IMPLEMENTED</code>, then FindFiles is called, if assigned.</p>
+<p>To stream large directories incrementally, implementations may keep a per-handle cursor in <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd" title="DOKAN_FILE_INFO::Context">DOKAN_FILE_INFO::Context</a>, emit a chunk of entries via <em class="arg">FillFindData</em>, and return <code>STATUS_MORE_ENTRIES</code>. Every new enumeration (including the initial scan and restarts after errors) carries <a class="el" href="group___d_o_k_a_n___f_i_n_d.html#ga0640a22207db87d770e79cdb651e796d" title="DOKAN_FIND_RESTART_SCAN">DOKAN_FIND_RESTART_SCAN</a> (the cursor must be reset to the start); continuation chunks omit it until <code>STATUS_SUCCESS</code> or an error is returned. Each <code>STATUS_MORE_ENTRIES</code> return from <code>FindFiles</code> must emit at least one entry via <em class="arg">FillFindData</em> (streaming backends that receive empty pages with a continuation token, such as cloud listing APIs, should loop internally over empty pages); returning <code>STATUS_MORE_ENTRIES</code> with zero entries fails with <code>STATUS_INTERNAL_ERROR</code>. For non-root directories, any <code>"."</code> and <code>".."</code> entries must appear in the initial chunk (continuation-chunk <code>"."</code> and <code>".."</code> entries are ignored, and missing ones are synthesized only on the initial chunk). <a class="el" href="group___d_o_k_a_n___f_i_n_d.html#gaa48004c1035809a0f6a41f3ce20f6245" title="DOKAN_FIND_SINGLE_ENTRY">DOKAN_FIND_SINGLE_ENTRY</a> is an advisory hint (suppressed when Dokan falls back to <code>FindFiles</code> for a non-<code>"*"</code> search pattern); if an implementation honors it and more entries remain, it must return <code>STATUS_MORE_ENTRIES</code> (returning <code>STATUS_SUCCESS</code> caches the emitted entries as the complete directory and serves later queries from cache). Dokan serializes concurrent directory-enumeration callbacks on the same open handle, so a concurrent query waiting behind a scan longer than <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ad953734dbc1baf170937eec8c1b4228b" title="DOKAN_OPTIONS::Timeout">DOKAN_OPTIONS::Timeout</a> may be canceled by the driver. Simple implementations may ignore <em class="arg">FindFlags</em>, emit all entries, and return <code>STATUS_SUCCESS</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
-    <tr><td class="paramname">FillFindData</td><td>Callback that has to be called with PWIN32_FIND_DATAW that contain file information. </td></tr>
-    <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
+    <tr><td class="paramname">FillFindData</td><td>Callback invoked with each <a class="el" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html" title="DOKAN_FIND_DATA">DOKAN_FIND_DATA</a> entry. </td></tr>
+    <tr><td class="paramname">FindFlags</td><td>Bitmask of <a class="el" href="group___d_o_k_a_n___f_i_n_d.html" title="DOKAN_FIND">DOKAN_FIND</a> flags (<code>DOKAN_FIND_RESTART_SCAN</code>, <code>DOKAN_FIND_SINGLE_ENTRY</code>). </td></tr>
+    <tr><td class="paramname">DokanFileInfo</td><td>Information about the directory handle. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a06f2c18d8c0e083e629d0133f4ded84d" title="FindFilesWithPattern Dokan API callback.">FindFilesWithPattern</a> </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> when enumeration completes, <code>STATUS_MORE_ENTRIES</code> when more chunks remain, or an appropriate <code>NTSTATUS</code> error. </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a5b1745eaad0ad5e28a3ed6befaa4dbce" title="FindFilesWithPattern Dokan API callback.">FindFilesWithPattern</a> </dd></dl>
 
 </div>
 </div>
-<a id="a06f2c18d8c0e083e629d0133f4ded84d" name="a06f2c18d8c0e083e629d0133f4ded84d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a06f2c18d8c0e083e629d0133f4ded84d">&#9670;&#160;</a></span>FindFilesWithPattern</h2>
+<a id="a5b1745eaad0ad5e28a3ed6befaa4dbce" name="a5b1745eaad0ad5e28a3ed6befaa4dbce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b1745eaad0ad5e28a3ed6befaa4dbce">&#9670;&#160;</a></span>FindFilesWithPattern</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::FindFilesWithPattern(LPCWSTR PathName, LPCWSTR SearchPattern, <a class="el" href="dokan_8h.html#ac4cbd4a8c5a57ead61c1bbe25abe2213">PFillFindData</a> FillFindData, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::FindFilesWithPattern(_In_ LPCWSTR PathName, _In_ LPCWSTR SearchPattern, _In_ <a class="el" href="dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217">PFillFindData</a> FillFindData, _In_ ULONG FindFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>FindFilesWithPattern Dokan API callback. </p>
-<p>Same as <a class="el" href="#ae7424ea30de7816a86d1411b686b550b" title="DOKAN_OPERATIONS::FindFiles">DOKAN_OPERATIONS::FindFiles</a> but with a search pattern.<br  />
-The search pattern is a Windows MS-DOS-style expression. It can contain wild cards and extended characters or none of them. See <a class="el" href="group___dokan.html#ga2e8585b8730ee74c0cd0cadf3e8cb01a" title="DokanIsNameInExpression">DokanIsNameInExpression</a>.</p>
-<p>If the function is not implemented, <a class="el" href="#ae7424ea30de7816a86d1411b686b550b" title="DOKAN_OPERATIONS::FindFiles">DOKAN_OPERATIONS::FindFiles</a> will be called instead and the result will be filtered internally by the library. It is recommended to have this implemented for performance reason.</p>
+<p>Same as <a class="el" href="#a73507286df172c7cd1d494919ddcdc97" title="DOKAN_OPERATIONS::FindFiles">DOKAN_OPERATIONS::FindFiles</a> but with a search pattern.<br  />
+The search pattern is a Windows MS-DOS-style expression. It can contain wild cards and extended characters or none of them. See <a class="el" href="group___dokan.html#gaaa153896a267e1347131c3036074786d" title="DokanIsNameInExpression">DokanIsNameInExpression</a>.</p>
+<p>If the function is not implemented, <a class="el" href="#a73507286df172c7cd1d494919ddcdc97" title="DOKAN_OPERATIONS::FindFiles">DOKAN_OPERATIONS::FindFiles</a> will be called instead and the result will be filtered internally by the library.</p>
+<p>Like <a class="el" href="#a73507286df172c7cd1d494919ddcdc97" title="FindFiles">FindFiles</a>, every new enumeration (including the initial scan and restarts after errors) carries <a class="el" href="group___d_o_k_a_n___f_i_n_d.html#ga0640a22207db87d770e79cdb651e796d" title="DOKAN_FIND_RESTART_SCAN">DOKAN_FIND_RESTART_SCAN</a>, while continuation chunks after <code>STATUS_MORE_ENTRIES</code> omit it. Streaming implementations should store their per-handle cursor in <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd" title="DOKAN_FILE_INFO::Context">DOKAN_FILE_INFO::Context</a>, ensure forward progress on <code>STATUS_MORE_ENTRIES</code> (unlike <code>FindFiles</code>, <code>FindFilesWithPattern</code> may return <code>STATUS_MORE_ENTRIES</code> with zero matching entries while advancing past a non-matching page), and emit <code>"."</code> / <code>".."</code> only in the initial chunk (continuation-chunk <code>"."</code> / <code>".."</code> entries are ignored). <a class="el" href="group___d_o_k_a_n___f_i_n_d.html#gaa48004c1035809a0f6a41f3ce20f6245" title="DOKAN_FIND_SINGLE_ENTRY">DOKAN_FIND_SINGLE_ENTRY</a> is an advisory hint: if honored while more entries remain, the callback must return <code>STATUS_MORE_ENTRIES</code> (returning <code>STATUS_SUCCESS</code> caches the emitted entries as the complete directory and serves later queries from cache). Dokan serializes concurrent directory-enumeration callbacks on the same open handle (so a concurrent query waiting behind a scan longer than <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ad953734dbc1baf170937eec8c1b4228b" title="DOKAN_OPTIONS::Timeout">DOKAN_OPTIONS::Timeout</a> may be canceled by the driver).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">PathName</td><td>Path requested by the Kernel on the FileSystem. </td></tr>
     <tr><td class="paramname">SearchPattern</td><td>Search pattern. </td></tr>
-    <tr><td class="paramname">FillFindData</td><td>Callback that has to be called with PWIN32_FIND_DATAW that contains file information. </td></tr>
-    <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
+    <tr><td class="paramname">FillFindData</td><td>Callback invoked with each matching <a class="el" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html" title="DOKAN_FIND_DATA">DOKAN_FIND_DATA</a> entry. </td></tr>
+    <tr><td class="paramname">FindFlags</td><td>Bitmask of <a class="el" href="group___d_o_k_a_n___f_i_n_d.html" title="DOKAN_FIND">DOKAN_FIND</a> flags (<code>DOKAN_FIND_RESTART_SCAN</code>, <code>DOKAN_FIND_SINGLE_ENTRY</code>). </td></tr>
+    <tr><td class="paramname">DokanFileInfo</td><td>Information about the directory handle. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#ae7424ea30de7816a86d1411b686b550b" title="FindFiles Dokan API callback.">FindFiles</a> </dd>
+<dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> when enumeration completes, <code>STATUS_MORE_ENTRIES</code> when more chunks remain, or an appropriate <code>NTSTATUS</code> error. </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a73507286df172c7cd1d494919ddcdc97" title="FindFiles Dokan API callback.">FindFiles</a> </dd>
 <dd>
-<a class="el" href="group___dokan.html#ga2e8585b8730ee74c0cd0cadf3e8cb01a" title="Checks whether Name matches Expression.">DokanIsNameInExpression</a> </dd></dl>
+<a class="el" href="group___dokan.html#gaaa153896a267e1347131c3036074786d" title="Checks whether Name matches Expression per [MS-FSA 2.1.4.4].">DokanIsNameInExpression</a> </dd></dl>
 
 </div>
 </div>
-<a id="ad477b6a763be8e0303b7d735563bba67" name="ad477b6a763be8e0303b7d735563bba67"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad477b6a763be8e0303b7d735563bba67">&#9670;&#160;</a></span>FindStreams</h2>
+<a id="a1285df5fedda2272b9707b833ebf9b1c" name="a1285df5fedda2272b9707b833ebf9b1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1285df5fedda2272b9707b833ebf9b1c">&#9670;&#160;</a></span>FindStreams</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::FindStreams(LPCWSTR FileName, <a class="el" href="dokan_8h.html#a18b63b19c1e62b204a62c2f5ba1a9d36">PFillFindStreamData</a> FillFindStreamData, PVOID FindStreamContext, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::FindStreams(_In_ LPCWSTR FileName, _In_ <a class="el" href="dokan_8h.html#a94f0efbe335c0cd9dce15218d358a7f6">PFillFindStreamData</a> FillFindStreamData, _In_ PVOID FindStreamContext, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -378,14 +319,14 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 
 </div>
 </div>
-<a id="aa7c547a9716eaea111cf678dc6c274c5" name="aa7c547a9716eaea111cf678dc6c274c5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa7c547a9716eaea111cf678dc6c274c5">&#9670;&#160;</a></span>FlushFileBuffers</h2>
+<a id="ac98e75bf96d97ff99b54314892b891f4" name="ac98e75bf96d97ff99b54314892b891f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac98e75bf96d97ff99b54314892b891f4">&#9670;&#160;</a></span>FlushFileBuffers</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::FlushFileBuffers(LPCWSTR FileName, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::FlushFileBuffers(_In_ LPCWSTR FileName, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -403,21 +344,21 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 
 </div>
 </div>
-<a id="ae326255ebe49db70b3cd545542500b07" name="ae326255ebe49db70b3cd545542500b07"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae326255ebe49db70b3cd545542500b07">&#9670;&#160;</a></span>GetDiskFreeSpace</h2>
+<a id="a2c6a5c89f21f531224388043ea3f03d9" name="a2c6a5c89f21f531224388043ea3f03d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c6a5c89f21f531224388043ea3f03d9">&#9670;&#160;</a></span>GetDiskFreeSpace</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::GetDiskFreeSpace(PULONGLONG FreeBytesAvailable, PULONGLONG TotalNumberOfBytes, PULONGLONG TotalNumberOfFreeBytes, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::GetDiskFreeSpace(_Out_ PULONGLONG FreeBytesAvailable, _Out_ PULONGLONG TotalNumberOfBytes, _Out_ PULONGLONG TotalNumberOfFreeBytes, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>GetDiskFreeSpace Dokan API callback. </p>
-<p>Retrieves information about the amount of space that is available on a disk volume. It consits of the total amount of space, the total amount of free space, and the total amount of free space available to the user that is associated with the calling thread.</p>
-<p>Neither GetDiskFreeSpace nor <a class="el" href="#acac43235fdff65ffd16493c128b8153b" title="GetVolumeInformation">GetVolumeInformation</a> save the <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd">DOKAN_FILE_INFO.Context</a>. Before these methods are called, <a class="el" href="#aa1d34023f9187ed6b62c10003f7b99d5" title="ZwCreateFile">ZwCreateFile</a> may not be called. (ditto <a class="el" href="#a7a8c752909072600148139849cf1f746" title="CloseFile">CloseFile</a> and <a class="el" href="#ac083a7245aea5ac05b46f095928eac9c" title="Cleanup">Cleanup</a>)</p>
+<p>Retrieves information about the amount of space that is available on a disk volume. It consists of the total amount of space, the total amount of free space, and the total amount of free space available to the user that is associated with the calling thread.</p>
+<p>Neither GetDiskFreeSpace nor <a class="el" href="#ad2ca3e737ea5b65f5668c6f4d126310f" title="GetVolumeInformation">GetVolumeInformation</a> save the <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd">DOKAN_FILE_INFO.Context</a>. Before these methods are called, <a class="el" href="#a2aee5e6875191c19018262cde2cc33f9" title="ZwCreateFile">ZwCreateFile</a> may not be called. (ditto <a class="el" href="#a9313cca13b822f9593d0637c619d1526" title="CloseFile">CloseFile</a> and <a class="el" href="#ab5751508119f873b5af476ac9ec505a9" title="Cleanup">Cleanup</a>)</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FreeBytesAvailable</td><td>Amount of available space. </td></tr>
@@ -430,28 +371,28 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 <dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or <code>NTSTATUS</code> appropriate to the request result. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa364937(v=vs.85).aspx">GetDiskFreeSpaceEx function (MSDN)</a> </dd>
 <dd>
-<a class="el" href="#acac43235fdff65ffd16493c128b8153b" title="GetVolumeInformation Dokan API callback.">GetVolumeInformation</a> </dd></dl>
+<a class="el" href="#ad2ca3e737ea5b65f5668c6f4d126310f" title="GetVolumeInformation Dokan API callback.">GetVolumeInformation</a> </dd></dl>
 
 </div>
 </div>
-<a id="af06c8ed5752d74b620499fa439f8c094" name="af06c8ed5752d74b620499fa439f8c094"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af06c8ed5752d74b620499fa439f8c094">&#9670;&#160;</a></span>GetFileInformation</h2>
+<a id="ab36255848b5c0ddb503d423b74f0c08e" name="ab36255848b5c0ddb503d423b74f0c08e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab36255848b5c0ddb503d423b74f0c08e">&#9670;&#160;</a></span>GetFileInformation</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::GetFileInformation(LPCWSTR FileName, LPBY_HANDLE_FILE_INFORMATION Buffer, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::GetFileInformation(_In_ LPCWSTR FileName, _Out_ PDOKAN_FILE_INFORMATION Buffer, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>GetFileInformation Dokan API callback. </p>
-<p>Get specific information on a file.</p>
+<p>Get NT-native metadata for a file or directory.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
-    <tr><td class="paramname">Buffer</td><td>BY_HANDLE_FILE_INFORMATION struct to fill. </td></tr>
+    <tr><td class="paramname">Buffer</td><td><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html" title="DOKAN_FILE_INFORMATION">DOKAN_FILE_INFORMATION</a> struct to fill (zero-initialized by Dokan before the call). </td></tr>
     <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
   </table>
   </dd>
@@ -460,14 +401,14 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 
 </div>
 </div>
-<a id="affd9645447dde8ff268ac7e0a7e3945a" name="affd9645447dde8ff268ac7e0a7e3945a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#affd9645447dde8ff268ac7e0a7e3945a">&#9670;&#160;</a></span>GetFileSecurity</h2>
+<a id="a4a44c946dd2859af0b54a70d2656c889" name="a4a44c946dd2859af0b54a70d2656c889"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a44c946dd2859af0b54a70d2656c889">&#9670;&#160;</a></span>GetFileSecurity</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::GetFileSecurity(LPCWSTR FileName, PSECURITY_INFORMATION SecurityInformation, PSECURITY_DESCRIPTOR SecurityDescriptor, ULONG BufferLength, PULONG LengthNeeded, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::GetFileSecurity(_In_ LPCWSTR FileName, _In_ PSECURITY_INFORMATION SecurityInformation, _Out_opt_ PSECURITY_DESCRIPTOR SecurityDescriptor, _In_ ULONG BufferLength, _Out_ PULONG LengthNeeded, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -488,27 +429,27 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#aaf96e8ff23df78ffe7b21e987bc7df1c" title="SetFileSecurity Dokan API callback.">SetFileSecurity</a> </dd>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a27637e0d84a9fffc63bbe504a39675e7" title="SetFileSecurity Dokan API callback.">SetFileSecurity</a> </dd>
 <dd>
 <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa446639(v=vs.85).aspx">GetFileSecurity function (MSDN)</a> </dd></dl>
 
 </div>
 </div>
-<a id="acac43235fdff65ffd16493c128b8153b" name="acac43235fdff65ffd16493c128b8153b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acac43235fdff65ffd16493c128b8153b">&#9670;&#160;</a></span>GetVolumeInformation</h2>
+<a id="ad2ca3e737ea5b65f5668c6f4d126310f" name="ad2ca3e737ea5b65f5668c6f4d126310f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2ca3e737ea5b65f5668c6f4d126310f">&#9670;&#160;</a></span>GetVolumeInformation</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::GetVolumeInformation(LPWSTR VolumeNameBuffer, DWORD VolumeNameSize, LPDWORD VolumeSerialNumber, LPDWORD MaximumComponentLength, LPDWORD FileSystemFlags, LPWSTR FileSystemNameBuffer, DWORD FileSystemNameSize, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::GetVolumeInformation(_Out_ LPWSTR VolumeNameBuffer, _In_ DWORD VolumeNameSize, _Out_ LPDWORD VolumeSerialNumber, _Out_ LPDWORD MaximumComponentLength, _Out_ LPDWORD FileSystemFlags, _Out_ LPWSTR FileSystemNameBuffer, _In_ DWORD FileSystemNameSize, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>GetVolumeInformation Dokan API callback. </p>
 <p>Retrieves information about the file system and volume associated with the specified root directory.</p>
-<p>Neither GetVolumeInformation nor GetDiskFreeSpace save the <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd" title="DOKAN_FILE_INFO::Context">DOKAN_FILE_INFO::Context</a>. Before these methods are called, <a class="el" href="#aa1d34023f9187ed6b62c10003f7b99d5" title="ZwCreateFile">ZwCreateFile</a> may not be called. (ditto <a class="el" href="#a7a8c752909072600148139849cf1f746" title="CloseFile">CloseFile</a> and <a class="el" href="#ac083a7245aea5ac05b46f095928eac9c" title="Cleanup">Cleanup</a>)</p>
+<p>Neither GetVolumeInformation nor GetDiskFreeSpace save the <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd" title="DOKAN_FILE_INFO::Context">DOKAN_FILE_INFO::Context</a>. Before these methods are called, <a class="el" href="#a2aee5e6875191c19018262cde2cc33f9" title="ZwCreateFile">ZwCreateFile</a> may not be called. (ditto <a class="el" href="#a9313cca13b822f9593d0637c619d1526" title="CloseFile">CloseFile</a> and <a class="el" href="#ab5751508119f873b5af476ac9ec505a9" title="Cleanup">Cleanup</a>)</p>
 <p>VolumeName length can be anything that fit in the provided buffer. But some Windows component expect it to be no longer than 32 characters that why it is recommended to set a value under this limit.</p>
 <p>FileSystemName could be anything up to 10 characters. But Windows check few feature availability based on file system name. For this, it is recommended to set NTFS or FAT here.</p>
 <p><code>FILE_READ_ONLY_VOLUME</code> is automatically added to the FileSystemFlags if <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#gaec347fdb574bc347ace4de85ea513978" title="DOKAN_OPTION_WRITE_PROTECT">DOKAN_OPTION_WRITE_PROTECT</a> was specified in <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html" title="Dokan mount options used to describe Dokan device behavior.">DOKAN_OPTIONS</a> when the volume was mounted.</p>
@@ -528,18 +469,18 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 <dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa364993(v=vs.85).aspx">GetVolumeInformation function (MSDN)</a> </dd>
 <dd>
-<a class="el" href="#ae326255ebe49db70b3cd545542500b07" title="GetDiskFreeSpace Dokan API callback.">GetDiskFreeSpace</a> </dd></dl>
+<a class="el" href="#a2c6a5c89f21f531224388043ea3f03d9" title="GetDiskFreeSpace Dokan API callback.">GetDiskFreeSpace</a> </dd></dl>
 
 </div>
 </div>
-<a id="aeb1651667cadf8068ca802236b2978ec" name="aeb1651667cadf8068ca802236b2978ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeb1651667cadf8068ca802236b2978ec">&#9670;&#160;</a></span>LockFile</h2>
+<a id="a390ac0622537cd8cd61fad4a77e309ca" name="a390ac0622537cd8cd61fad4a77e309ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a390ac0622537cd8cd61fad4a77e309ca">&#9670;&#160;</a></span>LockFile</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::LockFile(LPCWSTR FileName, LONGLONG ByteOffset, LONGLONG Length, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::LockFile(_In_ LPCWSTR FileName, _In_ LONGLONG ByteOffset, _In_ LONGLONG Length, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -556,18 +497,18 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#ab181becb6f42bdbd65dabd7ad0152bd7" title="UnlockFile Dokan API callback.">UnlockFile</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a7502b61384479e4a6c50f0e1ec6fab31" title="UnlockFile Dokan API callback.">UnlockFile</a> </dd></dl>
 
 </div>
 </div>
-<a id="ae68fe49e7cb2cbde7aadc783fffa1307" name="ae68fe49e7cb2cbde7aadc783fffa1307"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae68fe49e7cb2cbde7aadc783fffa1307">&#9670;&#160;</a></span>Mounted</h2>
+<a id="a5098be0b11370b4d691be6ca3d0c130d" name="a5098be0b11370b4d691be6ca3d0c130d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5098be0b11370b4d691be6ca3d0c130d">&#9670;&#160;</a></span>Mounted</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::Mounted(LPCWSTR MountPoint, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::Mounted(_In_ LPCWSTR MountPoint, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -583,29 +524,30 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. The value is currently not used by the library. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#ab150ca81060acffe6e5d0b87c9a9b90d" title="Unmounted Dokan API callback.">Unmounted</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a1972f54d084f59317934e8b50e24b0a2" title="Unmounted Dokan API callback.">Unmounted</a> </dd></dl>
 
 </div>
 </div>
-<a id="a0989285967183b17042aa02b20d83254" name="a0989285967183b17042aa02b20d83254"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0989285967183b17042aa02b20d83254">&#9670;&#160;</a></span>MoveFile</h2>
+<a id="af7f626f1675ef457ce101dd936a1318e" name="af7f626f1675ef457ce101dd936a1318e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7f626f1675ef457ce101dd936a1318e">&#9670;&#160;</a></span>MoveFile</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::MoveFile(LPCWSTR FileName, LPCWSTR NewFileName, BOOL ReplaceIfExisting, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::MoveFile(_In_ LPCWSTR FileName, _In_ LPCWSTR NewFileName, _In_ ULONG RenameFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>MoveFile Dokan API callback. </p>
-<p>Move a file or directory to a new destination</p>
+<p>Move or rename a file, directory, or alternate data stream to a new destination. Legacy <code>FileRenameInformation</code> is normalized to <code>FILE_RENAME_REPLACE_IF_EXISTS</code> or 0; <code>FileRenameInformationEx</code> passes its <code>FILE_RENAME_*</code> flags in <em class="arg">RenameFlags</em>.</p>
+<p>Note: <code>FILE_RENAME_POSIX_SEMANTICS</code> and <code>FILE_RENAME_IGNORE_READONLY_ATTRIBUTE</code> are not yet kernel-backed in the current <code>dokan3.sys</code> driver (<code>dokan3.sys</code> still lacks FCB locking on <code>FileRenameInformationEx</code> and POSIX detach semantics until a future <code>dokan3.sys</code> update supports them).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">FileName</td><td>Path for the file to be moved. </td></tr>
-    <tr><td class="paramname">NewFileName</td><td>Path for the new location of the file. </td></tr>
-    <tr><td class="paramname">ReplaceIfExisting</td><td>If destination already exists, can it be replaced? </td></tr>
+    <tr><td class="paramname">FileName</td><td>Path for the file or directory to be moved. </td></tr>
+    <tr><td class="paramname">NewFileName</td><td>Path for the new location of the file or directory. </td></tr>
+    <tr><td class="paramname">RenameFlags</td><td>Bitmask of <code>FILE_RENAME_*</code> flags (such as <code>FILE_RENAME_REPLACE_IF_EXISTS</code>). </td></tr>
     <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
   </table>
   </dd>
@@ -614,21 +556,21 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 
 </div>
 </div>
-<a id="a395ea30a11214edd113b3cd55b5759cd" name="a395ea30a11214edd113b3cd55b5759cd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a395ea30a11214edd113b3cd55b5759cd">&#9670;&#160;</a></span>ReadFile</h2>
+<a id="a88a8f7b7c69a7ae37cf8cd2f6f8f1950" name="a88a8f7b7c69a7ae37cf8cd2f6f8f1950"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88a8f7b7c69a7ae37cf8cd2f6f8f1950">&#9670;&#160;</a></span>ReadFile</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::ReadFile(LPCWSTR FileName, LPVOID Buffer, DWORD BufferLength, LPDWORD ReadLength, LONGLONG Offset, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::ReadFile(_In_ LPCWSTR FileName, _Out_ LPVOID Buffer, _In_ DWORD BufferLength, _Out_ LPDWORD ReadLength, _In_ LONGLONG Offset, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>ReadFile Dokan API callback. </p>
-<p>ReadFile callback on the file previously opened in <a class="el" href="#aa1d34023f9187ed6b62c10003f7b99d5" title="CreateFile Dokan API callback.">DOKAN_OPERATIONS.ZwCreateFile</a>. It can be called by different threads at the same time, so the read/context has to be thread safe.</p>
-<p>When apps make use of memory mapped files, <a class="el" href="#a2ee913b25034827f6b35c43a1225666c" title="WriteFile Dokan API callback.">DOKAN_OPERATIONS.WriteFile</a> or <a class="el" href="#a395ea30a11214edd113b3cd55b5759cd" title="ReadFile Dokan API callback.">DOKAN_OPERATIONS.ReadFile</a> functions may be invoked after <a class="el" href="#ac083a7245aea5ac05b46f095928eac9c" title="Cleanup Dokan API callback.">DOKAN_OPERATIONS.Cleanup</a> in order to complete the I/O operations. The file system application should also properly work in this case.</p>
+<p>ReadFile callback on the file previously opened in <a class="el" href="#a2aee5e6875191c19018262cde2cc33f9" title="CreateFile Dokan API callback.">DOKAN_OPERATIONS.ZwCreateFile</a>. It can be called by different threads at the same time, so the read/context has to be thread safe.</p>
+<p>When apps make use of memory mapped files, <a class="el" href="#ae1fd9222427e86f97b906bcf2350f264" title="WriteFile Dokan API callback.">DOKAN_OPERATIONS.WriteFile</a> or <a class="el" href="#a88a8f7b7c69a7ae37cf8cd2f6f8f1950" title="ReadFile Dokan API callback.">DOKAN_OPERATIONS.ReadFile</a> functions may be invoked after <a class="el" href="#ab5751508119f873b5af476ac9ec505a9" title="Cleanup Dokan API callback.">DOKAN_OPERATIONS.Cleanup</a> in order to complete the I/O operations. The file system application should also properly work in this case.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
@@ -641,18 +583,18 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a2ee913b25034827f6b35c43a1225666c" title="WriteFile Dokan API callback.">WriteFile</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#ae1fd9222427e86f97b906bcf2350f264" title="WriteFile Dokan API callback.">WriteFile</a> </dd></dl>
 
 </div>
 </div>
-<a id="abeebaa9c90c0fdf635a87e841831bef9" name="abeebaa9c90c0fdf635a87e841831bef9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abeebaa9c90c0fdf635a87e841831bef9">&#9670;&#160;</a></span>SetAllocationSize</h2>
+<a id="ac08396cbdd833c85704337b16bfcf8aa" name="ac08396cbdd833c85704337b16bfcf8aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac08396cbdd833c85704337b16bfcf8aa">&#9670;&#160;</a></span>SetAllocationSize</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetAllocationSize(LPCWSTR FileName, LONGLONG AllocSize, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetAllocationSize(_In_ LPCWSTR FileName, _In_ LONGLONG AllocSize, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -672,14 +614,14 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 
 </div>
 </div>
-<a id="a757fbbc2fe4f96a2cf26a53ec5118e03" name="a757fbbc2fe4f96a2cf26a53ec5118e03"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a757fbbc2fe4f96a2cf26a53ec5118e03">&#9670;&#160;</a></span>SetEndOfFile</h2>
+<a id="a64693bec4a74c41b9b2a2a7d0d48dbbb" name="a64693bec4a74c41b9b2a2a7d0d48dbbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64693bec4a74c41b9b2a2a7d0d48dbbb">&#9670;&#160;</a></span>SetEndOfFile</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetEndOfFile(LPCWSTR FileName, LONGLONG ByteOffset, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetEndOfFile(_In_ LPCWSTR FileName, _In_ LONGLONG ByteOffset, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -699,24 +641,24 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 
 </div>
 </div>
-<a id="a393752dca2136a99034a0d6ad0205b22" name="a393752dca2136a99034a0d6ad0205b22"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a393752dca2136a99034a0d6ad0205b22">&#9670;&#160;</a></span>SetFileAttributes</h2>
+<a id="a85d8432e5e702bca2a347eebe2f2eb02" name="a85d8432e5e702bca2a347eebe2f2eb02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85d8432e5e702bca2a347eebe2f2eb02">&#9670;&#160;</a></span>SetFileBasicInformation</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetFileAttributes(LPCWSTR FileName, DWORD FileAttributes, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetFileBasicInformation(_In_ LPCWSTR FileName, _In_ const <a class="el" href="struct_f_i_l_e___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html">FILE_BASIC_INFORMATION</a> *BasicInfo, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>SetFileAttributes Dokan API callback. </p>
-<p>Set file attributes on a specific file</p>
+<p>SetFileBasicInformation Dokan API callback. </p>
+<p>Atomically updates file timestamps and/or attributes from <code>FileBasicInformation</code>. Per [MS-FSCC], a timestamp of 0 means do not change, -1 freezes automatic timestamp updates on the handle, and -2 restores automatic updates. A <code>FileAttributes</code> value of 0 means do not modify attributes.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
-    <tr><td class="paramname">FileAttributes</td><td>FileAttributes to set on file. </td></tr>
+    <tr><td class="paramname">BasicInfo</td><td>Pointer to <a class="el" href="struct_f_i_l_e___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html" title="FILE_BASIC_INFORMATION">FILE_BASIC_INFORMATION</a> containing timestamps and attributes. </td></tr>
     <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
   </table>
   </dd>
@@ -725,14 +667,44 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 
 </div>
 </div>
-<a id="aaf96e8ff23df78ffe7b21e987bc7df1c" name="aaf96e8ff23df78ffe7b21e987bc7df1c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaf96e8ff23df78ffe7b21e987bc7df1c">&#9670;&#160;</a></span>SetFileSecurity</h2>
+<a id="abf48f216beedfa4aef92563ccec636d4" name="abf48f216beedfa4aef92563ccec636d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf48f216beedfa4aef92563ccec636d4">&#9670;&#160;</a></span>SetFileDisposition</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetFileSecurity(LPCWSTR FileName, PSECURITY_INFORMATION SecurityInformation, PSECURITY_DESCRIPTOR SecurityDescriptor, ULONG BufferLength, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetFileDisposition(_In_ LPCWSTR FileName, _In_ ULONG DispositionFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>SetFileDisposition Dokan API callback. </p>
+<p>Sets or clears delete disposition on a file or directory (distinguished via <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a59e9f25b2df70b7b94c2e1ffcd3df840" title="DOKAN_FILE_INFO::IsDirectory">DOKAN_FILE_INFO::IsDirectory</a>).</p>
+<p>Legacy <code>FileDispositionInformation</code> is normalized to <code>FILE_DISPOSITION_DELETE</code> or <code>FILE_DISPOSITION_DO_NOT_DELETE</code>; <code>FileDispositionInformationEx</code> forwards its <code>FILE_DISPOSITION_*</code> flags verbatim. <code></code>(DispositionFlags &amp; FILE_DISPOSITION_DELETE) is canonical; <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b" title="DOKAN_FILE_INFO::DeletePending">DOKAN_FILE_INFO::DeletePending</a> mirrors it for convenience.</p>
+<p>Note: <code>FILE_DISPOSITION_POSIX_SEMANTICS</code> and <code>FILE_DISPOSITION_ON_CLOSE</code> are not yet kernel-backed in the current <code>dokan3.sys</code> driver; filesystems must not unlink or detach namespace entries immediately inside SetFileDisposition until a future <code>dokan3.sys</code> update supports them.</p>
+<p>The object should not be unlinked here; instead validate that deletion can succeed (for example, checking that a directory is empty and returning <code>STATUS_DIRECTORY_NOT_EMPTY</code> otherwise). When <code>STATUS_SUCCESS</code> is returned, a <a class="el" href="#ab5751508119f873b5af476ac9ec505a9" title="Cleanup">Cleanup</a> call follows on the last open handle with <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b" title="DOKAN_FILE_INFO::DeletePending">DOKAN_FILE_INFO::DeletePending</a> set to <code>TRUE</code>.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">FileName</td><td>File or directory path requested by the Kernel on the FileSystem. </td></tr>
+    <tr><td class="paramname">DispositionFlags</td><td>Bitmask of <code>FILE_DISPOSITION_*</code> flags. </td></tr>
+    <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#ab5751508119f873b5af476ac9ec505a9" title="Cleanup Dokan API callback.">Cleanup</a> </dd></dl>
+
+</div>
+</div>
+<a id="a27637e0d84a9fffc63bbe504a39675e7" name="a27637e0d84a9fffc63bbe504a39675e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27637e0d84a9fffc63bbe504a39675e7">&#9670;&#160;</a></span>SetFileSecurity</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetFileSecurity(_In_ LPCWSTR FileName, _In_ PSECURITY_INFORMATION SecurityInformation, _In_ PSECURITY_DESCRIPTOR SecurityDescriptor, _In_ ULONG BufferLength, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -751,33 +723,31 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#affd9645447dde8ff268ac7e0a7e3945a" title="GetFileSecurity Dokan API callback.">GetFileSecurity</a> </dd>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a4a44c946dd2859af0b54a70d2656c889" title="GetFileSecurity Dokan API callback.">GetFileSecurity</a> </dd>
 <dd>
 <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa379577(v=vs.85).aspx">SetFileSecurity function (MSDN)</a> </dd></dl>
 
 </div>
 </div>
-<a id="ae373e5369085317204389c7aaaf6edb8" name="ae373e5369085317204389c7aaaf6edb8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae373e5369085317204389c7aaaf6edb8">&#9670;&#160;</a></span>SetFileTime</h2>
+<a id="aa7f8cd1db27b53bb235e05f05f7e4bdf" name="aa7f8cd1db27b53bb235e05f05f7e4bdf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7f8cd1db27b53bb235e05f05f7e4bdf">&#9670;&#160;</a></span>SetValidDataLength</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetFileTime(LPCWSTR FileName, CONST FILETIME *CreationTime, CONST FILETIME *LastAccessTime, CONST FILETIME *LastWriteTime, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetValidDataLength(_In_ LPCWSTR FileName, _In_ LONGLONG ValidDataLength, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>SetFileTime Dokan API callback. </p>
-<p>Set file attributes on a specific file</p>
+<p>SetValidDataLength Dokan API callback. </p>
+<p>Sets the valid data length (VDL) of a file via <code>FileValidDataLengthInformation</code>. Optional callback: leave <code>NULL</code> to return <code>STATUS_NOT_IMPLEMENTED</code>. Dokan centrally validates that the target is not a directory, <em class="arg">ValidDataLength</em> is non-negative, and the handle was opened with <code>SeManageVolumePrivilege</code> enabled.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
-    <tr><td class="paramname">CreationTime</td><td>Creation FILETIME. </td></tr>
-    <tr><td class="paramname">LastAccessTime</td><td>LastAccess FILETIME. </td></tr>
-    <tr><td class="paramname">LastWriteTime</td><td>LastWrite FILETIME. </td></tr>
-    <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
+    <tr><td class="paramname">ValidDataLength</td><td>New valid data length in bytes. </td></tr>
+    <tr><td class="paramname">DokanFileInfo</td><td>Information about the file. </td></tr>
   </table>
   </dd>
 </dl>
@@ -785,14 +755,14 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 
 </div>
 </div>
-<a id="ab181becb6f42bdbd65dabd7ad0152bd7" name="ab181becb6f42bdbd65dabd7ad0152bd7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab181becb6f42bdbd65dabd7ad0152bd7">&#9670;&#160;</a></span>UnlockFile</h2>
+<a id="a7502b61384479e4a6c50f0e1ec6fab31" name="a7502b61384479e4a6c50f0e1ec6fab31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7502b61384479e4a6c50f0e1ec6fab31">&#9670;&#160;</a></span>UnlockFile</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::UnlockFile(LPCWSTR FileName, LONGLONG ByteOffset, LONGLONG Length, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::UnlockFile(_In_ LPCWSTR FileName, _In_ LONGLONG ByteOffset, _In_ LONGLONG Length, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -809,18 +779,18 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#aeb1651667cadf8068ca802236b2978ec" title="LockFile Dokan API callback.">LockFile</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a390ac0622537cd8cd61fad4a77e309ca" title="LockFile Dokan API callback.">LockFile</a> </dd></dl>
 
 </div>
 </div>
-<a id="ab150ca81060acffe6e5d0b87c9a9b90d" name="ab150ca81060acffe6e5d0b87c9a9b90d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab150ca81060acffe6e5d0b87c9a9b90d">&#9670;&#160;</a></span>Unmounted</h2>
+<a id="a1972f54d084f59317934e8b50e24b0a2" name="a1972f54d084f59317934e8b50e24b0a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1972f54d084f59317934e8b50e24b0a2">&#9670;&#160;</a></span>Unmounted</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::Unmounted(PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::Unmounted(_Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -834,25 +804,25 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or <code>NTSTATUS</code> appropriate to the request result. The value is currently not used by the library. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#ae68fe49e7cb2cbde7aadc783fffa1307" title="Mounted Dokan API callback.">Mounted</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a5098be0b11370b4d691be6ca3d0c130d" title="Mounted Dokan API callback.">Mounted</a> </dd></dl>
 
 </div>
 </div>
-<a id="a2ee913b25034827f6b35c43a1225666c" name="a2ee913b25034827f6b35c43a1225666c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2ee913b25034827f6b35c43a1225666c">&#9670;&#160;</a></span>WriteFile</h2>
+<a id="ae1fd9222427e86f97b906bcf2350f264" name="ae1fd9222427e86f97b906bcf2350f264"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1fd9222427e86f97b906bcf2350f264">&#9670;&#160;</a></span>WriteFile</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::WriteFile(LPCWSTR FileName, LPCVOID Buffer, DWORD NumberOfBytesToWrite, LPDWORD NumberOfBytesWritten, LONGLONG Offset, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::WriteFile(_In_ LPCWSTR FileName, _In_ LPCVOID Buffer, _In_ DWORD NumberOfBytesToWrite, _Out_ LPDWORD NumberOfBytesWritten, _In_ LONGLONG Offset, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>WriteFile Dokan API callback. </p>
-<p>WriteFile callback on the file previously opened in <a class="el" href="#aa1d34023f9187ed6b62c10003f7b99d5" title="CreateFile Dokan API callback.">DOKAN_OPERATIONS.ZwCreateFile</a> It can be called by different threads at the same time, sp the write/context has to be thread safe.</p>
-<p>When apps make use of memory mapped files ( <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a9848c91781eb39690963cdf5fadb1663">DOKAN_FILE_INFO.PagingIo</a> ), <a class="el" href="#a2ee913b25034827f6b35c43a1225666c" title="WriteFile Dokan API callback.">DOKAN_OPERATIONS.WriteFile</a> or <a class="el" href="#a395ea30a11214edd113b3cd55b5759cd" title="ReadFile Dokan API callback.">DOKAN_OPERATIONS.ReadFile</a> functions may be invoked after <a class="el" href="#ac083a7245aea5ac05b46f095928eac9c" title="Cleanup Dokan API callback.">DOKAN_OPERATIONS.Cleanup</a> in order to complete the I/O operations. The file system application should also properly work in this case. This type of request should follow Windows rules like not extending the current file size.</p>
+<p>WriteFile callback on the file previously opened in <a class="el" href="#a2aee5e6875191c19018262cde2cc33f9" title="CreateFile Dokan API callback.">DOKAN_OPERATIONS.ZwCreateFile</a> It can be called by different threads at the same time, so the write/context has to be thread safe.</p>
+<p>When apps make use of memory mapped files ( <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a9848c91781eb39690963cdf5fadb1663">DOKAN_FILE_INFO.PagingIo</a> ), <a class="el" href="#ae1fd9222427e86f97b906bcf2350f264" title="WriteFile Dokan API callback.">DOKAN_OPERATIONS.WriteFile</a> or <a class="el" href="#a88a8f7b7c69a7ae37cf8cd2f6f8f1950" title="ReadFile Dokan API callback.">DOKAN_OPERATIONS.ReadFile</a> functions may be invoked after <a class="el" href="#ab5751508119f873b5af476ac9ec505a9" title="Cleanup Dokan API callback.">DOKAN_OPERATIONS.Cleanup</a> in order to complete the I/O operations. The file system application should also properly work in this case. This type of request should follow Windows rules like not extending the current file size.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
@@ -865,27 +835,27 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>STATUS_SUCCESS</code> on success or NTSTATUS appropriate to the request result. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a395ea30a11214edd113b3cd55b5759cd" title="ReadFile Dokan API callback.">ReadFile</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a88a8f7b7c69a7ae37cf8cd2f6f8f1950" title="ReadFile Dokan API callback.">ReadFile</a> </dd></dl>
 
 </div>
 </div>
-<a id="aa1d34023f9187ed6b62c10003f7b99d5" name="aa1d34023f9187ed6b62c10003f7b99d5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa1d34023f9187ed6b62c10003f7b99d5">&#9670;&#160;</a></span>ZwCreateFile</h2>
+<a id="a2aee5e6875191c19018262cde2cc33f9" name="a2aee5e6875191c19018262cde2cc33f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2aee5e6875191c19018262cde2cc33f9">&#9670;&#160;</a></span>ZwCreateFile</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::ZwCreateFile(LPCWSTR FileName, PDOKAN_IO_SECURITY_CONTEXT SecurityContext, ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG ShareAccess, ULONG CreateDisposition, ULONG CreateOptions, PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::ZwCreateFile(_In_ LPCWSTR FileName, _In_ PDOKAN_IO_SECURITY_CONTEXT SecurityContext, _In_ ACCESS_MASK DesiredAccess, _In_ ULONG FileAttributes, _In_ ULONG ShareAccess, _In_ ULONG CreateDisposition, _In_ ULONG CreateOptions, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>CreateFile Dokan API callback. </p>
 <p>CreateFile is called each time a request is made on a file system object.</p>
-<p>In case <code>OPEN_ALWAYS</code> &amp; <code>CREATE_ALWAYS</code> are successfully opening an existing file, <code>STATUS_OBJECT_NAME_COLLISION</code> should be returned instead of <code>STATUS_SUCCESS</code> . This will inform Dokan that the file has been opened and not created during the request.</p>
+<p>When <code>FILE_OPEN_IF</code>, <code>FILE_OVERWRITE_IF</code>, or <code>FILE_SUPERSEDE</code> successfully opens an existing file, <code>STATUS_OBJECT_NAME_COLLISION</code> should be returned instead of <code>STATUS_SUCCESS</code> . This will inform Dokan that the file has been opened and not created during the request.</p>
 <p>If the file is a directory, CreateFile is also called. In this case, CreateFile should return <code>STATUS_SUCCESS</code> when that directory can be opened and <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a59e9f25b2df70b7b94c2e1ffcd3df840">DOKAN_FILE_INFO.IsDirectory</a> has to be set to <code>TRUE</code>. On the other hand, if <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a59e9f25b2df70b7b94c2e1ffcd3df840">DOKAN_FILE_INFO.IsDirectory</a> is set to <code>TRUE</code> but the path targets a file, <code>STATUS_NOT_A_DIRECTORY</code> must be returned.</p>
-<p><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd">DOKAN_FILE_INFO.Context</a> can be used to store Data (like <code>HANDLE</code>) that can be retrieved in all other requests related to the Context. To avoid memory leak, Context needs to be released in <a class="el" href="#ac083a7245aea5ac05b46f095928eac9c" title="Cleanup Dokan API callback.">DOKAN_OPERATIONS.Cleanup</a>.</p>
+<p><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd">DOKAN_FILE_INFO.Context</a> can be used to store per-open state (like a <code>HANDLE</code> or a heap-allocated context struct) that can be retrieved in all other requests related to the handle. Any underlying OS file handle should be closed in <a class="el" href="#ab5751508119f873b5af476ac9ec505a9" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a> so share modes are released synchronously on <code>CloseHandle</code>, while heap-allocated Context memory must remain valid for post-cleanup paging I/O and be freed in <a class="el" href="#a9313cca13b822f9593d0637c619d1526" title="DOKAN_OPERATIONS::CloseFile">DOKAN_OPERATIONS::CloseFile</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>

@@ -133,10 +133,26 @@ Data Fields</h2></td></tr>
 <tr class="memitem:ab84fc040859543b7bd81ddb480d9f9a4" id="r_ab84fc040859543b7bd81ddb480d9f9a4"><td class="memItemLeft">UCHAR&#160;</td><td class="memItemRight"><a class="el" href="#ab84fc040859543b7bd81ddb480d9f9a4">SynchronousIo</a></td></tr>
 <tr class="memitem:ae714470f93942f19a73f9c15bc031746" id="r_ae714470f93942f19a73f9c15bc031746"><td class="memItemLeft">UCHAR&#160;</td><td class="memItemRight"><a class="el" href="#ae714470f93942f19a73f9c15bc031746">Nocache</a></td></tr>
 <tr class="memitem:a1ddeeefe1bf5ae462389f32eb6dd303a" id="r_a1ddeeefe1bf5ae462389f32eb6dd303a"><td class="memItemLeft">UCHAR&#160;</td><td class="memItemRight"><a class="el" href="#a1ddeeefe1bf5ae462389f32eb6dd303a">WriteToEndOfFile</a></td></tr>
+<tr class="memitem:a9820ea831666cafe2ecabad4159a9de9" id="r_a9820ea831666cafe2ecabad4159a9de9"><td class="memItemLeft">UCHAR&#160;</td><td class="memItemRight"><a class="el" href="#a9820ea831666cafe2ecabad4159a9de9">CaseSensitive</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Dokan file information on the current operation. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
+<a id="a9820ea831666cafe2ecabad4159a9de9" name="a9820ea831666cafe2ecabad4159a9de9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9820ea831666cafe2ecabad4159a9de9">&#9670;&#160;</a></span>CaseSensitive</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">UCHAR PDOKAN_FILE_INFO::CaseSensitive</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>TRUE if the current request carries SL_CASE_SENSITIVE (i.e. opened without OBJ_CASE_INSENSITIVE, such as FILE_FLAG_POSIX_SEMANTICS). Populated only during <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> (<code>FALSE</code> on subsequent callbacks); filesystems that need it later must persist it in <a class="el" href="#a318f415c3fe401e3949fa31ff1d4cecd" title="Context">Context</a>. Note: the current <code>dokan3.sys</code> driver still keys FCBs by mount-wide case sensitivity (<code>DOKAN_OPTION_CASE_SENSITIVE</code>), so filesystems must not resolve distinct case-colliding files on a case-insensitive mount until a future <code>dokan3.sys</code> update adds per-request FCB case keying. </p>
+
+</div>
+</div>
 <a id="a318f415c3fe401e3949fa31ff1d4cecd" name="a318f415c3fe401e3949fa31ff1d4cecd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a318f415c3fe401e3949fa31ff1d4cecd">&#9670;&#160;</a></span>Context</h2>
 
@@ -163,8 +179,8 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Flag if the file has to be deleted during <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ac083a7245aea5ac05b46f095928eac9c" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a> event.</p>
-<p>If a prior <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa1d34023f9187ed6b62c10003f7b99d5" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> call with <code>FILE_FLAG_DELETE_ON_CLOSE</code> or <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a6637d01503c215e319afbc269ac8cb79" title="DOKAN_OPERATIONS::DeleteFile">DOKAN_OPERATIONS::DeleteFile</a> / <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aead58f066a6aaed6dc649b663c70c83e" title="DOKAN_OPERATIONS::DeleteDirectory">DOKAN_OPERATIONS::DeleteDirectory</a> with <a class="el" href="#a876b7f9015f341d71ad283e35f90137b">DOKAN_FILE_INFO.DeletePending</a> set to <code>TRUE</code> succeed on an object, the last handle open on that object will have this variable set to <code>TRUE</code> and therefore will have to delete the object. </p>
+<p>Flag if the file has to be deleted during <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab5751508119f873b5af476ac9ec505a9" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a> event.</p>
+<p>If a prior <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> call with <code>FILE_DELETE_ON_CLOSE</code> or <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#abf48f216beedfa4aef92563ccec636d4" title="DOKAN_OPERATIONS::SetFileDisposition">DOKAN_OPERATIONS::SetFileDisposition</a> with <code>FILE_DISPOSITION_DELETE</code> set succeeds on an object, the last handle open on that object will have this variable set to <code>TRUE</code> and therefore will have to delete the object. </p>
 
 </div>
 </div>
@@ -209,7 +225,7 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Requesting a directory file. Must be set in <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa1d34023f9187ed6b62c10003f7b99d5" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> if the file appears to be a folder. </p>
+<p>Requesting a directory file. Must be set in <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> if the file appears to be a folder. </p>
 
 </div>
 </div>
