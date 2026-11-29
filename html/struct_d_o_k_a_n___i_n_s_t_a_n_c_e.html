@@ -140,6 +140,8 @@ Data Fields</h2></td></tr>
 <tr class="memitem:a34581f8dfcb149c54b6455dc35da260c" id="r_a34581f8dfcb149c54b6455dc35da260c"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#a34581f8dfcb149c54b6455dc35da260c">FileSystemStopped</a></td></tr>
 <tr class="memitem:a092309afd39ad8734239ea4b307cc371" id="r_a092309afd39ad8734239ea4b307cc371"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#a092309afd39ad8734239ea4b307cc371">AllowIpcBatching</a></td></tr>
 <tr class="memitem:a4f975f582e7b8061b0f8571fc10df448" id="r_a4f975f582e7b8061b0f8571fc10df448"><td class="memItemLeft">LONG&#160;</td><td class="memItemRight"><a class="el" href="#a4f975f582e7b8061b0f8571fc10df448">UnmountedCalled</a></td></tr>
+<tr class="memitem:a6f39412a5d3340aed3fd925fe6247e80" id="r_a6f39412a5d3340aed3fd925fe6247e80"><td class="memItemLeft">volatile LONG&#160;</td><td class="memItemRight"><a class="el" href="#a6f39412a5d3340aed3fd925fe6247e80">VolumeSerialCached</a></td></tr>
+<tr class="memitem:a39917c461639aec67852bf1d7e697178" id="r_a39917c461639aec67852bf1d7e697178"><td class="memItemLeft">volatile LONG&#160;</td><td class="memItemRight"><a class="el" href="#a39917c461639aec67852bf1d7e697178">CachedVolumeSerialNumber</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Dokan mount instance informations. </p>
@@ -161,6 +163,21 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Whether IPC event batching is enabled for this mount instance </p>
+
+</div>
+</div>
+<a id="a39917c461639aec67852bf1d7e697178" name="a39917c461639aec67852bf1d7e697178"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39917c461639aec67852bf1d7e697178">&#9670;&#160;</a></span>CachedVolumeSerialNumber</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile LONG PDOKAN_INSTANCE::CachedVolumeSerialNumber</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Cached volume serial number populated from GetVolumeInformation. </p>
 
 </div>
 </div>
@@ -416,6 +433,21 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Whether the Unmounted notification was called. Only the first incrementer thread will call it. </p>
+
+</div>
+</div>
+<a id="a6f39412a5d3340aed3fd925fe6247e80" name="a6f39412a5d3340aed3fd925fe6247e80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f39412a5d3340aed3fd925fe6247e80">&#9670;&#160;</a></span>VolumeSerialCached</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile LONG PDOKAN_INSTANCE::VolumeSerialCached</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Non-zero once CachedVolumeSerialNumber holds a valid volume serial. </p>
 
 </div>
 </div>

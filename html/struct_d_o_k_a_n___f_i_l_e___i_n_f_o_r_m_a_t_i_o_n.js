@@ -10,6 +10,5 @@ var struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n =
     [ "LastAccessTime", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a48c2dd319276ef554b7b7ec11e71ac7f", null ],
     [ "LastWriteTime", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a2244deaaeea00cc172a1fb4ba10d92b6", null ],
     [ "NumberOfLinks", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a57def4a4afa263d0263b38729204f338", null ],
-    [ "ReparseTag", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a69f57e90f46e778c7a84dcb147483c03", null ],
-    [ "VolumeSerialNumber", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a7be01324c58039581f4a47f904a82e41", null ]
+    [ "ReparseTag", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a69f57e90f46e778c7a84dcb147483c03", null ]
 ];

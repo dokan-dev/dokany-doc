@@ -1,5 +1,5 @@
 var struct_d_o_k_a_n___f_i_l_l___f_i_n_d___c_o_n_t_e_x_t =
 [
-    [ "AllocationFailed", "struct_d_o_k_a_n___f_i_l_l___f_i_n_d___c_o_n_t_e_x_t.html#a238c2e23b75efcd054768df0830835bb", null ],
-    [ "DirList", "struct_d_o_k_a_n___f_i_l_l___f_i_n_d___c_o_n_t_e_x_t.html#aeba7a7c27c7144b0d1c270a8c53261de", null ]
+    [ "DirList", "struct_d_o_k_a_n___f_i_l_l___f_i_n_d___c_o_n_t_e_x_t.html#a9a0b07f0c258086f00c0ec71f1b8d8d4", null ],
+    [ "FillError", "struct_d_o_k_a_n___f_i_l_l___f_i_n_d___c_o_n_t_e_x_t.html#a9981066c78b60b78cc182ea89e9d04d6", null ]
 ];

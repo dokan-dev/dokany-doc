@@ -140,8 +140,8 @@ Data Fields</h2></td></tr>
 <tr class="memdesc:a73507286df172c7cd1d494919ddcdc97"><td class="mdescLeft">&#160;</td><td class="mdescRight">FindFiles Dokan API callback.  <br /></td></tr>
 <tr class="memitem:a5b1745eaad0ad5e28a3ed6befaa4dbce" id="r_a5b1745eaad0ad5e28a3ed6befaa4dbce"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a5b1745eaad0ad5e28a3ed6befaa4dbce">FindFilesWithPattern</a> (_In_ LPCWSTR PathName, _In_ LPCWSTR SearchPattern, _In_ <a class="el" href="dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217">PFillFindData</a> FillFindData, _In_ ULONG FindFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
 <tr class="memdesc:a5b1745eaad0ad5e28a3ed6befaa4dbce"><td class="mdescLeft">&#160;</td><td class="mdescRight">FindFilesWithPattern Dokan API callback.  <br /></td></tr>
-<tr class="memitem:a85d8432e5e702bca2a347eebe2f2eb02" id="r_a85d8432e5e702bca2a347eebe2f2eb02"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a85d8432e5e702bca2a347eebe2f2eb02">SetFileBasicInformation</a> (_In_ LPCWSTR FileName, _In_ const <a class="el" href="struct_f_i_l_e___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html">FILE_BASIC_INFORMATION</a> *BasicInfo, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:a85d8432e5e702bca2a347eebe2f2eb02"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetFileBasicInformation Dokan API callback.  <br /></td></tr>
+<tr class="memitem:a5ba6a013d523bf537ee33309ab6d6507" id="r_a5ba6a013d523bf537ee33309ab6d6507"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a5ba6a013d523bf537ee33309ab6d6507">SetFileBasicInformation</a> (_In_ LPCWSTR FileName, _In_ const <a class="el" href="struct_d_o_k_a_n___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html">DOKAN_BASIC_INFORMATION</a> *BasicInfo, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memdesc:a5ba6a013d523bf537ee33309ab6d6507"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetFileBasicInformation Dokan API callback.  <br /></td></tr>
 <tr class="memitem:abf48f216beedfa4aef92563ccec636d4" id="r_abf48f216beedfa4aef92563ccec636d4"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#abf48f216beedfa4aef92563ccec636d4">SetFileDisposition</a> (_In_ LPCWSTR FileName, _In_ ULONG DispositionFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
 <tr class="memdesc:abf48f216beedfa4aef92563ccec636d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetFileDisposition Dokan API callback.  <br /></td></tr>
 <tr class="memitem:af7f626f1675ef457ce101dd936a1318e" id="r_af7f626f1675ef457ce101dd936a1318e"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#af7f626f1675ef457ce101dd936a1318e">MoveFile</a> (_In_ LPCWSTR FileName, _In_ LPCWSTR NewFileName, _In_ ULONG RenameFlags, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
@@ -168,7 +168,7 @@ Data Fields</h2></td></tr>
 <tr class="memdesc:a4a44c946dd2859af0b54a70d2656c889"><td class="mdescLeft">&#160;</td><td class="mdescRight">GetFileSecurity Dokan API callback.  <br /></td></tr>
 <tr class="memitem:a27637e0d84a9fffc63bbe504a39675e7" id="r_a27637e0d84a9fffc63bbe504a39675e7"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a27637e0d84a9fffc63bbe504a39675e7">SetFileSecurity</a> (_In_ LPCWSTR FileName, _In_ PSECURITY_INFORMATION SecurityInformation, _In_ PSECURITY_DESCRIPTOR SecurityDescriptor, _In_ ULONG BufferLength, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
 <tr class="memdesc:a27637e0d84a9fffc63bbe504a39675e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetFileSecurity Dokan API callback.  <br /></td></tr>
-<tr class="memitem:a1285df5fedda2272b9707b833ebf9b1c" id="r_a1285df5fedda2272b9707b833ebf9b1c"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a1285df5fedda2272b9707b833ebf9b1c">FindStreams</a> (_In_ LPCWSTR FileName, _In_ <a class="el" href="dokan_8h.html#a94f0efbe335c0cd9dce15218d358a7f6">PFillFindStreamData</a> FillFindStreamData, _In_ PVOID FindStreamContext, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
+<tr class="memitem:a1285df5fedda2272b9707b833ebf9b1c" id="r_a1285df5fedda2272b9707b833ebf9b1c"><td class="memItemLeft">NTSTATUS(*)&#160;</td><td class="memItemRight"><a class="el" href="#a1285df5fedda2272b9707b833ebf9b1c">FindStreams</a> (_In_ LPCWSTR FileName, _In_ <a class="el" href="dokan_8h.html#a53e0586fd2ea4a0cd5067077bd69beef">PFillFindStreamData</a> FillFindStreamData, _In_ PVOID FindStreamContext, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
 <tr class="memdesc:a1285df5fedda2272b9707b833ebf9b1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">FindStreams Dokan API callback.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -298,7 +298,7 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::FindStreams(_In_ LPCWSTR FileName, _In_ <a class="el" href="dokan_8h.html#a94f0efbe335c0cd9dce15218d358a7f6">PFillFindStreamData</a> FillFindStreamData, _In_ PVOID FindStreamContext, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::FindStreams(_In_ LPCWSTR FileName, _In_ <a class="el" href="dokan_8h.html#a53e0586fd2ea4a0cd5067077bd69beef">PFillFindStreamData</a> FillFindStreamData, _In_ PVOID FindStreamContext, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -309,7 +309,7 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
-    <tr><td class="paramname">FillFindStreamData</td><td>Callback that has to be called with PWIN32_FIND_STREAM_DATA that contain stream information. </td></tr>
+    <tr><td class="paramname">FillFindStreamData</td><td>Callback invoked with each <a class="el" href="struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html" title="DOKAN_STREAM_DATA">DOKAN_STREAM_DATA</a> entry. </td></tr>
     <tr><td class="paramname">FindStreamContext</td><td>Context for the event to pass to the callback FillFindStreamData. </td></tr>
     <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
   </table>
@@ -453,6 +453,7 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 <p>VolumeName length can be anything that fit in the provided buffer. But some Windows component expect it to be no longer than 32 characters that why it is recommended to set a value under this limit.</p>
 <p>FileSystemName could be anything up to 10 characters. But Windows check few feature availability based on file system name. For this, it is recommended to set NTFS or FAT here.</p>
 <p><code>FILE_READ_ONLY_VOLUME</code> is automatically added to the FileSystemFlags if <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#gaec347fdb574bc347ace4de85ea513978" title="DOKAN_OPTION_WRITE_PROTECT">DOKAN_OPTION_WRITE_PROTECT</a> was specified in <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html" title="Dokan mount options used to describe Dokan device behavior.">DOKAN_OPTIONS</a> when the volume was mounted.</p>
+<p>The returned <code class="param">VolumeSerialNumber</code> is cached per mounted instance and is also used to populate <code>FileIdInformation::VolumeSerialNumber</code>. If a <code>FileIdInformation</code> query arrives before any volume query has succeeded, Dokan may invoke <a class="el" href="#ad2ca3e737ea5b65f5668c6f4d126310f" title="GetVolumeInformation">GetVolumeInformation</a> lazily to populate the cache.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">VolumeNameBuffer</td><td>A pointer to a buffer that receives the name of a specified volume. </td></tr>
@@ -641,14 +642,14 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 
 </div>
 </div>
-<a id="a85d8432e5e702bca2a347eebe2f2eb02" name="a85d8432e5e702bca2a347eebe2f2eb02"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a85d8432e5e702bca2a347eebe2f2eb02">&#9670;&#160;</a></span>SetFileBasicInformation</h2>
+<a id="a5ba6a013d523bf537ee33309ab6d6507" name="a5ba6a013d523bf537ee33309ab6d6507"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ba6a013d523bf537ee33309ab6d6507">&#9670;&#160;</a></span>SetFileBasicInformation</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetFileBasicInformation(_In_ LPCWSTR FileName, _In_ const <a class="el" href="struct_f_i_l_e___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html">FILE_BASIC_INFORMATION</a> *BasicInfo, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
+          <td class="memname">NTSTATUS(*) PDOKAN_OPERATIONS::SetFileBasicInformation(_In_ LPCWSTR FileName, _In_ const <a class="el" href="struct_d_o_k_a_n___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html">DOKAN_BASIC_INFORMATION</a> *BasicInfo, _Inout_ PDOKAN_FILE_INFO DokanFileInfo)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -658,7 +659,7 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>File path requested by the Kernel on the FileSystem. </td></tr>
-    <tr><td class="paramname">BasicInfo</td><td>Pointer to <a class="el" href="struct_f_i_l_e___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html" title="FILE_BASIC_INFORMATION">FILE_BASIC_INFORMATION</a> containing timestamps and attributes. </td></tr>
+    <tr><td class="paramname">BasicInfo</td><td>Pointer to <a class="el" href="struct_d_o_k_a_n___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html" title="DOKAN_BASIC_INFORMATION">DOKAN_BASIC_INFORMATION</a> containing timestamps and attributes. </td></tr>
     <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
   </table>
   </dd>

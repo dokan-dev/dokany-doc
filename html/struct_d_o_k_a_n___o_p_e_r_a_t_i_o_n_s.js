@@ -16,7 +16,7 @@ var struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s =
     [ "ReadFile", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a88a8f7b7c69a7ae37cf8cd2f6f8f1950", null ],
     [ "SetAllocationSize", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ac08396cbdd833c85704337b16bfcf8aa", null ],
     [ "SetEndOfFile", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a64693bec4a74c41b9b2a2a7d0d48dbbb", null ],
-    [ "SetFileBasicInformation", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a85d8432e5e702bca2a347eebe2f2eb02", null ],
+    [ "SetFileBasicInformation", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5ba6a013d523bf537ee33309ab6d6507", null ],
     [ "SetFileDisposition", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#abf48f216beedfa4aef92563ccec636d4", null ],
     [ "SetFileSecurity", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a27637e0d84a9fffc63bbe504a39675e7", null ],
     [ "SetValidDataLength", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa7f8cd1db27b53bb235e05f05f7e4bdf", null ],

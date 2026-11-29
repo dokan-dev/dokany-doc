@@ -123,6 +123,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
 <tr class="memitem:a133cd7ff0f408bfb65eea2916c9e3e0c" id="r_a133cd7ff0f408bfb65eea2916c9e3e0c"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a133cd7ff0f408bfb65eea2916c9e3e0c">FileAttributes</a></td></tr>
+<tr class="memitem:a7cba374cc298878d9a252118d796ba10" id="r_a7cba374cc298878d9a252118d796ba10"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a7cba374cc298878d9a252118d796ba10">ReparseTag</a></td></tr>
 <tr class="memitem:a5db2a16609b6a7e7b20d30a0e79a5b8b" id="r_a5db2a16609b6a7e7b20d30a0e79a5b8b"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a5db2a16609b6a7e7b20d30a0e79a5b8b">CreationTime</a></td></tr>
 <tr class="memitem:a590323c96bd4524e82688e9c97a89e62" id="r_a590323c96bd4524e82688e9c97a89e62"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a590323c96bd4524e82688e9c97a89e62">LastAccessTime</a></td></tr>
 <tr class="memitem:a73c0eec7e65a542ff40b9618ee3926e2" id="r_a73c0eec7e65a542ff40b9618ee3926e2"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a73c0eec7e65a542ff40b9618ee3926e2">LastWriteTime</a></td></tr>
@@ -130,8 +131,7 @@ Data Fields</h2></td></tr>
 <tr class="memitem:ac3f86ce33fdd1527a74af3624765d9cd" id="r_ac3f86ce33fdd1527a74af3624765d9cd"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#ac3f86ce33fdd1527a74af3624765d9cd">AllocationSize</a></td></tr>
 <tr class="memitem:a9261c1578ae5e8a8658ccd164fbd9351" id="r_a9261c1578ae5e8a8658ccd164fbd9351"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a9261c1578ae5e8a8658ccd164fbd9351">EndOfFile</a></td></tr>
 <tr class="memitem:a81dac727585c6e5e5e772b396effc787" id="r_a81dac727585c6e5e5e772b396effc787"><td class="memItemLeft">ULONG64&#160;</td><td class="memItemRight"><a class="el" href="#a81dac727585c6e5e5e772b396effc787">FileIndex</a></td></tr>
-<tr class="memitem:a7cba374cc298878d9a252118d796ba10" id="r_a7cba374cc298878d9a252118d796ba10"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a7cba374cc298878d9a252118d796ba10">ReparseTag</a></td></tr>
-<tr class="memitem:af09cc32a2d079a5736f5039c19b54100" id="r_af09cc32a2d079a5736f5039c19b54100"><td class="memItemLeft">WCHAR&#160;</td><td class="memItemRight"><a class="el" href="#af09cc32a2d079a5736f5039c19b54100">FileName</a> [MAX_PATH]</td></tr>
+<tr class="memitem:a2419bed51e83a08b29acebbc2e312c65" id="r_a2419bed51e83a08b29acebbc2e312c65"><td class="memItemLeft">LPCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#a2419bed51e83a08b29acebbc2e312c65">FileName</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>NT-native directory entry passed to <a class="el" href="dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217" title="PFillFindData">PFillFindData</a> during directory enumeration. </p>
@@ -226,18 +226,18 @@ Data Fields</h2></td></tr>
 
 </div>
 </div>
-<a id="af09cc32a2d079a5736f5039c19b54100" name="af09cc32a2d079a5736f5039c19b54100"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af09cc32a2d079a5736f5039c19b54100">&#9670;&#160;</a></span>FileName</h2>
+<a id="a2419bed51e83a08b29acebbc2e312c65" name="a2419bed51e83a08b29acebbc2e312c65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2419bed51e83a08b29acebbc2e312c65">&#9670;&#160;</a></span>FileName</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">WCHAR PDOKAN_FIND_DATA::FileName[MAX_PATH]</td>
+          <td class="memname">LPCWSTR PDOKAN_FIND_DATA::FileName</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>NUL-terminated directory entry component name (NTFS max = 255 WCHARs). </p>
+<p>Non-empty NUL-terminated directory entry component name (at most 32767 WCHARs). Copied by <a class="el" href="dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217" title="PFillFindData">PFillFindData</a> before returning; must remain valid only for the duration of the <a class="el" href="dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217" title="PFillFindData">PFillFindData</a> call. Passing <code>NULL</code> or an empty string fails the enumeration with <code>STATUS_INVALID_PARAMETER</code>; exceeding 32767 WCHARs fails with <code>STATUS_NAME_TOO_LONG</code>. </p>
 
 </div>
 </div>

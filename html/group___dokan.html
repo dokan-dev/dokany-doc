@@ -125,10 +125,12 @@ Topics</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
+<tr class="memitem:gaf59b2a1df2ad9ad7abeb7d3927a982c7" id="r_gaf59b2a1df2ad9ad7abeb7d3927a982c7"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaf59b2a1df2ad9ad7abeb7d3927a982c7">DOKAN_MAJOR_API_VERSION</a>&#160;&#160;&#160;L&quot;3&quot;</td></tr>
 <tr class="memitem:ga62a8c5e57382c969e686a040e7cd4bf2" id="r_ga62a8c5e57382c969e686a040e7cd4bf2"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga62a8c5e57382c969e686a040e7cd4bf2">DOKAN_VERSION</a>&#160;&#160;&#160;300</td></tr>
 <tr class="memitem:gaab6d243f4854d0162867d2b6940e004b" id="r_gaab6d243f4854d0162867d2b6940e004b"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaab6d243f4854d0162867d2b6940e004b">DOKAN_MINIMUM_COMPATIBLE_VERSION</a>&#160;&#160;&#160;300</td></tr>
-<tr class="memitem:ga3e02f6c84b22b39d0458be91ca128e5b" id="r_ga3e02f6c84b22b39d0458be91ca128e5b"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga3e02f6c84b22b39d0458be91ca128e5b">DOKAN_DRIVER_NAME</a>&#160;&#160;&#160;L&quot;dokan&quot; DOKAN_MAJOR_API_VERSION L&quot;.sys&quot;</td></tr>
-<tr class="memitem:ga86ea525cad934c5998d65263e0a06bec" id="r_ga86ea525cad934c5998d65263e0a06bec"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga86ea525cad934c5998d65263e0a06bec">DOKAN_NP_NAME</a>&#160;&#160;&#160;L&quot;Dokan&quot; DOKAN_MAJOR_API_VERSION</td></tr>
+<tr class="memitem:ga3e02f6c84b22b39d0458be91ca128e5b" id="r_ga3e02f6c84b22b39d0458be91ca128e5b"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga3e02f6c84b22b39d0458be91ca128e5b">DOKAN_DRIVER_NAME</a>&#160;&#160;&#160;L&quot;dokan&quot; <a class="el" href="#gaf59b2a1df2ad9ad7abeb7d3927a982c7">DOKAN_MAJOR_API_VERSION</a> L&quot;.sys&quot;</td></tr>
+<tr class="memitem:ga86ea525cad934c5998d65263e0a06bec" id="r_ga86ea525cad934c5998d65263e0a06bec"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga86ea525cad934c5998d65263e0a06bec">DOKAN_NP_NAME</a>&#160;&#160;&#160;L&quot;Dokan&quot; <a class="el" href="#gaf59b2a1df2ad9ad7abeb7d3927a982c7">DOKAN_MAJOR_API_VERSION</a></td></tr>
+<tr class="memitem:ga865710c4d7c8cb69aab3a847ac648866" id="r_ga865710c4d7c8cb69aab3a847ac648866"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga865710c4d7c8cb69aab3a847ac648866">VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE</a>&#160;&#160;&#160;(1024 * 16)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -183,11 +185,26 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define DOKAN_DRIVER_NAME&#160;&#160;&#160;L&quot;dokan&quot; DOKAN_MAJOR_API_VERSION L&quot;.sys&quot;</td>
+          <td class="memname">#define DOKAN_DRIVER_NAME&#160;&#160;&#160;L&quot;dokan&quot; <a class="el" href="#gaf59b2a1df2ad9ad7abeb7d3927a982c7">DOKAN_MAJOR_API_VERSION</a> L&quot;.sys&quot;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 <p>Driver file name including the DOKAN_MAJOR_API_VERSION </p>
+
+</div>
+</div>
+<a id="gaf59b2a1df2ad9ad7abeb7d3927a982c7" name="gaf59b2a1df2ad9ad7abeb7d3927a982c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf59b2a1df2ad9ad7abeb7d3927a982c7">&#9670;&#160;</a></span>DOKAN_MAJOR_API_VERSION</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_MAJOR_API_VERSION&#160;&#160;&#160;L&quot;3&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Major API version string used to construct driver and service names. </p>
 
 </div>
 </div>
@@ -213,7 +230,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define DOKAN_NP_NAME&#160;&#160;&#160;L&quot;Dokan&quot; DOKAN_MAJOR_API_VERSION</td>
+          <td class="memname">#define DOKAN_NP_NAME&#160;&#160;&#160;L&quot;Dokan&quot; <a class="el" href="#gaf59b2a1df2ad9ad7abeb7d3927a982c7">DOKAN_MAJOR_API_VERSION</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -233,6 +250,21 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>The current Dokan version (300 means ver 3.0.0). <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a3a1a0f2bd42381d5eb6f53d82d473959" title="DOKAN_OPTIONS::Version">DOKAN_OPTIONS::Version</a> </p>
+
+</div>
+</div>
+<a id="ga865710c4d7c8cb69aab3a847ac648866" name="ga865710c4d7c8cb69aab3a847ac648866"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga865710c4d7c8cb69aab3a847ac648866">&#9670;&#160;</a></span>VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE&#160;&#160;&#160;(1024 * 16)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Maximum size in bytes of <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afb775f1b1063969bed1420353a5092d5" title="DOKAN_OPTIONS::VolumeSecurityDescriptor">DOKAN_OPTIONS::VolumeSecurityDescriptor</a>. </p>
 
 </div>
 </div>
@@ -351,7 +383,7 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>Allocated array of DOKAN_MOUNT_POINT_INFO (possibly with <code>*nbRead</code> == 0 when empty), or <code>NULL</code> on error. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Allocated array of <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="Active Dokan mount point entry returned by DokanGetMountPointList.">DOKAN_MOUNT_POINT_INFO</a> (possibly with <code>*nbRead</code> == 0 when empty), or <code>NULL</code> on error. </dd></dl>
 
 </div>
 </div>
@@ -659,10 +691,10 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 </div><div class="memdoc">
 
 <p>Release Mount point list resources from <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>. </p>
-<p>After <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a> call you will receive a dynamically allocated array of DOKAN_MOUNT_POINT_INFO. This array needs to be released when no longer needed by calling this function.</p>
+<p>After <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a> call you will receive a dynamically allocated array of <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="Active Dokan mount point entry returned by DokanGetMountPointList.">DOKAN_MOUNT_POINT_INFO</a>. This array needs to be released when no longer needed by calling this function.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">list</td><td>Allocated array of DOKAN_MOUNT_POINT_INFO from <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>. </td></tr>
+    <tr><td class="paramname">list</td><td>Allocated array of <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="Active Dokan mount point entry returned by DokanGetMountPointList.">DOKAN_MOUNT_POINT_INFO</a> from <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>. </td></tr>
   </table>
   </dd>
 </dl>

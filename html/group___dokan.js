@@ -2,9 +2,11 @@ var group___dokan =
 [
     [ "Dokan Notify", "group___dokan_notify.html", "group___dokan_notify" ],
     [ "DOKAN_DRIVER_NAME", "group___dokan.html#ga3e02f6c84b22b39d0458be91ca128e5b", null ],
+    [ "DOKAN_MAJOR_API_VERSION", "group___dokan.html#gaf59b2a1df2ad9ad7abeb7d3927a982c7", null ],
     [ "DOKAN_MINIMUM_COMPATIBLE_VERSION", "group___dokan.html#gaab6d243f4854d0162867d2b6940e004b", null ],
     [ "DOKAN_NP_NAME", "group___dokan.html#ga86ea525cad934c5998d65263e0a06bec", null ],
     [ "DOKAN_VERSION", "group___dokan.html#ga62a8c5e57382c969e686a040e7cd4bf2", null ],
+    [ "VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE", "group___dokan.html#ga865710c4d7c8cb69aab3a847ac648866", null ],
     [ "DokanCloseHandle", "group___dokan.html#ga0f238772042c20ff5ebf6eb3391d555d", null ],
     [ "DokanCreateFileSystem", "group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3", null ],
     [ "DokanDriverVersion", "group___dokan.html#ga51cbe6e697d53ecb91be1f3780d2bcca", null ],

@@ -126,10 +126,26 @@ Data Fields</h2></td></tr>
 <tr class="memitem:a85761836c1e29b200205bd706014525a" id="r_a85761836c1e29b200205bd706014525a"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a85761836c1e29b200205bd706014525a">LastUnalignedSize</a></td></tr>
 <tr class="memitem:ad4f6278ef602daee77bfb8323e30c3bd" id="r_ad4f6278ef602daee77bfb8323e30c3bd"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ad4f6278ef602daee77bfb8323e30c3bd">HasEntries</a></td></tr>
 <tr class="memitem:aebb44a72d22502804247b2f2fbc9822e" id="r_aebb44a72d22502804247b2f2fbc9822e"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#aebb44a72d22502804247b2f2fbc9822e">Overflowed</a></td></tr>
+<tr class="memitem:a44c319f4c64e9aa621703ea30adc29f0" id="r_a44c319f4c64e9aa621703ea30adc29f0"><td class="memItemLeft">NTSTATUS&#160;</td><td class="memItemRight"><a class="el" href="#a44c319f4c64e9aa621703ea30adc29f0">EntryError</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Context for filling <a class="el" href="struct_f_i_l_e___s_t_r_e_a_m___i_n_f_o_r_m_a_t_i_o_n.html" title="Used to enumerate the streams for a file.">FILE_STREAM_INFORMATION</a> entries during a FindStreams dispatch. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
+<a id="a44c319f4c64e9aa621703ea30adc29f0" name="a44c319f4c64e9aa621703ea30adc29f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44c319f4c64e9aa621703ea30adc29f0">&#9670;&#160;</a></span>EntryError</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">NTSTATUS PDOKAN_FIND_STREAM_CONTEXT::EntryError</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Non-zero NTSTATUS latched when a callback passes an invalid entry. </p>
+
+</div>
+</div>
 <a id="ad4f6278ef602daee77bfb8323e30c3bd" name="ad4f6278ef602daee77bfb8323e30c3bd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad4f6278ef602daee77bfb8323e30c3bd">&#9670;&#160;</a></span>HasEntries</h2>
 

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Dokan: PFILE_STANDARD_LINK_INFORMATION Struct Reference</title>
+<title>Dokan: PDOKAN_BASIC_INFORMATION Struct Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html','',''); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a_n___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
@@ -111,88 +111,104 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_f_i_l_e
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">PFILE_STANDARD_LINK_INFORMATION Struct Reference</div></div>
+  <div class="headertitle"><div class="title">PDOKAN_BASIC_INFORMATION Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>Used to query link information for a file.  
+<p>NT-native timestamps and file attributes passed to <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5ba6a013d523bf537ee33309ab6d6507" title="DOKAN_OPERATIONS::SetFileBasicInformation">DOKAN_OPERATIONS::SetFileBasicInformation</a>.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="fileinfo_8h_source.html">fileinfo.h</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="dokan_8h_source.html">dokan.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
-<tr class="memitem:a86dab8cb2069fef0b2b8cf88624226f5" id="r_a86dab8cb2069fef0b2b8cf88624226f5"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a86dab8cb2069fef0b2b8cf88624226f5">NumberOfAccessibleLinks</a></td></tr>
-<tr class="memitem:ad173ae47df81b23b2df1dea58fa38059" id="r_ad173ae47df81b23b2df1dea58fa38059"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#ad173ae47df81b23b2df1dea58fa38059">TotalNumberOfLinks</a></td></tr>
-<tr class="memitem:adec75a165bd11b0c6cc9e9b68763eebc" id="r_adec75a165bd11b0c6cc9e9b68763eebc"><td class="memItemLeft">BOOLEAN&#160;</td><td class="memItemRight"><a class="el" href="#adec75a165bd11b0c6cc9e9b68763eebc">DeletePending</a></td></tr>
-<tr class="memitem:a72e6fcf8774473abcb5d0a8184af7850" id="r_a72e6fcf8774473abcb5d0a8184af7850"><td class="memItemLeft">BOOLEAN&#160;</td><td class="memItemRight"><a class="el" href="#a72e6fcf8774473abcb5d0a8184af7850">Directory</a></td></tr>
+<tr class="memitem:aaecbb2d2be543436d4d803a1376ce253" id="r_aaecbb2d2be543436d4d803a1376ce253"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#aaecbb2d2be543436d4d803a1376ce253">CreationTime</a></td></tr>
+<tr class="memitem:a4c921570aaaa5a10817cbc87d5cf6143" id="r_a4c921570aaaa5a10817cbc87d5cf6143"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a4c921570aaaa5a10817cbc87d5cf6143">LastAccessTime</a></td></tr>
+<tr class="memitem:ae21647d6bcc348c5e4e39d7673409e44" id="r_ae21647d6bcc348c5e4e39d7673409e44"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#ae21647d6bcc348c5e4e39d7673409e44">LastWriteTime</a></td></tr>
+<tr class="memitem:a2b1bfd797973a17a0eb07141ed2a7d64" id="r_a2b1bfd797973a17a0eb07141ed2a7d64"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a2b1bfd797973a17a0eb07141ed2a7d64">ChangeTime</a></td></tr>
+<tr class="memitem:a7789319f83f6c3470a14e226e50b01d3" id="r_a7789319f83f6c3470a14e226e50b01d3"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a7789319f83f6c3470a14e226e50b01d3">FileAttributes</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Used to query link information for a file. </p>
-<p>The struct is requested during IRP_MJ_QUERY_INFORMATION with query FileStandardLinkInformation </p>
+<div class="textblock"><p>NT-native timestamps and file attributes passed to <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5ba6a013d523bf537ee33309ab6d6507" title="DOKAN_OPERATIONS::SetFileBasicInformation">DOKAN_OPERATIONS::SetFileBasicInformation</a>. </p>
+<p>Per [MS-FSCC], a timestamp value of 0 leaves that timestamp unchanged, -1 freezes automatic updates on the handle, and -2 restores automatic updates. A <a class="el" href="#a7789319f83f6c3470a14e226e50b01d3" title="FileAttributes">FileAttributes</a> value of 0 leaves file attributes unchanged. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
-<a id="adec75a165bd11b0c6cc9e9b68763eebc" name="adec75a165bd11b0c6cc9e9b68763eebc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adec75a165bd11b0c6cc9e9b68763eebc">&#9670;&#160;</a></span>DeletePending</h2>
+<a id="a2b1bfd797973a17a0eb07141ed2a7d64" name="a2b1bfd797973a17a0eb07141ed2a7d64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b1bfd797973a17a0eb07141ed2a7d64">&#9670;&#160;</a></span>ChangeTime</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">BOOLEAN PFILE_STANDARD_LINK_INFORMATION::DeletePending</td>
+          <td class="memname">LARGE_INTEGER PDOKAN_BASIC_INFORMATION::ChangeTime</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>TRUE to indicate that a file deletion has been requested; otherwise FALSE. </p>
+<p>File metadata change time (100-nanosecond intervals since January 1, 1601 UTC), or 0 / -1 / -2. </p>
 
 </div>
 </div>
-<a id="a72e6fcf8774473abcb5d0a8184af7850" name="a72e6fcf8774473abcb5d0a8184af7850"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a72e6fcf8774473abcb5d0a8184af7850">&#9670;&#160;</a></span>Directory</h2>
+<a id="aaecbb2d2be543436d4d803a1376ce253" name="aaecbb2d2be543436d4d803a1376ce253"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaecbb2d2be543436d4d803a1376ce253">&#9670;&#160;</a></span>CreationTime</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">BOOLEAN PFILE_STANDARD_LINK_INFORMATION::Directory</td>
+          <td class="memname">LARGE_INTEGER PDOKAN_BASIC_INFORMATION::CreationTime</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>TRUE to indicate that the file is a directory; otherwise FALSE. </p>
+<p>File creation time (100-nanosecond intervals since January 1, 1601 UTC), or 0 / -1 / -2. </p>
 
 </div>
 </div>
-<a id="a86dab8cb2069fef0b2b8cf88624226f5" name="a86dab8cb2069fef0b2b8cf88624226f5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a86dab8cb2069fef0b2b8cf88624226f5">&#9670;&#160;</a></span>NumberOfAccessibleLinks</h2>
+<a id="a7789319f83f6c3470a14e226e50b01d3" name="a7789319f83f6c3470a14e226e50b01d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7789319f83f6c3470a14e226e50b01d3">&#9670;&#160;</a></span>FileAttributes</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">ULONG PFILE_STANDARD_LINK_INFORMATION::NumberOfAccessibleLinks</td>
+          <td class="memname">ULONG PDOKAN_BASIC_INFORMATION::FileAttributes</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Number of non-deleted links to this file. </p>
+<p>Bitmask of <code>FILE_ATTRIBUTE_*</code> flags, or 0 to leave attributes unchanged. </p>
 
 </div>
 </div>
-<a id="ad173ae47df81b23b2df1dea58fa38059" name="ad173ae47df81b23b2df1dea58fa38059"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad173ae47df81b23b2df1dea58fa38059">&#9670;&#160;</a></span>TotalNumberOfLinks</h2>
+<a id="a4c921570aaaa5a10817cbc87d5cf6143" name="a4c921570aaaa5a10817cbc87d5cf6143"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c921570aaaa5a10817cbc87d5cf6143">&#9670;&#160;</a></span>LastAccessTime</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">ULONG PFILE_STANDARD_LINK_INFORMATION::TotalNumberOfLinks</td>
+          <td class="memname">LARGE_INTEGER PDOKAN_BASIC_INFORMATION::LastAccessTime</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Total number of links to this file, including files marked for deletion. </p>
+<p>File last access time (100-nanosecond intervals since January 1, 1601 UTC), or 0 / -1 / -2. </p>
+
+</div>
+</div>
+<a id="ae21647d6bcc348c5e4e39d7673409e44" name="ae21647d6bcc348c5e4e39d7673409e44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae21647d6bcc348c5e4e39d7673409e44">&#9670;&#160;</a></span>LastWriteTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">LARGE_INTEGER PDOKAN_BASIC_INFORMATION::LastWriteTime</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>File last write time (100-nanosecond intervals since January 1, 1601 UTC), or 0 / -1 / -2. </p>
 
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li><a class="el" href="fileinfo_8h_source.html">fileinfo.h</a></li>
+<li><a class="el" href="dokan_8h_source.html">dokan.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
@@ -207,7 +223,7 @@ Data Fields</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="struct_f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html">PFILE_STANDARD_LINK_INFORMATION</a></li>
+    <li class="navelem"><a href="struct_d_o_k_a_n___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html">PDOKAN_BASIC_INFORMATION</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>

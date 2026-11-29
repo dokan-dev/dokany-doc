@@ -115,44 +115,44 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a
 </div><!--header-->
 <div class="contents">
 
-<p>Per-dispatch fill context passed via <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a319c1f5f2461f9fb7cce851dbcb8d7d2">DOKAN_FILE_INFO.ProcessingContext</a> so DokanFillFileData can latch allocation failure even when a filesystem ignores its non-zero return value.  
+<p>Per-dispatch fill context passed via <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a319c1f5f2461f9fb7cce851dbcb8d7d2">DOKAN_FILE_INFO.ProcessingContext</a> so DokanFillFileData can latch allocation or validation failures even when a filesystem ignores its non-zero return value.  
  <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
-<tr class="memitem:aeba7a7c27c7144b0d1c270a8c53261de" id="r_aeba7a7c27c7144b0d1c270a8c53261de"><td class="memItemLeft">PDOKAN_VECTOR&#160;</td><td class="memItemRight"><a class="el" href="#aeba7a7c27c7144b0d1c270a8c53261de">DirList</a></td></tr>
-<tr class="memitem:a238c2e23b75efcd054768df0830835bb" id="r_a238c2e23b75efcd054768df0830835bb"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#a238c2e23b75efcd054768df0830835bb">AllocationFailed</a></td></tr>
+<tr class="memitem:a9a0b07f0c258086f00c0ec71f1b8d8d4" id="r_a9a0b07f0c258086f00c0ec71f1b8d8d4"><td class="memItemLeft">PDOKAN_DIR_LIST&#160;</td><td class="memItemRight"><a class="el" href="#a9a0b07f0c258086f00c0ec71f1b8d8d4">DirList</a></td></tr>
+<tr class="memitem:a9981066c78b60b78cc182ea89e9d04d6" id="r_a9981066c78b60b78cc182ea89e9d04d6"><td class="memItemLeft">NTSTATUS&#160;</td><td class="memItemRight"><a class="el" href="#a9981066c78b60b78cc182ea89e9d04d6">FillError</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Per-dispatch fill context passed via <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a319c1f5f2461f9fb7cce851dbcb8d7d2">DOKAN_FILE_INFO.ProcessingContext</a> so DokanFillFileData can latch allocation failure even when a filesystem ignores its non-zero return value. </p>
+<div class="textblock"><p>Per-dispatch fill context passed via <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a319c1f5f2461f9fb7cce851dbcb8d7d2">DOKAN_FILE_INFO.ProcessingContext</a> so DokanFillFileData can latch allocation or validation failures even when a filesystem ignores its non-zero return value. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
-<a id="a238c2e23b75efcd054768df0830835bb" name="a238c2e23b75efcd054768df0830835bb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a238c2e23b75efcd054768df0830835bb">&#9670;&#160;</a></span>AllocationFailed</h2>
+<a id="a9a0b07f0c258086f00c0ec71f1b8d8d4" name="a9a0b07f0c258086f00c0ec71f1b8d8d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a0b07f0c258086f00c0ec71f1b8d8d4">&#9670;&#160;</a></span>DirList</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">BOOL PDOKAN_FILL_FIND_CONTEXT::AllocationFailed</td>
+          <td class="memname">PDOKAN_DIR_LIST PDOKAN_FILL_FIND_CONTEXT::DirList</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Latched TRUE if DokanVector_PushBack fails to allocate memory. </p>
+<p>Destination directory list collecting packed entries for the chunk. </p>
 
 </div>
 </div>
-<a id="aeba7a7c27c7144b0d1c270a8c53261de" name="aeba7a7c27c7144b0d1c270a8c53261de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeba7a7c27c7144b0d1c270a8c53261de">&#9670;&#160;</a></span>DirList</h2>
+<a id="a9981066c78b60b78cc182ea89e9d04d6" name="a9981066c78b60b78cc182ea89e9d04d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9981066c78b60b78cc182ea89e9d04d6">&#9670;&#160;</a></span>FillError</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">PDOKAN_VECTOR PDOKAN_FILL_FIND_CONTEXT::DirList</td>
+          <td class="memname">NTSTATUS PDOKAN_FILL_FIND_CONTEXT::FillError</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Destination vector collecting <a class="el" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html" title="NT-native directory entry passed to PFillFindData during directory enumeration.">DOKAN_FIND_DATA</a> entries for the chunk. </p>
+<p>Non-zero NTSTATUS latched if DokanFillFileData fails (STATUS_NO_MEMORY, STATUS_INVALID_PARAMETER, or STATUS_NAME_TOO_LONG). </p>
 
 </div>
 </div>
