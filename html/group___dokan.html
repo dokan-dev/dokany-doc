@@ -134,24 +134,24 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ga601e46032af44a7053a0ed1cd7a8f910" id="r_ga601e46032af44a7053a0ed1cd7a8f910"><td class="memItemLeft">VOID&#160;</td><td class="memItemRight"><a class="el" href="#ga601e46032af44a7053a0ed1cd7a8f910">DokanInit</a> ()</td></tr>
-<tr class="memdesc:ga601e46032af44a7053a0ed1cd7a8f910"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize all required Dokan internal resources.  <br /></td></tr>
-<tr class="memitem:ga03eb16c0f047a74c180217284436d4a3" id="r_ga03eb16c0f047a74c180217284436d4a3"><td class="memItemLeft">VOID&#160;</td><td class="memItemRight"><a class="el" href="#ga03eb16c0f047a74c180217284436d4a3">DokanShutdown</a> ()</td></tr>
-<tr class="memdesc:ga03eb16c0f047a74c180217284436d4a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release all allocated resources by <a class="el" href="#ga601e46032af44a7053a0ed1cd7a8f910" title="DokanInit">DokanInit</a> when they are no longer needed.  <br /></td></tr>
+<tr class="memitem:gaca408560812d42eb6b630abe14aa2b17" id="r_gaca408560812d42eb6b630abe14aa2b17"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gaca408560812d42eb6b630abe14aa2b17">DokanInit</a> ()</td></tr>
+<tr class="memdesc:gaca408560812d42eb6b630abe14aa2b17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize all required Dokan internal resources.  <br /></td></tr>
+<tr class="memitem:ga2d4659037c0a7d9de34d0016a088666c" id="r_ga2d4659037c0a7d9de34d0016a088666c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga2d4659037c0a7d9de34d0016a088666c">DokanShutdown</a> ()</td></tr>
+<tr class="memdesc:ga2d4659037c0a7d9de34d0016a088666c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release all allocated resources by <a class="el" href="#gaca408560812d42eb6b630abe14aa2b17" title="DokanInit">DokanInit</a> when they are no longer needed.  <br /></td></tr>
 <tr class="memitem:ga099fb73df80893f9da337a2dd7a6634e" id="r_ga099fb73df80893f9da337a2dd7a6634e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga099fb73df80893f9da337a2dd7a6634e">DokanMain</a> (PDOKAN_OPTIONS DokanOptions, PDOKAN_OPERATIONS DokanOperations)</td></tr>
 <tr class="memdesc:ga099fb73df80893f9da337a2dd7a6634e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mount a new Dokan Volume.  <br /></td></tr>
-<tr class="memitem:gaf4f6361fa86397a54471eb9b5d4259c3" id="r_gaf4f6361fa86397a54471eb9b5d4259c3"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#gaf4f6361fa86397a54471eb9b5d4259c3">DokanCreateFileSystem</a> (_In_ PDOKAN_OPTIONS DokanOptions, _In_ PDOKAN_OPERATIONS DokanOperations, _Out_ DOKAN_HANDLE *DokanInstance)</td></tr>
+<tr class="memitem:gaf4f6361fa86397a54471eb9b5d4259c3" id="r_gaf4f6361fa86397a54471eb9b5d4259c3"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#gaf4f6361fa86397a54471eb9b5d4259c3">DokanCreateFileSystem</a> (_In_ PDOKAN_OPTIONS DokanOptions, _In_ PDOKAN_OPERATIONS DokanOperations, _Out_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> *DokanInstance)</td></tr>
 <tr class="memdesc:gaf4f6361fa86397a54471eb9b5d4259c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mount a new Dokan Volume.  <br /></td></tr>
-<tr class="memitem:ga4de34ef862dd5e58017f93f971e4a45a" id="r_ga4de34ef862dd5e58017f93f971e4a45a"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ga4de34ef862dd5e58017f93f971e4a45a">DokanIsFileSystemRunning</a> (_In_ DOKAN_HANDLE DokanInstance)</td></tr>
+<tr class="memitem:ga4de34ef862dd5e58017f93f971e4a45a" id="r_ga4de34ef862dd5e58017f93f971e4a45a"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ga4de34ef862dd5e58017f93f971e4a45a">DokanIsFileSystemRunning</a> (_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> DokanInstance)</td></tr>
 <tr class="memdesc:ga4de34ef862dd5e58017f93f971e4a45a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if the FileSystem is still running or not.  <br /></td></tr>
-<tr class="memitem:ga08219725d8c34a26ef88c337fdb18188" id="r_ga08219725d8c34a26ef88c337fdb18188"><td class="memItemLeft">DWORD&#160;</td><td class="memItemRight"><a class="el" href="#ga08219725d8c34a26ef88c337fdb18188">DokanWaitForFileSystemClosed</a> (_In_ DOKAN_HANDLE DokanInstance, _In_ DWORD dwMilliseconds)</td></tr>
+<tr class="memitem:ga08219725d8c34a26ef88c337fdb18188" id="r_ga08219725d8c34a26ef88c337fdb18188"><td class="memItemLeft">DWORD&#160;</td><td class="memItemRight"><a class="el" href="#ga08219725d8c34a26ef88c337fdb18188">DokanWaitForFileSystemClosed</a> (_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> DokanInstance, _In_ DWORD dwMilliseconds)</td></tr>
 <tr class="memdesc:ga08219725d8c34a26ef88c337fdb18188"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wait until the FileSystem is unmount.  <br /></td></tr>
-<tr class="memitem:gad62af4c22ee4c984251dcae1f85abf49" id="r_gad62af4c22ee4c984251dcae1f85abf49"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#gad62af4c22ee4c984251dcae1f85abf49">DokanRegisterWaitForFileSystemClosed</a> (_In_ DOKAN_HANDLE DokanInstance, _Out_ PHANDLE WaitHandle, _In_ WAITORTIMERCALLBACKFUNC Callback, _In_ PVOID Context, ULONG dwMilliseconds)</td></tr>
+<tr class="memitem:gad62af4c22ee4c984251dcae1f85abf49" id="r_gad62af4c22ee4c984251dcae1f85abf49"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#gad62af4c22ee4c984251dcae1f85abf49">DokanRegisterWaitForFileSystemClosed</a> (_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> DokanInstance, _Out_ PHANDLE WaitHandle, _In_ WAITORTIMERCALLBACKFUNC Callback, _In_ PVOID Context, ULONG dwMilliseconds)</td></tr>
 <tr class="memdesc:gad62af4c22ee4c984251dcae1f85abf49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register callback for FileSystem unmount.  <br /></td></tr>
 <tr class="memitem:gabbec14f5b5eb7276aea10d9284380f0b" id="r_gabbec14f5b5eb7276aea10d9284380f0b"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#gabbec14f5b5eb7276aea10d9284380f0b">DokanUnregisterWaitForFileSystemClosed</a> (_In_ HANDLE WaitHandle, BOOL WaitForCallbacks)</td></tr>
 <tr class="memdesc:gabbec14f5b5eb7276aea10d9284380f0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregister callback for FileSystem unmount.  <br /></td></tr>
-<tr class="memitem:ga0f238772042c20ff5ebf6eb3391d555d" id="r_ga0f238772042c20ff5ebf6eb3391d555d"><td class="memItemLeft">VOID&#160;</td><td class="memItemRight"><a class="el" href="#ga0f238772042c20ff5ebf6eb3391d555d">DokanCloseHandle</a> (_In_ DOKAN_HANDLE DokanInstance)</td></tr>
-<tr class="memdesc:ga0f238772042c20ff5ebf6eb3391d555d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmount the Dokan instance.  <br /></td></tr>
+<tr class="memitem:ga0673229d1ea1a0666c07df4953c19b86" id="r_ga0673229d1ea1a0666c07df4953c19b86"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga0673229d1ea1a0666c07df4953c19b86">DokanCloseHandle</a> (_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> DokanInstance)</td></tr>
+<tr class="memdesc:ga0673229d1ea1a0666c07df4953c19b86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmount the Dokan instance.  <br /></td></tr>
 <tr class="memitem:gae9ed3293f6830c8ace6419082434128a" id="r_gae9ed3293f6830c8ace6419082434128a"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#gae9ed3293f6830c8ace6419082434128a">DokanUnmount</a> (WCHAR DriveLetter)</td></tr>
 <tr class="memdesc:gae9ed3293f6830c8ace6419082434128a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmount a Dokan device from a driver letter.  <br /></td></tr>
 <tr class="memitem:ga5b47eeb4d113e9981b11e4c22890027f" id="r_ga5b47eeb4d113e9981b11e4c22890027f"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ga5b47eeb4d113e9981b11e4c22890027f">DokanRemoveMountPoint</a> (LPCWSTR MountPoint)</td></tr>
@@ -168,10 +168,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga09859474c6ffee4fdc318e47e30c1a03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the handle to Access Token.  <br /></td></tr>
 <tr class="memitem:gaafe0e4fde9e4a8f61c19c873ce29e2ae" id="r_gaafe0e4fde9e4a8f61c19c873ce29e2ae"><td class="memItemLeft">PDOKAN_MOUNT_POINT_INFO&#160;</td><td class="memItemRight"><a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae">DokanGetMountPointList</a> (BOOL uncOnly, PULONG nbRead)</td></tr>
 <tr class="memdesc:gaafe0e4fde9e4a8f61c19c873ce29e2ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get active Dokan mount points.  <br /></td></tr>
-<tr class="memitem:ga69a6f398c65b17c0ce908aaa23dd817c" id="r_ga69a6f398c65b17c0ce908aaa23dd817c"><td class="memItemLeft">VOID&#160;</td><td class="memItemRight"><a class="el" href="#ga69a6f398c65b17c0ce908aaa23dd817c">DokanReleaseMountPointList</a> (PDOKAN_MOUNT_POINT_INFO list)</td></tr>
-<tr class="memdesc:ga69a6f398c65b17c0ce908aaa23dd817c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release Mount point list resources from <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
-<tr class="memitem:gaf8272128a34921d9514861363f0e22c0" id="r_gaf8272128a34921d9514861363f0e22c0"><td class="memItemLeft">VOID&#160;</td><td class="memItemRight"><a class="el" href="#gaf8272128a34921d9514861363f0e22c0">DokanMapKernelToUserCreateFileFlags</a> (ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions, ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess, DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition)</td></tr>
-<tr class="memdesc:gaf8272128a34921d9514861363f0e22c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters.  <br /></td></tr>
+<tr class="memitem:ga72de144fdcaf9f047a4591be7c244917" id="r_ga72de144fdcaf9f047a4591be7c244917"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga72de144fdcaf9f047a4591be7c244917">DokanReleaseMountPointList</a> (PDOKAN_MOUNT_POINT_INFO list)</td></tr>
+<tr class="memdesc:ga72de144fdcaf9f047a4591be7c244917"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release Mount point list resources from <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
+<tr class="memitem:ga58cc5a921a84f54042f2ac04b27bbc75" id="r_ga58cc5a921a84f54042f2ac04b27bbc75"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga58cc5a921a84f54042f2ac04b27bbc75">DokanMapKernelToUserCreateFileFlags</a> (ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions, ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess, DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition)</td></tr>
+<tr class="memdesc:ga58cc5a921a84f54042f2ac04b27bbc75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters.  <br /></td></tr>
 <tr class="memitem:ga1bcba8145ee5205cd41fa5eebdffaa82" id="r_ga1bcba8145ee5205cd41fa5eebdffaa82"><td class="memItemLeft">NTSTATUS&#160;</td><td class="memItemRight"><a class="el" href="#ga1bcba8145ee5205cd41fa5eebdffaa82">DokanNtStatusFromWin32</a> (DWORD Error)</td></tr>
 <tr class="memdesc:ga1bcba8145ee5205cd41fa5eebdffaa82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert WIN32 error to NTSTATUS.  <br /></td></tr>
 </table>
@@ -269,16 +269,16 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="ga0f238772042c20ff5ebf6eb3391d555d" name="ga0f238772042c20ff5ebf6eb3391d555d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0f238772042c20ff5ebf6eb3391d555d">&#9670;&#160;</a></span>DokanCloseHandle()</h2>
+<a id="ga0673229d1ea1a0666c07df4953c19b86" name="ga0673229d1ea1a0666c07df4953c19b86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0673229d1ea1a0666c07df4953c19b86">&#9670;&#160;</a></span>DokanCloseHandle()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">VOID DokanCloseHandle </td>
+          <td class="memname">void DokanCloseHandle </td>
           <td>(</td>
-          <td class="paramtype">_In_ DOKAN_HANDLE</td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span></td><td>)</td>
+          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -314,13 +314,13 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">_Out_ DOKAN_HANDLE *</td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>&#160;)</td>
+          <td class="paramtype">_Out_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> *</td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Mount a new Dokan Volume. </p>
-<p>It is mandatory to have called <a class="el" href="#ga601e46032af44a7053a0ed1cd7a8f910" title="DokanInit">DokanInit</a> previously to use this API.</p>
+<p>It is mandatory to have called <a class="el" href="#gaca408560812d42eb6b630abe14aa2b17" title="DokanInit">DokanInit</a> previously to use this API.</p>
 <p>This function returns directly on device mount or on failure. See <a class="el" href="group___dokan_main_result.html" title="DokanMainResult">DokanMainResult</a> for possible errors.</p>
 <p><a class="el" href="#ga08219725d8c34a26ef88c337fdb18188" title="DokanWaitForFileSystemClosed">DokanWaitForFileSystemClosed</a> can be used to wait until the device is unmount.</p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -375,7 +375,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Get active Dokan mount points. </p>
-<p>Returned array needs to be released by calling <a class="el" href="#ga69a6f398c65b17c0ce908aaa23dd817c" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a>. When no matching mount points exist, this function returns a valid non-NULL allocation with <code>*nbRead</code> set to 0, which must still be released with <a class="el" href="#ga69a6f398c65b17c0ce908aaa23dd817c" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a>.</p>
+<p>Returned array needs to be released by calling <a class="el" href="#ga72de144fdcaf9f047a4591be7c244917" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a>. When no matching mount points exist, this function returns a valid non-NULL allocation with <code>*nbRead</code> set to 0, which must still be released with <a class="el" href="#ga72de144fdcaf9f047a4591be7c244917" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">uncOnly</td><td>Get only instances that have UNC Name. </td></tr>
@@ -387,14 +387,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ga601e46032af44a7053a0ed1cd7a8f910" name="ga601e46032af44a7053a0ed1cd7a8f910"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga601e46032af44a7053a0ed1cd7a8f910">&#9670;&#160;</a></span>DokanInit()</h2>
+<a id="gaca408560812d42eb6b630abe14aa2b17" name="gaca408560812d42eb6b630abe14aa2b17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaca408560812d42eb6b630abe14aa2b17">&#9670;&#160;</a></span>DokanInit()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">VOID DokanInit </td>
+          <td class="memname">void DokanInit </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -416,7 +416,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">BOOL DokanIsFileSystemRunning </td>
           <td>(</td>
-          <td class="paramtype">_In_ DOKAN_HANDLE</td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span></td><td>)</td>
+          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -510,14 +510,14 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 
 </div>
 </div>
-<a id="gaf8272128a34921d9514861363f0e22c0" name="gaf8272128a34921d9514861363f0e22c0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf8272128a34921d9514861363f0e22c0">&#9670;&#160;</a></span>DokanMapKernelToUserCreateFileFlags()</h2>
+<a id="ga58cc5a921a84f54042f2ac04b27bbc75" name="ga58cc5a921a84f54042f2ac04b27bbc75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga58cc5a921a84f54042f2ac04b27bbc75">&#9670;&#160;</a></span>DokanMapKernelToUserCreateFileFlags()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">VOID DokanMapKernelToUserCreateFileFlags </td>
+          <td class="memname">void DokanMapKernelToUserCreateFileFlags </td>
           <td>(</td>
           <td class="paramtype">ACCESS_MASK</td>          <td class="paramname"><span class="paramname"><em>DesiredAccess</em></span>, </td>
         </tr>
@@ -635,7 +635,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
         <tr>
           <td class="memname">BOOL DokanRegisterWaitForFileSystemClosed </td>
           <td>(</td>
-          <td class="paramtype">_In_ DOKAN_HANDLE</td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>, </td>
+          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -675,14 +675,14 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 
 </div>
 </div>
-<a id="ga69a6f398c65b17c0ce908aaa23dd817c" name="ga69a6f398c65b17c0ce908aaa23dd817c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga69a6f398c65b17c0ce908aaa23dd817c">&#9670;&#160;</a></span>DokanReleaseMountPointList()</h2>
+<a id="ga72de144fdcaf9f047a4591be7c244917" name="ga72de144fdcaf9f047a4591be7c244917"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga72de144fdcaf9f047a4591be7c244917">&#9670;&#160;</a></span>DokanReleaseMountPointList()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">VOID DokanReleaseMountPointList </td>
+          <td class="memname">void DokanReleaseMountPointList </td>
           <td>(</td>
           <td class="paramtype">PDOKAN_MOUNT_POINT_INFO</td>          <td class="paramname"><span class="paramname"><em>list</em></span></td><td>)</td>
           <td></td>
@@ -698,7 +698,6 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>Nothing. </dd></dl>
 
 </div>
 </div>
@@ -720,7 +719,8 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 <p>Unmount a Dokan device from a mount point. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">MountPoint</td><td>Mount point to unmount ("Z", "Z:", "Z:\", "Z:\MyMountPoint"). </td></tr>
+    <tr><td class="paramname">MountPoint</td><td>Mount point to unmount (<code>"Z"</code>, <code>"Z:"</code>, <code>"Z:\\",
+       \c "Z:\MyMountPoint"</code>). </td></tr>
   </table>
   </dd>
 </dl>
@@ -759,14 +759,14 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 
 </div>
 </div>
-<a id="ga03eb16c0f047a74c180217284436d4a3" name="ga03eb16c0f047a74c180217284436d4a3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga03eb16c0f047a74c180217284436d4a3">&#9670;&#160;</a></span>DokanShutdown()</h2>
+<a id="ga2d4659037c0a7d9de34d0016a088666c" name="ga2d4659037c0a7d9de34d0016a088666c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2d4659037c0a7d9de34d0016a088666c">&#9670;&#160;</a></span>DokanShutdown()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">VOID DokanShutdown </td>
+          <td class="memname">void DokanShutdown </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -774,7 +774,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
       </table>
 </div><div class="memdoc">
 
-<p>Release all allocated resources by <a class="el" href="#ga601e46032af44a7053a0ed1cd7a8f910" title="DokanInit">DokanInit</a> when they are no longer needed. </p>
+<p>Release all allocated resources by <a class="el" href="#gaca408560812d42eb6b630abe14aa2b17" title="DokanInit">DokanInit</a> when they are no longer needed. </p>
 <p>This should be called when the application no longer expects to create a new FileSystem with <a class="el" href="#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> or <a class="el" href="#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a> and after all devices are unmount. </p>
 
 </div>
@@ -865,7 +865,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
         <tr>
           <td class="memname">DWORD DokanWaitForFileSystemClosed </td>
           <td>(</td>
-          <td class="paramtype">_In_ DOKAN_HANDLE</td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>, </td>
+          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

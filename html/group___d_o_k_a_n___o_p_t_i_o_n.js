@@ -2,6 +2,7 @@ var group___d_o_k_a_n___o_p_t_i_o_n =
 [
     [ "DOKAN_OPTION_ALLOW_IPC_BATCHING", "group___d_o_k_a_n___o_p_t_i_o_n.html#ga746eed89ee5a4aa3fe97d00e621e8f3a", null ],
     [ "DOKAN_OPTION_ALT_STREAM", "group___d_o_k_a_n___o_p_t_i_o_n.html#ga2b4ad209c39c04c593ded24fb36cb631", null ],
+    [ "DOKAN_OPTION_CASE_SENSITIVE", "group___d_o_k_a_n___o_p_t_i_o_n.html#gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc", null ],
     [ "DOKAN_OPTION_CURRENT_SESSION", "group___d_o_k_a_n___o_p_t_i_o_n.html#gafeb9b73b1fe996d45290c3fc4d80562c", null ],
     [ "DOKAN_OPTION_DEBUG", "group___d_o_k_a_n___o_p_t_i_o_n.html#ga9892226236c01bb264d701023cfc539b", null ],
     [ "DOKAN_OPTION_DISPATCH_DRIVER_LOGS", "group___d_o_k_a_n___o_p_t_i_o_n.html#gaf4d7082d382e5befb22856c0eef38307", null ],

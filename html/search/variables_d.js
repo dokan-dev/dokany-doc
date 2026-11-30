@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['objectname_0',['ObjectName',['../struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#a639e6cd89be4d5273cb09119b61939fa',1,'DOKAN_ACCESS_STATE']]],
-  ['objecttype_1',['ObjectType',['../struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#a0ded6b5bca9b556e26d2b4af1aeaa185',1,'DOKAN_ACCESS_STATE']]],
-  ['opencount_2',['OpenCount',['../struct_d_o_k_a_n___o_p_e_n___i_n_f_o.html#a3d994835f83fc9eb81913398d44963f2',1,'DOKAN_OPEN_INFO']]],
-  ['options_3',['Options',['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a2ed6d3cbd74669deedd1fdd698e81585',1,'DOKAN_OPTIONS']]],
-  ['originaldesiredaccess_4',['OriginalDesiredAccess',['../struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#a21b2d24f5242662ef06e82f12b6628b9',1,'DOKAN_ACCESS_STATE']]],
-  ['overflowed_5',['Overflowed',['../struct_d_o_k_a_n___f_i_n_d___s_t_r_e_a_m___c_o_n_t_e_x_t.html#aebb44a72d22502804247b2f2fbc9822e',1,'DOKAN_FIND_STREAM_CONTEXT']]]
+  ['readfile_0',['ReadFile',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a88a8f7b7c69a7ae37cf8cd2f6f8f1950',1,'DOKAN_OPERATIONS']]],
+  ['remainingdesiredaccess_1',['RemainingDesiredAccess',['../struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#ae7736aef814684554d7c201e3d2edb23',1,'DOKAN_ACCESS_STATE']]],
+  ['reparsepointtag_2',['ReparsePointTag',['../struct_f_i_l_e___i_d___e_x_t_d___b_o_t_h___d_i_r___i_n_f_o_r_m_a_t_i_o_n.html#af94a51bb6115959e1c4fd20cebd1da16',1,'FILE_ID_EXTD_BOTH_DIR_INFORMATION']]],
+  ['reparsetag_3',['ReparseTag',['../struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a69f57e90f46e778c7a84dcb147483c03',1,'DOKAN_FILE_INFORMATION::ReparseTag'],['../struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a7cba374cc298878d9a252118d796ba10',1,'DOKAN_FIND_DATA::ReparseTag'],['../struct_f_i_l_e___a_t_t_r_i_b_u_t_e___t_a_g___i_n_f_o_r_m_a_t_i_o_n.html#a1828603c50dbf6555ef5bed827acd318',1,'FILE_ATTRIBUTE_TAG_INFORMATION::ReparseTag'],['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___i_n_f_o_r_m_a_t_i_o_n.html#a775621466321ddda527307b47b3836ff',1,'DOKAN_NT_FILE_STAT_INFORMATION::ReparseTag'],['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#a9b29e27615e987384c5c9567d4c4f96f',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION::ReparseTag']]],
+  ['replaceifexists_4',['ReplaceIfExists',['../struct_f_i_l_e___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html#a2802d97da1a7b92f69ee98175e7972a7',1,'FILE_LINK_INFORMATION::ReplaceIfExists'],['../union_f_i_l_e___r_e_n_a_m_e___i_n_f_o_r_m_a_t_i_o_n_1_1_0funion_0e_8____unnamed0____.html#a38054ed69004793abf65afd27b8c534c',1,'FILE_RENAME_INFORMATION::[union].__unnamed0__::ReplaceIfExists']]],
+  ['rootdirectory_5',['RootDirectory',['../struct_f_i_l_e___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html#ad116ef591e59931220ee2fd1bc7eceb3',1,'FILE_LINK_INFORMATION::RootDirectory'],['../struct_f_i_l_e___r_e_n_a_m_e___i_n_f_o_r_m_a_t_i_o_n.html#a371cd89db86ee741ec233bac72747efc',1,'FILE_RENAME_INFORMATION::RootDirectory']]]
 ];

@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['pfillfinddata_0',['PFillFindData',['../dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217',1,'dokan.h']]],
-  ['pfillfindstreamdata_1',['PFillFindStreamData',['../dokan_8h.html#a53e0586fd2ea4a0cd5067077bd69beef',1,'dokan.h']]]
+  ['dokan_5fhandle_0',['DOKAN_HANDLE',['../dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65',1,'dokan.h']]]
 ];

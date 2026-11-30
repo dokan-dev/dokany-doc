@@ -1,11 +1,8 @@
 var searchData=
 [
-  ['testing_20a_20file_20system_0',['Testing a File System',['../index.html#autotoc_md7',1,'']]],
-  ['threadinfo_1',['ThreadInfo',['../struct_d_o_k_a_n___i_n_s_t_a_n_c_e.html#a969a90977e34f915c7e745b78fc2d41a',1,'DOKAN_INSTANCE']]],
-  ['time_2',['Dokan File Info Life Time',['../index.html#autotoc_md2',1,'']]],
-  ['timeout_3',['Timeout',['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ad953734dbc1baf170937eec8c1b4228b',1,'DOKAN_OPTIONS']]],
-  ['to_20create_20file_20systems_4',['How to create file systems',['../index.html#autotoc_md0',1,'']]],
-  ['totalallocationunits_5',['TotalAllocationUnits',['../struct_f_i_l_e___f_s___s_i_z_e___i_n_f_o_r_m_a_t_i_o_n.html#ad89b492bcab5fc2fc04d9872c74872a9',1,'FILE_FS_SIZE_INFORMATION::TotalAllocationUnits'],['../struct_f_i_l_e___f_s___f_u_l_l___s_i_z_e___i_n_f_o_r_m_a_t_i_o_n.html#a58d34981394b2768d21e7ddbdfbce0a8',1,'FILE_FS_FULL_SIZE_INFORMATION::TotalAllocationUnits']]],
-  ['totalnumberoflinks_6',['TotalNumberOfLinks',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html#a990931ec6c08f37fc0628b6cc3fa9df1',1,'DOKAN_NT_FILE_STANDARD_LINK_INFORMATION']]],
-  ['type_7',['Type',['../struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html#a15672b84b1b55bda88e749955f1b919d',1,'DOKAN_MOUNT_POINT_INFO']]]
+  ['uncname_0',['UNCName',['../struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html#aff768ded512779f9befaecfa47f4c13a',1,'DOKAN_MOUNT_POINT_INFO::UNCName'],['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69',1,'DOKAN_OPTIONS::UNCName']]],
+  ['unicode_5fstring_1',['UNICODE_STRING',['../struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html',1,'']]],
+  ['unlockfile_2',['UnlockFile',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a7502b61384479e4a6c50f0e1ec6fab31',1,'DOKAN_OPERATIONS']]],
+  ['unmounted_3',['Unmounted',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a1972f54d084f59317934e8b50e24b0a2',1,'DOKAN_OPERATIONS']]],
+  ['unmounting_4',['Unmounting',['../index.html#autotoc_md5',1,'']]]
 ];

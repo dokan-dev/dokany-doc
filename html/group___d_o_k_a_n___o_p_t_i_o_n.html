@@ -129,8 +129,7 @@ Macros</h2></td></tr>
 <tr class="memitem:gaf32d886fd9e36727667e27a1ca4c3285" id="r_gaf32d886fd9e36727667e27a1ca4c3285"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285">DOKAN_OPTION_MOUNT_MANAGER</a>&#160;&#160;&#160;(1 &lt;&lt; 6)</td></tr>
 <tr class="memitem:gafeb9b73b1fe996d45290c3fc4d80562c" id="r_gafeb9b73b1fe996d45290c3fc4d80562c"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gafeb9b73b1fe996d45290c3fc4d80562c">DOKAN_OPTION_CURRENT_SESSION</a>&#160;&#160;&#160;(1 &lt;&lt; 7)</td></tr>
 <tr class="memitem:ga60a028554f3d30088c13204a70f700aa" id="r_ga60a028554f3d30088c13204a70f700aa"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga60a028554f3d30088c13204a70f700aa">DOKAN_OPTION_FILELOCK_USER_MODE</a>&#160;&#160;&#160;(1 &lt;&lt; 8)</td></tr>
-<tr class="memitem:gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc" id="r_gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc"><td class="memItemLeft"><a id="gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc" name="gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc"></a>
-#define&#160;</td><td class="memItemRight"><b>DOKAN_OPTION_CASE_SENSITIVE</b>&#160;&#160;&#160;(1 &lt;&lt; 9)</td></tr>
+<tr class="memitem:gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc" id="r_gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc">DOKAN_OPTION_CASE_SENSITIVE</a>&#160;&#160;&#160;(1 &lt;&lt; 9)</td></tr>
 <tr class="memitem:ga8fcbd3424c84f476bd8444ae8c4c8b46" id="r_ga8fcbd3424c84f476bd8444ae8c4c8b46"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga8fcbd3424c84f476bd8444ae8c4c8b46">DOKAN_OPTION_ENABLE_UNMOUNT_NETWORK_DRIVE</a>&#160;&#160;&#160;(1 &lt;&lt; 10)</td></tr>
 <tr class="memitem:gaf4d7082d382e5befb22856c0eef38307" id="r_gaf4d7082d382e5befb22856c0eef38307"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaf4d7082d382e5befb22856c0eef38307">DOKAN_OPTION_DISPATCH_DRIVER_LOGS</a>&#160;&#160;&#160;(1 &lt;&lt; 11)</td></tr>
 <tr class="memitem:ga746eed89ee5a4aa3fe97d00e621e8f3a" id="r_ga746eed89ee5a4aa3fe97d00e621e8f3a"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga746eed89ee5a4aa3fe97d00e621e8f3a">DOKAN_OPTION_ALLOW_IPC_BATCHING</a>&#160;&#160;&#160;(1 &lt;&lt; 12)</td></tr>
@@ -166,6 +165,21 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Enable the use of alternate stream paths in the form &lt;file-name&gt;:&lt;stream-name&gt;. If this is not specified then the driver will fail any attempt to access a path with a colon. </p>
+
+</div>
+</div>
+<a id="gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc" name="gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc">&#9670;&#160;</a></span>DOKAN_OPTION_CASE_SENSITIVE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_OPTION_CASE_SENSITIVE&#160;&#160;&#160;(1 &lt;&lt; 9)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Enable Case sensitive path. By default all path are case insensitive. For case sensitive: <code>\dir\File</code> and <code>\diR\file</code> are different files but for case insensitive they are the same. </p>
 
 </div>
 </div>

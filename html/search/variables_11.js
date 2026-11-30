@@ -1,8 +1,11 @@
 var searchData=
 [
-  ['threadinfo_0',['ThreadInfo',['../struct_d_o_k_a_n___i_n_s_t_a_n_c_e.html#a969a90977e34f915c7e745b78fc2d41a',1,'DOKAN_INSTANCE']]],
-  ['timeout_1',['Timeout',['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ad953734dbc1baf170937eec8c1b4228b',1,'DOKAN_OPTIONS']]],
-  ['totalallocationunits_2',['TotalAllocationUnits',['../struct_f_i_l_e___f_s___s_i_z_e___i_n_f_o_r_m_a_t_i_o_n.html#ad89b492bcab5fc2fc04d9872c74872a9',1,'FILE_FS_SIZE_INFORMATION::TotalAllocationUnits'],['../struct_f_i_l_e___f_s___f_u_l_l___s_i_z_e___i_n_f_o_r_m_a_t_i_o_n.html#a58d34981394b2768d21e7ddbdfbce0a8',1,'FILE_FS_FULL_SIZE_INFORMATION::TotalAllocationUnits']]],
-  ['totalnumberoflinks_3',['TotalNumberOfLinks',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html#a990931ec6c08f37fc0628b6cc3fa9df1',1,'DOKAN_NT_FILE_STANDARD_LINK_INFORMATION']]],
-  ['type_4',['Type',['../struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html#a15672b84b1b55bda88e749955f1b919d',1,'DOKAN_MOUNT_POINT_INFO']]]
+  ['validdatalength_0',['ValidDataLength',['../struct_f_i_l_e___v_a_l_i_d___d_a_t_a___l_e_n_g_t_h___i_n_f_o_r_m_a_t_i_o_n.html#a5636d14d8db8524cd7771806587662b9',1,'FILE_VALID_DATA_LENGTH_INFORMATION']]],
+  ['version_1',['Version',['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a3a1a0f2bd42381d5eb6f53d82d473959',1,'DOKAN_OPTIONS']]],
+  ['volumecreationtime_2',['VolumeCreationTime',['../struct_f_i_l_e___f_s___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n.html#a95ecf2de0edb68bb7d24a65e8ea5f3e4',1,'FILE_FS_VOLUME_INFORMATION']]],
+  ['volumelabel_3',['VolumeLabel',['../struct_f_i_l_e___f_s___l_a_b_e_l___i_n_f_o_r_m_a_t_i_o_n.html#a8dda30e9f1ce44f3a5278d57e10d3c36',1,'FILE_FS_LABEL_INFORMATION::VolumeLabel'],['../struct_f_i_l_e___f_s___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n.html#a6e89017b80bffbe475571ef4d68fb26b',1,'FILE_FS_VOLUME_INFORMATION::VolumeLabel']]],
+  ['volumelabellength_4',['VolumeLabelLength',['../struct_f_i_l_e___f_s___l_a_b_e_l___i_n_f_o_r_m_a_t_i_o_n.html#a7f1474355d0b310a6f6a56b956446fd3',1,'FILE_FS_LABEL_INFORMATION::VolumeLabelLength'],['../struct_f_i_l_e___f_s___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n.html#a43d189d60f57913f8a9107a4b5d9579f',1,'FILE_FS_VOLUME_INFORMATION::VolumeLabelLength']]],
+  ['volumesecuritydescriptor_5',['VolumeSecurityDescriptor',['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afb775f1b1063969bed1420353a5092d5',1,'DOKAN_OPTIONS']]],
+  ['volumesecuritydescriptorlength_6',['VolumeSecurityDescriptorLength',['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a18dc71b53604ad9b71e1fa690707455d',1,'DOKAN_OPTIONS']]],
+  ['volumeserialnumber_7',['VolumeSerialNumber',['../struct_f_i_l_e___i_d___i_n_f_o_r_m_a_t_i_o_n.html#a2ae292e00c8ab350e3c46a560cc48d3c',1,'FILE_ID_INFORMATION::VolumeSerialNumber'],['../struct_f_i_l_e___f_s___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n.html#ae66ae5df5f5b9fefd07f624f33d477c1',1,'FILE_FS_VOLUME_INFORMATION::VolumeSerialNumber']]]
 ];

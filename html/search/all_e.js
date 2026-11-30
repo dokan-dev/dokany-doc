@@ -1,11 +1,12 @@
 var searchData=
 [
-  ['objectname_0',['ObjectName',['../struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#a639e6cd89be4d5273cb09119b61939fa',1,'DOKAN_ACCESS_STATE']]],
-  ['objecttype_1',['ObjectType',['../struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#a0ded6b5bca9b556e26d2b4af1aeaa185',1,'DOKAN_ACCESS_STATE']]],
-  ['opencount_2',['OpenCount',['../struct_d_o_k_a_n___o_p_e_n___i_n_f_o.html#a3d994835f83fc9eb81913398d44963f2',1,'DOKAN_OPEN_INFO']]],
-  ['operation_20constants_3',['NT File Operation Constants',['../group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html',1,'']]],
-  ['operations_4',['Dokan operations',['../index.html#autotoc_md1',1,'']]],
-  ['options_5',['Options',['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a2ed6d3cbd74669deedd1fdd698e81585',1,'DOKAN_OPTIONS']]],
-  ['originaldesiredaccess_6',['OriginalDesiredAccess',['../struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#a21b2d24f5242662ef06e82f12b6628b9',1,'DOKAN_ACCESS_STATE']]],
-  ['overflowed_7',['Overflowed',['../struct_d_o_k_a_n___f_i_n_d___s_t_r_e_a_m___c_o_n_t_e_x_t.html#aebb44a72d22502804247b2f2fbc9822e',1,'DOKAN_FIND_STREAM_CONTEXT']]]
+  ['pagingio_0',['PagingIo',['../struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a9848c91781eb39690963cdf5fadb1663',1,'DOKAN_FILE_INFO']]],
+  ['pdokan_5fhandle_1',['PDOKAN_HANDLE',['../dokan_8h.html#a511671bd3ab372adfee3b23669ede960',1,'dokan.h']]],
+  ['pfillfinddata_2',['PFillFindData',['../dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217',1,'dokan.h']]],
+  ['pfillfindstreamdata_3',['PFillFindStreamData',['../dokan_8h.html#a53e0586fd2ea4a0cd5067077bd69beef',1,'dokan.h']]],
+  ['positioninformation_4',['PositionInformation',['../struct_f_i_l_e___a_l_l___i_n_f_o_r_m_a_t_i_o_n.html#a49ebbb0470dc0d2c45c8db0ad4ed8677',1,'FILE_ALL_INFORMATION']]],
+  ['previouslygrantedaccess_5',['PreviouslyGrantedAccess',['../struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#aa20d1830417b47017701664e2b76a603',1,'DOKAN_ACCESS_STATE']]],
+  ['processid_6',['ProcessId',['../struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#aacbf096bec8a2521706c95ba6691cc99',1,'DOKAN_FILE_INFO']]],
+  ['processingcontext_7',['ProcessingContext',['../struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a319c1f5f2461f9fb7cce851dbcb8d7d2',1,'DOKAN_FILE_INFO']]],
+  ['provider_8',['Network Provider',['../index.html#autotoc_md6',1,'']]]
 ];
