@@ -3,7 +3,7 @@ var struct_d_o_k_a_n___o_p_t_i_o_n_s =
     [ "AllocationUnitSize", "struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a7d264c4d23e3a1ab6068e93cf0530bfa", null ],
     [ "GlobalContext", "struct_d_o_k_a_n___o_p_t_i_o_n_s.html#aa981b36304c68c9084a7d25a18b0a29c", null ],
     [ "MountPoint", "struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ac49f11c1c4e5a77df498fc8880cf9f2b", null ],
-    [ "Options", "struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a2ed6d3cbd74669deedd1fdd698e81585", null ],
+    [ "Options", "struct_d_o_k_a_n___o_p_t_i_o_n_s.html#aaab543510528f3d923ca3c54496a4550", null ],
     [ "SectorSize", "struct_d_o_k_a_n___o_p_t_i_o_n_s.html#af32958deda4f26862bed52b654de9f94", null ],
     [ "SingleThread", "struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a877c4897df1b4eebff31e2df33fba0c2", null ],
     [ "Timeout", "struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ad953734dbc1baf170937eec8c1b4228b", null ],
