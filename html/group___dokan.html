@@ -376,6 +376,7 @@ Functions</h2></td></tr>
 
 <p>Get active Dokan mount points. </p>
 <p>Returned array needs to be released by calling <a class="el" href="#ga72de144fdcaf9f047a4591be7c244917" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a>. When no matching mount points exist, this function returns a valid non-NULL allocation with <code>*nbRead</code> set to 0, which must still be released with <a class="el" href="#ga72de144fdcaf9f047a4591be7c244917" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a>.</p>
+<p>Sandboxed (restricted, AppContainer, or below-Medium integrity) and sub-SecurityImpersonation callers are rejected with <code>ERROR_ACCESS_DENIED</code> (<code>NULL</code> return). Non-privileged unsandboxed callers see global mounts and mounts in their own session; elevated administrators or callers holding <code>SeLoadDriverPrivilege</code> see mounts across all sessions.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">uncOnly</td><td>Get only instances that have UNC Name. </td></tr>

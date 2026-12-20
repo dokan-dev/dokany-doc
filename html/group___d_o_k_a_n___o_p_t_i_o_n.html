@@ -194,7 +194,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Mount the drive on current session only Note: As Windows process only have on sessionID which is here used to define what is the current session, impersonation will not work if someone attend to mount for a user from another one (like system service). Has no effect on non-network <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a> mounts, which are always globally visible. See issue #1196 </p>
+<p>Mount the drive on current session only. Required for non-elevated drive-letter mounts that do not use <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a>. Note: As Windows process only have on sessionID which is here used to define what is the current session, impersonation will not work if someone attend to mount for a user from another one (like system service). Has no effect on non-network <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a> mounts, which are always globally visible. See issue #1196 </p>
 
 </div>
 </div>
@@ -269,7 +269,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Use Windows Mount Manager. This option is highly recommended to use for better system integration</p>
+<p>Use Windows Mount Manager. This option is highly recommended to use for better system integration. Non-elevated callers must specify this option or <a class="el" href="#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a> (for per-session drive letters), as global non-MountManager mounts require a privileged caller.</p>
 <p>If a drive letter is used but is busy, Mount manager will assign one for us and <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5098be0b11370b4d691be6ca3d0c130d" title="DOKAN_OPERATIONS::Mounted">DOKAN_OPERATIONS::Mounted</a> parameters will contain the new mount point. </p>
 
 </div>
