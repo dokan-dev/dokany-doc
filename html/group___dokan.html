@@ -616,7 +616,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 </div><div class="memdoc">
 
 <p>Get the handle to Access Token. </p>
-<p>This method needs be called in <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> callback. The caller must call <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/ms724211(v=vs.85).aspx">CloseHandle</a> for the returned handle.</p>
+<p>This method needs be called in <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> callback. The returned handle grants only read, source-query, impersonation, duplication, and standard read rights (<code>TOKEN_QUERY</code>, <code>TOKEN_QUERY_SOURCE</code>, <code>TOKEN_IMPERSONATE</code>, <code>TOKEN_DUPLICATE</code>, and <code>READ_CONTROL</code>) and excludes token mutation rights. The caller must call <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/ms724211(v=vs.85).aspx">CloseHandle</a> for the returned handle.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">DokanFileInfo</td><td><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html" title="DOKAN_FILE_INFO">DOKAN_FILE_INFO</a> of the operation to extend. </td></tr>
