@@ -254,7 +254,8 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Enable Lockfile/Unlockfile operations. Otherwise Dokan will take care of it </p>
+<p>Enable LockFile/UnlockFile operations in user mode. Otherwise Dokan manages byte-range locks in the kernel driver.</p>
+<p>When enabled, the kernel driver still rejects directory lock/unlock requests with <code>STATUS_INVALID_PARAMETER</code>, rejects post-cleanup locks with <code>STATUS_FILE_CLOSED</code>, and breaks conflicting oplocks before dispatching <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a390ac0622537cd8cd61fad4a77e309ca" title="DOKAN_OPERATIONS::LockFile">DOKAN_OPERATIONS::LockFile</a> to user mode. Because the kernel driver cannot inspect user-mode byte-range lock ranges, shared file oplock requests (Level 2, Read, and Read-Handle) are declined with <code>STATUS_OPLOCK_NOT_GRANTED</code> while exclusive file oplocks and directory oplocks remain supported. </p>
 
 </div>
 </div>
