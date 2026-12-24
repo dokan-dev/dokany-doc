@@ -544,13 +544,19 @@ The search pattern is a Windows MS-DOS-style expression. It can contain wild car
 </div><div class="memdoc">
 
 <p>MoveFile Dokan API callback. </p>
-<p>Move or rename a file, directory, or alternate data stream to a new destination. Legacy <code>FileRenameInformation</code> is normalized to <code>FILE_RENAME_REPLACE_IF_EXISTS</code> or 0; <code>FileRenameInformationEx</code> passes its <code>FILE_RENAME_*</code> flags in <em class="arg">RenameFlags</em>.</p>
-<p>Note: <code>FILE_RENAME_POSIX_SEMANTICS</code> and <code>FILE_RENAME_IGNORE_READONLY_ATTRIBUTE</code> are not yet kernel-backed in the current <code>dokan3.sys</code> driver (<code>dokan3.sys</code> still lacks FCB locking on <code>FileRenameInformationEx</code> and POSIX detach semantics until a future <code>dokan3.sys</code> update supports them).</p>
+<p>Move or rename a file, directory, or alternate data stream to a new destination. Legacy <code>FileRenameInformation</code> is normalized to <code>FILE_RENAME_REPLACE_IF_EXISTS</code> or 0; <code>FileRenameInformationEx</code> passes its <code>FILE_RENAME_*</code> flags in <em class="arg">RenameFlags</em>. Both <code>dokan3.sys</code> and <code>dokan3.dll</code> validate <code>FileRenameInformationEx</code> flags against the 9-bit WDK and [MS-FSCC] 2.4.43 mask <code>0x000001FF</code>, rejecting any undefined bit with <code>STATUS_NOT_SUPPORTED</code> before invoking this callback.</p>
+<p>Per-flag contract:</p>
+<ul>
+<li><code>FILE_RENAME_IGNORE_READONLY_ATTRIBUTE</code> (with <code>FILE_RENAME_REPLACE_IF_EXISTS</code>) allows replacing a target that has <code>FILE_ATTRIBUTE_READONLY</code> set. Per the WDK, replacing a read-only target requires <code>FILE_WRITE_ATTRIBUTES</code> access on that target.</li>
+<li><code>FILE_RENAME_SUPPRESS_PIN_STATE_INHERITANCE</code> and <code>FILE_RENAME_SUPPRESS_STORAGE_RESERVE_INHERITANCE</code> suppress parent pin-state and storage-reserve ID inheritance. Filesystems without those features may treat them as no-ops.</li>
+<li>The storage-reserve resize flags (<code>0x000001B0</code>, covering <code>FILE_RENAME_PRESERVE_AVAILABLE_SPACE</code> and <code>FILE_RENAME_FORCE_RESIZE_SR</code>) require manage-volume access (<code>SeManageVolumePrivilege</code>) per the WDK and [MS-FSCC] 2.4.43. Dokan does not reject them centrally when the caller lacks <code>SeManageVolumePrivilege</code> because NTFS accepts them outside storage-reserve areas; filesystems without storage reserves may treat them as no-ops, while passthrough filesystems that enable <code>SeManageVolumePrivilege</code> on their own process must not forward them without impersonating the caller (including when opening the backing handle) or verifying caller privilege.</li>
+<li><code>FILE_RENAME_POSIX_SEMANTICS</code> is not yet fully supported by <code>dokan3.sys</code> (full POSIX unlink-on-replace semantics and <code>FILE_SUPPORTS_POSIX_UNLINK_RENAME</code> remain unimplemented). Filesystems that do not implement POSIX rename should return <code>STATUS_NOT_SUPPORTED</code>.</li>
+</ul>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FileName</td><td>Path for the file or directory to be moved. </td></tr>
     <tr><td class="paramname">NewFileName</td><td>Path for the new location of the file or directory. </td></tr>
-    <tr><td class="paramname">RenameFlags</td><td>Bitmask of <code>FILE_RENAME_*</code> flags (such as <code>FILE_RENAME_REPLACE_IF_EXISTS</code>). </td></tr>
+    <tr><td class="paramname">RenameFlags</td><td>Bitmask of <code>FILE_RENAME_*</code> flags within <code>0x000001FF</code>. </td></tr>
     <tr><td class="paramname">DokanFileInfo</td><td>Information about the file or directory. </td></tr>
   </table>
   </dd>
