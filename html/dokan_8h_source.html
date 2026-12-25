@@ -680,44 +680,44 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('dokan_8h_sourc
 <div class="line"><a id="l01616" name="l01616"></a><span class="lineno"> 1616</span></div>
 <div class="line"><a id="l01624" name="l01624"></a><span class="lineno"><a class="line" href="group___dokan.html#ga1d5b0bf526fbf143a726fe1816fe7f15"> 1624</a></span>BOOL DOKANAPI DokanResetTimeout(ULONG Timeout, PDOKAN_FILE_INFO DokanFileInfo);</div>
 <div class="line"><a id="l01625" name="l01625"></a><span class="lineno"> 1625</span></div>
-<div class="line"><a id="l01642" name="l01642"></a><span class="lineno"><a class="line" href="group___dokan.html#ga09859474c6ffee4fdc318e47e30c1a03"> 1642</a></span>HANDLE DOKANAPI DokanOpenRequestorToken(PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01643" name="l01643"></a><span class="lineno"> 1643</span></div>
-<div class="line"><a id="l01663" name="l01663"></a><span class="lineno"><a class="line" href="group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae"> 1663</a></span>PDOKAN_MOUNT_POINT_INFO DOKANAPI DokanGetMountPointList(BOOL uncOnly, PULONG nbRead);</div>
-<div class="line"><a id="l01664" name="l01664"></a><span class="lineno"> 1664</span></div>
-<div class="line"><a id="l01675" name="l01675"></a><span class="lineno"><a class="line" href="group___dokan.html#ga72de144fdcaf9f047a4591be7c244917"> 1675</a></span>VOID DOKANAPI DokanReleaseMountPointList(PDOKAN_MOUNT_POINT_INFO list);</div>
-<div class="line"><a id="l01676" name="l01676"></a><span class="lineno"> 1676</span></div>
-<div class="line"><a id="l01693" name="l01693"></a><span class="lineno"><a class="line" href="group___dokan.html#ga58cc5a921a84f54042f2ac04b27bbc75"> 1693</a></span>VOID DOKANAPI DokanMapKernelToUserCreateFileFlags(</div>
-<div class="line"><a id="l01694" name="l01694"></a><span class="lineno"> 1694</span>    ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions,</div>
-<div class="line"><a id="l01695" name="l01695"></a><span class="lineno"> 1695</span>    ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess,</div>
-<div class="line"><a id="l01696" name="l01696"></a><span class="lineno"> 1696</span>    DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition);</div>
-<div class="line"><a id="l01697" name="l01697"></a><span class="lineno"> 1697</span></div>
-<div class="line"><a id="l01722" name="l01722"></a><span class="lineno"> 1722</span></div>
-<div class="line"><a id="l01731" name="l01731"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga33176681a9f256fb83ad34fbac3f84d1"> 1731</a></span>BOOL DOKANAPI DokanNotifyCreate(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01732" name="l01732"></a><span class="lineno"> 1732</span>                                _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory);</div>
-<div class="line"><a id="l01733" name="l01733"></a><span class="lineno"> 1733</span></div>
-<div class="line"><a id="l01742" name="l01742"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#gaddbde25ed28d3a74dbb12695079f415a"> 1742</a></span>BOOL DOKANAPI DokanNotifyDelete(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01743" name="l01743"></a><span class="lineno"> 1743</span>                                _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory);</div>
-<div class="line"><a id="l01744" name="l01744"></a><span class="lineno"> 1744</span></div>
-<div class="line"><a id="l01752" name="l01752"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#gad4abd0bd9bec1b93d62ed56b891932e3"> 1752</a></span>BOOL DOKANAPI DokanNotifyUpdate(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01753" name="l01753"></a><span class="lineno"> 1753</span>                                _In_ LPCWSTR FilePath);</div>
-<div class="line"><a id="l01754" name="l01754"></a><span class="lineno"> 1754</span></div>
-<div class="line"><a id="l01762" name="l01762"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga6dca1ac960d10555ca09f2913c6ba7b8"> 1762</a></span>BOOL DOKANAPI DokanNotifyXAttrUpdate(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01763" name="l01763"></a><span class="lineno"> 1763</span>                                     _In_ LPCWSTR FilePath);</div>
-<div class="line"><a id="l01764" name="l01764"></a><span class="lineno"> 1764</span></div>
-<div class="line"><a id="l01776" name="l01776"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga91ab361d6bdbf31221736eb185688358"> 1776</a></span>BOOL DOKANAPI DokanNotifyRename(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01777" name="l01777"></a><span class="lineno"> 1777</span>                                _In_ LPCWSTR OldPath, _In_ LPCWSTR NewPath,</div>
-<div class="line"><a id="l01778" name="l01778"></a><span class="lineno"> 1778</span>                                _In_ BOOL IsDirectory,</div>
-<div class="line"><a id="l01779" name="l01779"></a><span class="lineno"> 1779</span>                                _In_ BOOL IsInSameDirectory);</div>
-<div class="line"><a id="l01780" name="l01780"></a><span class="lineno"> 1780</span></div>
-<div class="line"><a id="l01782" name="l01782"></a><span class="lineno"> 1782</span></div>
-<div class="line"><a id="l01791" name="l01791"></a><span class="lineno"><a class="line" href="group___dokan.html#ga1bcba8145ee5205cd41fa5eebdffaa82"> 1791</a></span>NTSTATUS DOKANAPI DokanNtStatusFromWin32(DWORD Error);</div>
-<div class="line"><a id="l01792" name="l01792"></a><span class="lineno"> 1792</span></div>
-<div class="line"><a id="l01794" name="l01794"></a><span class="lineno"> 1794</span> </div>
-<div class="line"><a id="l01795" name="l01795"></a><span class="lineno"> 1795</span>#ifdef __cplusplus</div>
-<div class="line"><a id="l01796" name="l01796"></a><span class="lineno"> 1796</span>}</div>
-<div class="line"><a id="l01797" name="l01797"></a><span class="lineno"> 1797</span>#endif</div>
-<div class="line"><a id="l01798" name="l01798"></a><span class="lineno"> 1798</span> </div>
-<div class="line"><a id="l01799" name="l01799"></a><span class="lineno"> 1799</span>#endif // DOKAN_H_</div>
+<div class="line"><a id="l01714" name="l01714"></a><span class="lineno"><a class="line" href="group___dokan.html#ga09859474c6ffee4fdc318e47e30c1a03"> 1714</a></span>HANDLE DOKANAPI DokanOpenRequestorToken(PDOKAN_FILE_INFO DokanFileInfo);</div>
+<div class="line"><a id="l01715" name="l01715"></a><span class="lineno"> 1715</span></div>
+<div class="line"><a id="l01735" name="l01735"></a><span class="lineno"><a class="line" href="group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae"> 1735</a></span>PDOKAN_MOUNT_POINT_INFO DOKANAPI DokanGetMountPointList(BOOL uncOnly, PULONG nbRead);</div>
+<div class="line"><a id="l01736" name="l01736"></a><span class="lineno"> 1736</span></div>
+<div class="line"><a id="l01747" name="l01747"></a><span class="lineno"><a class="line" href="group___dokan.html#ga72de144fdcaf9f047a4591be7c244917"> 1747</a></span>VOID DOKANAPI DokanReleaseMountPointList(PDOKAN_MOUNT_POINT_INFO list);</div>
+<div class="line"><a id="l01748" name="l01748"></a><span class="lineno"> 1748</span></div>
+<div class="line"><a id="l01765" name="l01765"></a><span class="lineno"><a class="line" href="group___dokan.html#ga58cc5a921a84f54042f2ac04b27bbc75"> 1765</a></span>VOID DOKANAPI DokanMapKernelToUserCreateFileFlags(</div>
+<div class="line"><a id="l01766" name="l01766"></a><span class="lineno"> 1766</span>    ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions,</div>
+<div class="line"><a id="l01767" name="l01767"></a><span class="lineno"> 1767</span>    ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess,</div>
+<div class="line"><a id="l01768" name="l01768"></a><span class="lineno"> 1768</span>    DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition);</div>
+<div class="line"><a id="l01769" name="l01769"></a><span class="lineno"> 1769</span></div>
+<div class="line"><a id="l01794" name="l01794"></a><span class="lineno"> 1794</span></div>
+<div class="line"><a id="l01803" name="l01803"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga33176681a9f256fb83ad34fbac3f84d1"> 1803</a></span>BOOL DOKANAPI DokanNotifyCreate(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01804" name="l01804"></a><span class="lineno"> 1804</span>                                _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory);</div>
+<div class="line"><a id="l01805" name="l01805"></a><span class="lineno"> 1805</span></div>
+<div class="line"><a id="l01814" name="l01814"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#gaddbde25ed28d3a74dbb12695079f415a"> 1814</a></span>BOOL DOKANAPI DokanNotifyDelete(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01815" name="l01815"></a><span class="lineno"> 1815</span>                                _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory);</div>
+<div class="line"><a id="l01816" name="l01816"></a><span class="lineno"> 1816</span></div>
+<div class="line"><a id="l01824" name="l01824"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#gad4abd0bd9bec1b93d62ed56b891932e3"> 1824</a></span>BOOL DOKANAPI DokanNotifyUpdate(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01825" name="l01825"></a><span class="lineno"> 1825</span>                                _In_ LPCWSTR FilePath);</div>
+<div class="line"><a id="l01826" name="l01826"></a><span class="lineno"> 1826</span></div>
+<div class="line"><a id="l01834" name="l01834"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga6dca1ac960d10555ca09f2913c6ba7b8"> 1834</a></span>BOOL DOKANAPI DokanNotifyXAttrUpdate(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01835" name="l01835"></a><span class="lineno"> 1835</span>                                     _In_ LPCWSTR FilePath);</div>
+<div class="line"><a id="l01836" name="l01836"></a><span class="lineno"> 1836</span></div>
+<div class="line"><a id="l01848" name="l01848"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga91ab361d6bdbf31221736eb185688358"> 1848</a></span>BOOL DOKANAPI DokanNotifyRename(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01849" name="l01849"></a><span class="lineno"> 1849</span>                                _In_ LPCWSTR OldPath, _In_ LPCWSTR NewPath,</div>
+<div class="line"><a id="l01850" name="l01850"></a><span class="lineno"> 1850</span>                                _In_ BOOL IsDirectory,</div>
+<div class="line"><a id="l01851" name="l01851"></a><span class="lineno"> 1851</span>                                _In_ BOOL IsInSameDirectory);</div>
+<div class="line"><a id="l01852" name="l01852"></a><span class="lineno"> 1852</span></div>
+<div class="line"><a id="l01854" name="l01854"></a><span class="lineno"> 1854</span></div>
+<div class="line"><a id="l01863" name="l01863"></a><span class="lineno"><a class="line" href="group___dokan.html#ga1bcba8145ee5205cd41fa5eebdffaa82"> 1863</a></span>NTSTATUS DOKANAPI DokanNtStatusFromWin32(DWORD Error);</div>
+<div class="line"><a id="l01864" name="l01864"></a><span class="lineno"> 1864</span></div>
+<div class="line"><a id="l01866" name="l01866"></a><span class="lineno"> 1866</span> </div>
+<div class="line"><a id="l01867" name="l01867"></a><span class="lineno"> 1867</span>#ifdef __cplusplus</div>
+<div class="line"><a id="l01868" name="l01868"></a><span class="lineno"> 1868</span>}</div>
+<div class="line"><a id="l01869" name="l01869"></a><span class="lineno"> 1869</span>#endif</div>
+<div class="line"><a id="l01870" name="l01870"></a><span class="lineno"> 1870</span> </div>
+<div class="line"><a id="l01871" name="l01871"></a><span class="lineno"> 1871</span>#endif // DOKAN_H_</div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
