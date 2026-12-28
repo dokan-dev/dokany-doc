@@ -136,7 +136,7 @@ Macros</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>All DOKAN_OPTION flags used in <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#aaab543510528f3d923ca3c54496a4550">DOKAN_OPTIONS.Options</a>. </p>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html" title="Dokan file information on the current operation.">DOKAN_FILE_INFO</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html" title="Per-request Dokan file information for the current operation.">DOKAN_FILE_INFO</a> </dd></dl>
 </div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="ga746eed89ee5a4aa3fe97d00e621e8f3a" name="ga746eed89ee5a4aa3fe97d00e621e8f3a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga746eed89ee5a4aa3fe97d00e621e8f3a">&#9670;&#160;</a></span>DOKAN_OPTION_ALLOW_IPC_BATCHING</h2>
@@ -255,7 +255,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Enable LockFile/UnlockFile operations in user mode. Otherwise Dokan manages byte-range locks in the kernel driver.</p>
-<p>When enabled, the kernel driver still rejects directory lock/unlock requests with <code>STATUS_INVALID_PARAMETER</code>, rejects post-cleanup locks with <code>STATUS_FILE_CLOSED</code>, and breaks conflicting oplocks before dispatching <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a390ac0622537cd8cd61fad4a77e309ca" title="DOKAN_OPERATIONS::LockFile">DOKAN_OPERATIONS::LockFile</a> to user mode. Because the kernel driver cannot inspect user-mode byte-range lock ranges, shared file oplock requests (Level 2, Read, and Read-Handle) are declined with <code>STATUS_OPLOCK_NOT_GRANTED</code> while exclusive file oplocks and directory oplocks remain supported. </p>
+<p>When enabled, the kernel driver still rejects directory lock/unlock requests with <code>STATUS_INVALID_PARAMETER</code>, rejects post-cleanup locks with <code>STATUS_FILE_CLOSED</code>, and breaks conflicting oplocks before dispatching <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2d26012b1132ec235ec26dad7bc3789a" title="DOKAN_OPERATIONS::LockFile">DOKAN_OPERATIONS::LockFile</a> to user mode. Because the kernel driver cannot inspect user-mode byte-range lock ranges, shared file oplock requests (Level 2, Read, and Read-Handle) are declined with <code>STATUS_OPLOCK_NOT_GRANTED</code> while exclusive file oplocks and directory oplocks remain supported. </p>
 
 </div>
 </div>
@@ -272,7 +272,7 @@ Macros</h2></td></tr>
 </div><div class="memdoc">
 <p>Use Windows Mount Manager. This option is highly recommended to use for better system integration. Non-elevated callers must specify this option or <a class="el" href="#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a> (for per-session drive letters), as global non-MountManager mounts require a privileged caller.</p>
 <p>Cannot be combined with <a class="el" href="#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a>. <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a> reject the combination with <a class="el" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5" title="DOKAN_MOUNT_POINT_ERROR">DOKAN_MOUNT_POINT_ERROR</a> (and the kernel driver rejects it with <code>STATUS_INVALID_PARAMETER</code>).</p>
-<p>If a drive letter is used but is busy, Mount manager will assign one for us and <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5098be0b11370b4d691be6ca3d0c130d" title="DOKAN_OPERATIONS::Mounted">DOKAN_OPERATIONS::Mounted</a> parameters will contain the new mount point. </p>
+<p>If a drive letter is used but is busy, Mount manager will assign one for us and <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a52b139b7529d12c9a8caeffe87503b75" title="DOKAN_OPERATIONS::Mounted">DOKAN_OPERATIONS::Mounted</a> parameters will contain the new mount point. </p>
 
 </div>
 </div>

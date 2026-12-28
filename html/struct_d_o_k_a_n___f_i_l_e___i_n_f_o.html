@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a
 </div><!--header-->
 <div class="contents">
 
-<p>Dokan file information on the current operation.  
+<p>Per-request Dokan file information for the current operation.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="dokan_8h_source.html">dokan.h</a>&gt;</code></p>
@@ -136,7 +136,8 @@ Data Fields</h2></td></tr>
 <tr class="memitem:a9820ea831666cafe2ecabad4159a9de9" id="r_a9820ea831666cafe2ecabad4159a9de9"><td class="memItemLeft">UCHAR&#160;</td><td class="memItemRight"><a class="el" href="#a9820ea831666cafe2ecabad4159a9de9">CaseSensitive</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Dokan file information on the current operation. </p>
+<div class="textblock"><p>Per-request Dokan file information for the current operation. </p>
+<p>Each request provides a per-request <code><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html" title="Per-request Dokan file information for the current operation.">DOKAN_FILE_INFO</a></code> descriptor borrowed only for the duration of the callback; the library may reuse the same descriptor across sequential callbacks dispatched for a single request. Only <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> receives a mutable pointer (to populate <a class="el" href="#a318f415c3fe401e3949fa31ff1d4cecd" title="Context">Context</a> and <a class="el" href="#a59e9f25b2df70b7b94c2e1ffcd3df840" title="IsDirectory">IsDirectory</a>); all other callbacks receive a pointer to <code>const</code> <code><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html" title="Per-request Dokan file information for the current operation.">DOKAN_FILE_INFO</a></code>. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
 <a id="a9820ea831666cafe2ecabad4159a9de9" name="a9820ea831666cafe2ecabad4159a9de9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9820ea831666cafe2ecabad4159a9de9">&#9670;&#160;</a></span>CaseSensitive</h2>
@@ -164,7 +165,8 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Context that can be used to carry information between operations. The context can carry whatever type like <code>HANDLE</code>, struct, int, internal reference that will help the implementation understand the request context of the event. </p>
+<p>Write-once per-open context value shared across operations on the same handle. Set this field only in <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>; the stored per-open value remains fixed until <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a4be363adedb4f120e0b9ea28ea5e4558" title="DOKAN_OPERATIONS::CloseFile">DOKAN_OPERATIONS::CloseFile</a>. Mutating this field in any other callback (for example via a cast or FFI binding) is unsupported and is never persisted to the open across requests or to <code>IRP_MJ_CLOSE</code>.</p>
+<p>Because callbacks on the same handle can run concurrently with each other and both concurrently with and after <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a14e89e268368e1ce96fe41283326bfe5" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a>, store an immutable identifier or a pointer to a per-open synchronized or reference-counted struct freed in <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a4be363adedb4f120e0b9ea28ea5e4558" title="DOKAN_OPERATIONS::CloseFile">DOKAN_OPERATIONS::CloseFile</a>. Do not store a raw <code>HANDLE</code>, pointer, or managed handle (such as a <code>GCHandle</code>) directly here if <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a14e89e268368e1ce96fe41283326bfe5" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a> closes or frees it. </p>
 
 </div>
 </div>
@@ -179,9 +181,9 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Flag indicating whether the file or directory must be deleted during <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab5751508119f873b5af476ac9ec505a9" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a>. During <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#abf48f216beedfa4aef92563ccec636d4" title="DOKAN_OPERATIONS::SetFileDisposition">DOKAN_OPERATIONS::SetFileDisposition</a>, it mirrors the requested <code>FILE_DISPOSITION_DELETE</code> flag.</p>
-<p>If a prior <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> call with <code>FILE_DELETE_ON_CLOSE</code> or <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#abf48f216beedfa4aef92563ccec636d4" title="DOKAN_OPERATIONS::SetFileDisposition">DOKAN_OPERATIONS::SetFileDisposition</a> with <code>FILE_DISPOSITION_DELETE</code> succeeds and the object remains marked for deletion, the driver sets this field to <code>TRUE</code> on the <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab5751508119f873b5af476ac9ec505a9" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a> request of the last open handle to enter kernel cleanup dispatch on that object, without waiting for earlier in-flight cleanups on the same object to return from user mode.</p>
-<p>Under concurrent closes on the same object, this Cleanup can arrive while another handle's Cleanup (<code>DeletePending</code> set to <code>FALSE</code>) is still queued or running; see <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab5751508119f873b5af476ac9ec505a9" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a>. </p>
+<p>Flag indicating whether the file or directory must be deleted during <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a14e89e268368e1ce96fe41283326bfe5" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a>. During <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a0a36e4d773653d34939cfd5bbbeed97f" title="DOKAN_OPERATIONS::SetFileDisposition">DOKAN_OPERATIONS::SetFileDisposition</a>, it mirrors the requested <code>FILE_DISPOSITION_DELETE</code> flag.</p>
+<p>If a prior <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> call with <code>FILE_DELETE_ON_CLOSE</code> or <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a0a36e4d773653d34939cfd5bbbeed97f" title="DOKAN_OPERATIONS::SetFileDisposition">DOKAN_OPERATIONS::SetFileDisposition</a> with <code>FILE_DISPOSITION_DELETE</code> succeeds and the object remains marked for deletion, the driver sets this field to <code>TRUE</code> on the <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a14e89e268368e1ce96fe41283326bfe5" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a> request of the last open handle to enter kernel cleanup dispatch on that object, without waiting for earlier in-flight cleanups on the same object to return from user mode.</p>
+<p>Under concurrent closes on the same object, this Cleanup can arrive while another handle's Cleanup (<code>DeletePending</code> set to <code>FALSE</code>) is still queued or running; see <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a14e89e268368e1ce96fe41283326bfe5" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a>. </p>
 
 </div>
 </div>

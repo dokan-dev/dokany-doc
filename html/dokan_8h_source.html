@@ -403,321 +403,322 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('dokan_8h_sourc
 <div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>} DOKAN_OPTIONS, *PDOKAN_OPTIONS;</div>
 </div>
 <div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span></div>
-<div class="foldopen" id="foldopen00564" data-start="{" data-end="};">
-<div class="line"><a id="l00564" name="l00564"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">  564</a></span>typedef struct _DOKAN_FILE_INFO {</div>
-<div class="line"><a id="l00570" name="l00570"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd">  570</a></span>  ULONG64 Context;</div>
-<div class="line"><a id="l00572" name="l00572"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a208f636fe8d4ddd3340e51985a08d564">  572</a></span>  ULONG64 DokanContext;</div>
-<div class="line"><a id="l00574" name="l00574"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a828c70044de9d74b50bcbfcff5e80ca7">  574</a></span>  PDOKAN_OPTIONS DokanOptions;</div>
-<div class="line"><a id="l00580" name="l00580"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a319c1f5f2461f9fb7cce851dbcb8d7d2">  580</a></span>  PVOID ProcessingContext;</div>
-<div class="line"><a id="l00584" name="l00584"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#aacbf096bec8a2521706c95ba6691cc99">  584</a></span>  ULONG ProcessId;</div>
-<div class="line"><a id="l00589" name="l00589"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a59e9f25b2df70b7b94c2e1ffcd3df840">  589</a></span>  UCHAR IsDirectory;</div>
-<div class="line"><a id="l00608" name="l00608"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b">  608</a></span>  UCHAR DeletePending;</div>
-<div class="line"><a id="l00610" name="l00610"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a9848c91781eb39690963cdf5fadb1663">  610</a></span>  UCHAR PagingIo;</div>
-<div class="line"><a id="l00612" name="l00612"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#ab84fc040859543b7bd81ddb480d9f9a4">  612</a></span>  UCHAR SynchronousIo;</div>
-<div class="line"><a id="l00614" name="l00614"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#ae714470f93942f19a73f9c15bc031746">  614</a></span>  UCHAR Nocache;</div>
-<div class="line"><a id="l00616" name="l00616"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a1ddeeefe1bf5ae462389f32eb6dd303a">  616</a></span>  UCHAR WriteToEndOfFile;</div>
-<div class="line"><a id="l00628" name="l00628"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a9820ea831666cafe2ecabad4159a9de9">  628</a></span>  UCHAR CaseSensitive;</div>
-<div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span>} DOKAN_FILE_INFO, *PDOKAN_FILE_INFO;</div>
+<div class="foldopen" id="foldopen00571" data-start="{" data-end="};">
+<div class="line"><a id="l00571" name="l00571"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">  571</a></span>typedef struct _DOKAN_FILE_INFO {</div>
+<div class="line"><a id="l00587" name="l00587"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd">  587</a></span>  ULONG64 Context;</div>
+<div class="line"><a id="l00589" name="l00589"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a208f636fe8d4ddd3340e51985a08d564">  589</a></span>  ULONG64 DokanContext;</div>
+<div class="line"><a id="l00591" name="l00591"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a828c70044de9d74b50bcbfcff5e80ca7">  591</a></span>  PDOKAN_OPTIONS DokanOptions;</div>
+<div class="line"><a id="l00597" name="l00597"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a319c1f5f2461f9fb7cce851dbcb8d7d2">  597</a></span>  PVOID ProcessingContext;</div>
+<div class="line"><a id="l00601" name="l00601"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#aacbf096bec8a2521706c95ba6691cc99">  601</a></span>  ULONG ProcessId;</div>
+<div class="line"><a id="l00606" name="l00606"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a59e9f25b2df70b7b94c2e1ffcd3df840">  606</a></span>  UCHAR IsDirectory;</div>
+<div class="line"><a id="l00625" name="l00625"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a876b7f9015f341d71ad283e35f90137b">  625</a></span>  UCHAR DeletePending;</div>
+<div class="line"><a id="l00627" name="l00627"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a9848c91781eb39690963cdf5fadb1663">  627</a></span>  UCHAR PagingIo;</div>
+<div class="line"><a id="l00629" name="l00629"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#ab84fc040859543b7bd81ddb480d9f9a4">  629</a></span>  UCHAR SynchronousIo;</div>
+<div class="line"><a id="l00631" name="l00631"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#ae714470f93942f19a73f9c15bc031746">  631</a></span>  UCHAR Nocache;</div>
+<div class="line"><a id="l00633" name="l00633"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a1ddeeefe1bf5ae462389f32eb6dd303a">  633</a></span>  UCHAR WriteToEndOfFile;</div>
+<div class="line"><a id="l00645" name="l00645"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a9820ea831666cafe2ecabad4159a9de9">  645</a></span>  UCHAR CaseSensitive;</div>
+<div class="line"><a id="l00646" name="l00646"></a><span class="lineno">  646</span>} DOKAN_FILE_INFO, *PDOKAN_FILE_INFO;</div>
 </div>
-<div class="line"><a id="l00630" name="l00630"></a><span class="lineno">  630</span></div>
-<div class="line"><a id="l00632" name="l00632"></a><span class="lineno"><a class="line" href="dokan_8h.html#a78e9697601c50f5ba3d4e291179280cc">  632</a></span>#define DOKAN_EXCEPTION_NOT_INITIALIZED 0x0f0ff0ff</div>
-<div class="line"><a id="l00634" name="l00634"></a><span class="lineno"><a class="line" href="dokan_8h.html#a67f0caafa21ba947ab3536ffeefe5bdf">  634</a></span>#define DOKAN_EXCEPTION_INITIALIZATION_FAILED 0x0fbadbad</div>
-<div class="line"><a id="l00636" name="l00636"></a><span class="lineno"><a class="line" href="dokan_8h.html#a1d85f1e14457e1765a27f609239c707e">  636</a></span>#define DOKAN_EXCEPTION_SHUTDOWN_FAILED 0x0fbadf00</div>
-<div class="line"><a id="l00637" name="l00637"></a><span class="lineno">  637</span></div>
-<div class="line"><a id="l00653" name="l00653"></a><span class="lineno"><a class="line" href="dokan_8h.html#a8b63d74a624628be52153ee17ed3528d">  653</a></span>#define DOKAN_ALLOCATION_SIZE_ZERO (-(LONGLONG)1)</div>
+<div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span></div>
+<div class="line"><a id="l00649" name="l00649"></a><span class="lineno"><a class="line" href="dokan_8h.html#a78e9697601c50f5ba3d4e291179280cc">  649</a></span>#define DOKAN_EXCEPTION_NOT_INITIALIZED 0x0f0ff0ff</div>
+<div class="line"><a id="l00651" name="l00651"></a><span class="lineno"><a class="line" href="dokan_8h.html#a67f0caafa21ba947ab3536ffeefe5bdf">  651</a></span>#define DOKAN_EXCEPTION_INITIALIZATION_FAILED 0x0fbadbad</div>
+<div class="line"><a id="l00653" name="l00653"></a><span class="lineno"><a class="line" href="dokan_8h.html#a1d85f1e14457e1765a27f609239c707e">  653</a></span>#define DOKAN_EXCEPTION_SHUTDOWN_FAILED 0x0fbadf00</div>
 <div class="line"><a id="l00654" name="l00654"></a><span class="lineno">  654</span></div>
-<div class="line"><a id="l00661" name="l00661"></a><span class="lineno">  661</span></div>
-<div class="line"><a id="l00667" name="l00667"></a><span class="lineno"><a class="line" href="group___d_o_k_a_n___f_i_n_d.html#ga0640a22207db87d770e79cdb651e796d">  667</a></span>#define DOKAN_FIND_RESTART_SCAN 0x00000001</div>
-<div class="line"><a id="l00675" name="l00675"></a><span class="lineno"><a class="line" href="group___d_o_k_a_n___f_i_n_d.html#gaa48004c1035809a0f6a41f3ce20f6245">  675</a></span>#define DOKAN_FIND_SINGLE_ENTRY 0x00000002</div>
-<div class="line"><a id="l00676" name="l00676"></a><span class="lineno">  676</span></div>
+<div class="line"><a id="l00670" name="l00670"></a><span class="lineno"><a class="line" href="dokan_8h.html#a8b63d74a624628be52153ee17ed3528d">  670</a></span>#define DOKAN_ALLOCATION_SIZE_ZERO (-(LONGLONG)1)</div>
+<div class="line"><a id="l00671" name="l00671"></a><span class="lineno">  671</span></div>
 <div class="line"><a id="l00678" name="l00678"></a><span class="lineno">  678</span></div>
-<div class="foldopen" id="foldopen00683" data-start="{" data-end="};">
-<div class="line"><a id="l00683" name="l00683"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html">  683</a></span>typedef struct _DOKAN_FILE_INFORMATION {</div>
-<div class="line"><a id="l00685" name="l00685"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a7b50a3f53ab22ea0210fb372924b8879">  685</a></span>  ULONG FileAttributes;</div>
-<div class="line"><a id="l00687" name="l00687"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a57def4a4afa263d0263b38729204f338">  687</a></span>  ULONG NumberOfLinks;</div>
-<div class="line"><a id="l00689" name="l00689"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a198b6aa9d629ea9b79a7ff69c06a4092">  689</a></span>  LARGE_INTEGER CreationTime;</div>
-<div class="line"><a id="l00691" name="l00691"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a48c2dd319276ef554b7b7ec11e71ac7f">  691</a></span>  LARGE_INTEGER LastAccessTime;</div>
-<div class="line"><a id="l00693" name="l00693"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a2244deaaeea00cc172a1fb4ba10d92b6">  693</a></span>  LARGE_INTEGER LastWriteTime;</div>
-<div class="line"><a id="l00695" name="l00695"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a649cb6fde561ef8ab85a79d3a986c121">  695</a></span>  LARGE_INTEGER ChangeTime;</div>
-<div class="line"><a id="l00701" name="l00701"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#add976c2c462364ce1dd973a42cfc097e">  701</a></span>  LARGE_INTEGER AllocationSize;</div>
-<div class="line"><a id="l00703" name="l00703"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#add40beca0e0bfe1032d473142ac3fd4e">  703</a></span>  LARGE_INTEGER EndOfFile;</div>
-<div class="line"><a id="l00705" name="l00705"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a07ec00b5a318d7a6efa144561c409845">  705</a></span>  ULONG64 FileIndex;</div>
-<div class="line"><a id="l00707" name="l00707"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a69f57e90f46e778c7a84dcb147483c03">  707</a></span>  ULONG ReparseTag;</div>
-<div class="line"><a id="l00712" name="l00712"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a6bec25ba3bc0e0d13e05d41a38da892d">  712</a></span>  ACCESS_MASK EffectiveAccess;</div>
-<div class="line"><a id="l00713" name="l00713"></a><span class="lineno">  713</span>} DOKAN_FILE_INFORMATION, *PDOKAN_FILE_INFORMATION;</div>
+<div class="line"><a id="l00684" name="l00684"></a><span class="lineno"><a class="line" href="group___d_o_k_a_n___f_i_n_d.html#ga0640a22207db87d770e79cdb651e796d">  684</a></span>#define DOKAN_FIND_RESTART_SCAN 0x00000001</div>
+<div class="line"><a id="l00692" name="l00692"></a><span class="lineno"><a class="line" href="group___d_o_k_a_n___f_i_n_d.html#gaa48004c1035809a0f6a41f3ce20f6245">  692</a></span>#define DOKAN_FIND_SINGLE_ENTRY 0x00000002</div>
+<div class="line"><a id="l00693" name="l00693"></a><span class="lineno">  693</span></div>
+<div class="line"><a id="l00695" name="l00695"></a><span class="lineno">  695</span></div>
+<div class="foldopen" id="foldopen00700" data-start="{" data-end="};">
+<div class="line"><a id="l00700" name="l00700"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html">  700</a></span>typedef struct _DOKAN_FILE_INFORMATION {</div>
+<div class="line"><a id="l00702" name="l00702"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a7b50a3f53ab22ea0210fb372924b8879">  702</a></span>  ULONG FileAttributes;</div>
+<div class="line"><a id="l00704" name="l00704"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a57def4a4afa263d0263b38729204f338">  704</a></span>  ULONG NumberOfLinks;</div>
+<div class="line"><a id="l00706" name="l00706"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a198b6aa9d629ea9b79a7ff69c06a4092">  706</a></span>  LARGE_INTEGER CreationTime;</div>
+<div class="line"><a id="l00708" name="l00708"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a48c2dd319276ef554b7b7ec11e71ac7f">  708</a></span>  LARGE_INTEGER LastAccessTime;</div>
+<div class="line"><a id="l00710" name="l00710"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a2244deaaeea00cc172a1fb4ba10d92b6">  710</a></span>  LARGE_INTEGER LastWriteTime;</div>
+<div class="line"><a id="l00712" name="l00712"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a649cb6fde561ef8ab85a79d3a986c121">  712</a></span>  LARGE_INTEGER ChangeTime;</div>
+<div class="line"><a id="l00718" name="l00718"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#add976c2c462364ce1dd973a42cfc097e">  718</a></span>  LARGE_INTEGER AllocationSize;</div>
+<div class="line"><a id="l00720" name="l00720"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#add40beca0e0bfe1032d473142ac3fd4e">  720</a></span>  LARGE_INTEGER EndOfFile;</div>
+<div class="line"><a id="l00722" name="l00722"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a07ec00b5a318d7a6efa144561c409845">  722</a></span>  ULONG64 FileIndex;</div>
+<div class="line"><a id="l00724" name="l00724"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a69f57e90f46e778c7a84dcb147483c03">  724</a></span>  ULONG ReparseTag;</div>
+<div class="line"><a id="l00729" name="l00729"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html#a6bec25ba3bc0e0d13e05d41a38da892d">  729</a></span>  ACCESS_MASK EffectiveAccess;</div>
+<div class="line"><a id="l00730" name="l00730"></a><span class="lineno">  730</span>} DOKAN_FILE_INFORMATION, *PDOKAN_FILE_INFORMATION;</div>
 </div>
-<div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span></div>
-<div class="foldopen" id="foldopen00719" data-start="{" data-end="};">
-<div class="line"><a id="l00719" name="l00719"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html">  719</a></span>typedef struct _DOKAN_FIND_DATA {</div>
-<div class="line"><a id="l00721" name="l00721"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a133cd7ff0f408bfb65eea2916c9e3e0c">  721</a></span>  ULONG FileAttributes;</div>
-<div class="line"><a id="l00723" name="l00723"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a7cba374cc298878d9a252118d796ba10">  723</a></span>  ULONG ReparseTag;</div>
-<div class="line"><a id="l00725" name="l00725"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a5db2a16609b6a7e7b20d30a0e79a5b8b">  725</a></span>  LARGE_INTEGER CreationTime;</div>
-<div class="line"><a id="l00727" name="l00727"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a590323c96bd4524e82688e9c97a89e62">  727</a></span>  LARGE_INTEGER LastAccessTime;</div>
-<div class="line"><a id="l00729" name="l00729"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a73c0eec7e65a542ff40b9618ee3926e2">  729</a></span>  LARGE_INTEGER LastWriteTime;</div>
-<div class="line"><a id="l00731" name="l00731"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a63455206e435f222aa58d02452325d59">  731</a></span>  LARGE_INTEGER ChangeTime;</div>
-<div class="line"><a id="l00737" name="l00737"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#ac3f86ce33fdd1527a74af3624765d9cd">  737</a></span>  LARGE_INTEGER AllocationSize;</div>
-<div class="line"><a id="l00739" name="l00739"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a9261c1578ae5e8a8658ccd164fbd9351">  739</a></span>  LARGE_INTEGER EndOfFile;</div>
-<div class="line"><a id="l00741" name="l00741"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a81dac727585c6e5e5e772b396effc787">  741</a></span>  ULONG64 FileIndex;</div>
-<div class="line"><a id="l00749" name="l00749"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a2419bed51e83a08b29acebbc2e312c65">  749</a></span>  LPCWSTR FileName;</div>
-<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span>} DOKAN_FIND_DATA, *PDOKAN_FIND_DATA;</div>
+<div class="line"><a id="l00731" name="l00731"></a><span class="lineno">  731</span></div>
+<div class="foldopen" id="foldopen00736" data-start="{" data-end="};">
+<div class="line"><a id="l00736" name="l00736"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html">  736</a></span>typedef struct _DOKAN_FIND_DATA {</div>
+<div class="line"><a id="l00738" name="l00738"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a133cd7ff0f408bfb65eea2916c9e3e0c">  738</a></span>  ULONG FileAttributes;</div>
+<div class="line"><a id="l00740" name="l00740"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a7cba374cc298878d9a252118d796ba10">  740</a></span>  ULONG ReparseTag;</div>
+<div class="line"><a id="l00742" name="l00742"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a5db2a16609b6a7e7b20d30a0e79a5b8b">  742</a></span>  LARGE_INTEGER CreationTime;</div>
+<div class="line"><a id="l00744" name="l00744"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a590323c96bd4524e82688e9c97a89e62">  744</a></span>  LARGE_INTEGER LastAccessTime;</div>
+<div class="line"><a id="l00746" name="l00746"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a73c0eec7e65a542ff40b9618ee3926e2">  746</a></span>  LARGE_INTEGER LastWriteTime;</div>
+<div class="line"><a id="l00748" name="l00748"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a63455206e435f222aa58d02452325d59">  748</a></span>  LARGE_INTEGER ChangeTime;</div>
+<div class="line"><a id="l00754" name="l00754"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#ac3f86ce33fdd1527a74af3624765d9cd">  754</a></span>  LARGE_INTEGER AllocationSize;</div>
+<div class="line"><a id="l00756" name="l00756"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a9261c1578ae5e8a8658ccd164fbd9351">  756</a></span>  LARGE_INTEGER EndOfFile;</div>
+<div class="line"><a id="l00758" name="l00758"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a81dac727585c6e5e5e772b396effc787">  758</a></span>  ULONG64 FileIndex;</div>
+<div class="line"><a id="l00766" name="l00766"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a2419bed51e83a08b29acebbc2e312c65">  766</a></span>  LPCWSTR FileName;</div>
+<div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span>} DOKAN_FIND_DATA, *PDOKAN_FIND_DATA;</div>
 </div>
-<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span></div>
-<div class="line"><a id="l00758" name="l00758"></a><span class="lineno"><a class="line" href="dokan_8h.html#a44d41ac68aeb2952b8360cbeda849217">  758</a></span>typedef int(WINAPI *PFillFindData)(_In_ const DOKAN_FIND_DATA *FindData,</div>
-<div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span>                                   _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span></div>
-<div class="foldopen" id="foldopen00766" data-start="{" data-end="};">
-<div class="line"><a id="l00766" name="l00766"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html">  766</a></span>typedef struct _DOKAN_STREAM_DATA {</div>
-<div class="line"><a id="l00768" name="l00768"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html#a7422f26f3963ec14a8ab0a3ccbdd3d92">  768</a></span>  LARGE_INTEGER StreamSize;</div>
-<div class="line"><a id="l00774" name="l00774"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html#adfe1e1a0779d48453f6ba854b9c6327b">  774</a></span>  LARGE_INTEGER StreamAllocationSize;</div>
-<div class="line"><a id="l00782" name="l00782"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html#aad5c10259be6789ba1a9b90989e15fea">  782</a></span>  LPCWSTR StreamName;</div>
-<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>} DOKAN_STREAM_DATA, *PDOKAN_STREAM_DATA;</div>
+<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span></div>
+<div class="line"><a id="l00775" name="l00775"></a><span class="lineno"><a class="line" href="dokan_8h.html#a83e586bdbb5b52bf3c556934ac7eac6d">  775</a></span>typedef int(WINAPI *PFillFindData)(_In_ const DOKAN_FIND_DATA *FindData,</div>
+<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>                                   _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span></div>
+<div class="foldopen" id="foldopen00783" data-start="{" data-end="};">
+<div class="line"><a id="l00783" name="l00783"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html">  783</a></span>typedef struct _DOKAN_STREAM_DATA {</div>
+<div class="line"><a id="l00785" name="l00785"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html#a7422f26f3963ec14a8ab0a3ccbdd3d92">  785</a></span>  LARGE_INTEGER StreamSize;</div>
+<div class="line"><a id="l00791" name="l00791"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html#adfe1e1a0779d48453f6ba854b9c6327b">  791</a></span>  LARGE_INTEGER StreamAllocationSize;</div>
+<div class="line"><a id="l00799" name="l00799"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html#aad5c10259be6789ba1a9b90989e15fea">  799</a></span>  LPCWSTR StreamName;</div>
+<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>} DOKAN_STREAM_DATA, *PDOKAN_STREAM_DATA;</div>
 </div>
-<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span></div>
-<div class="line"><a id="l00791" name="l00791"></a><span class="lineno"><a class="line" href="dokan_8h.html#a53e0586fd2ea4a0cd5067077bd69beef">  791</a></span>typedef BOOL(WINAPI *PFillFindStreamData)(</div>
-<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>    _In_ const DOKAN_STREAM_DATA *FindStreamData, _In_ PVOID FindStreamContext);</div>
-<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span> </div>
-<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>// clang-format off</div>
-<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span></div>
-<div class="foldopen" id="foldopen00810" data-start="{" data-end="};">
-<div class="line"><a id="l00810" name="l00810"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html">  810</a></span>typedef struct _DOKAN_OPERATIONS {</div>
-<div class="line"><a id="l00845" name="l00845"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9">  845</a></span>  NTSTATUS(DOKAN_CALLBACK *ZwCreateFile)(</div>
-<div class="line"><a id="l00846" name="l00846"></a><span class="lineno">  846</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l00847" name="l00847"></a><span class="lineno">  847</span>      _In_ PDOKAN_IO_SECURITY_CONTEXT SecurityContext,</div>
-<div class="line"><a id="l00848" name="l00848"></a><span class="lineno">  848</span>      _In_ ACCESS_MASK DesiredAccess,</div>
-<div class="line"><a id="l00849" name="l00849"></a><span class="lineno">  849</span>      _In_ ULONG FileAttributes,</div>
-<div class="line"><a id="l00850" name="l00850"></a><span class="lineno">  850</span>      _In_ ULONG ShareAccess,</div>
-<div class="line"><a id="l00851" name="l00851"></a><span class="lineno">  851</span>      _In_ ULONG CreateDisposition,</div>
-<div class="line"><a id="l00852" name="l00852"></a><span class="lineno">  852</span>      _In_ ULONG CreateOptions,</div>
-<div class="line"><a id="l00853" name="l00853"></a><span class="lineno">  853</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l00854" name="l00854"></a><span class="lineno">  854</span></div>
-<div class="line"><a id="l00889" name="l00889"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab5751508119f873b5af476ac9ec505a9">  889</a></span>  void(DOKAN_CALLBACK *Cleanup)(</div>
-<div class="line"><a id="l00890" name="l00890"></a><span class="lineno">  890</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l00891" name="l00891"></a><span class="lineno">  891</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l00892" name="l00892"></a><span class="lineno">  892</span></div>
-<div class="line"><a id="l00904" name="l00904"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a9313cca13b822f9593d0637c619d1526">  904</a></span>  void(DOKAN_CALLBACK *CloseFile)(</div>
-<div class="line"><a id="l00905" name="l00905"></a><span class="lineno">  905</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l00906" name="l00906"></a><span class="lineno">  906</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l00907" name="l00907"></a><span class="lineno">  907</span></div>
-<div class="line"><a id="l00927" name="l00927"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a88a8f7b7c69a7ae37cf8cd2f6f8f1950">  927</a></span>  NTSTATUS(DOKAN_CALLBACK *ReadFile)(</div>
-<div class="line"><a id="l00928" name="l00928"></a><span class="lineno">  928</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l00929" name="l00929"></a><span class="lineno">  929</span>      _Out_ LPVOID Buffer,</div>
-<div class="line"><a id="l00930" name="l00930"></a><span class="lineno">  930</span>      _In_ DWORD BufferLength,</div>
-<div class="line"><a id="l00931" name="l00931"></a><span class="lineno">  931</span>      _Out_ LPDWORD ReadLength,</div>
-<div class="line"><a id="l00932" name="l00932"></a><span class="lineno">  932</span>      _In_ LONGLONG Offset,</div>
-<div class="line"><a id="l00933" name="l00933"></a><span class="lineno">  933</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l00934" name="l00934"></a><span class="lineno">  934</span></div>
-<div class="line"><a id="l00956" name="l00956"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ae1fd9222427e86f97b906bcf2350f264">  956</a></span>  NTSTATUS(DOKAN_CALLBACK *WriteFile)(</div>
-<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>      _In_ LPCVOID Buffer,</div>
-<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span>      _In_ DWORD NumberOfBytesToWrite,</div>
-<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span>      _Out_ LPDWORD NumberOfBytesWritten,</div>
-<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>      _In_ LONGLONG Offset,</div>
-<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span></div>
-<div class="line"><a id="l00973" name="l00973"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ac98e75bf96d97ff99b54314892b891f4">  973</a></span>  NTSTATUS(DOKAN_CALLBACK *FlushFileBuffers)(</div>
-<div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span></div>
-<div class="line"><a id="l00987" name="l00987"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab36255848b5c0ddb503d423b74f0c08e">  987</a></span>  NTSTATUS(DOKAN_CALLBACK *GetFileInformation)(</div>
-<div class="line"><a id="l00988" name="l00988"></a><span class="lineno">  988</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l00989" name="l00989"></a><span class="lineno">  989</span>      _Out_ PDOKAN_FILE_INFORMATION Buffer,</div>
-<div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span></div>
-<div class="line"><a id="l01028" name="l01028"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a73507286df172c7cd1d494919ddcdc97"> 1028</a></span>  NTSTATUS(DOKAN_CALLBACK *FindFiles)(</div>
-<div class="line"><a id="l01029" name="l01029"></a><span class="lineno"> 1029</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01030" name="l01030"></a><span class="lineno"> 1030</span>      _In_ PFillFindData FillFindData,</div>
-<div class="line"><a id="l01031" name="l01031"></a><span class="lineno"> 1031</span>      _In_ ULONG FindFlags,</div>
-<div class="line"><a id="l01032" name="l01032"></a><span class="lineno"> 1032</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01033" name="l01033"></a><span class="lineno"> 1033</span></div>
-<div class="line"><a id="l01069" name="l01069"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5b1745eaad0ad5e28a3ed6befaa4dbce"> 1069</a></span>  NTSTATUS(DOKAN_CALLBACK *FindFilesWithPattern)(</div>
-<div class="line"><a id="l01070" name="l01070"></a><span class="lineno"> 1070</span>      _In_ LPCWSTR PathName,</div>
-<div class="line"><a id="l01071" name="l01071"></a><span class="lineno"> 1071</span>      _In_ LPCWSTR SearchPattern,</div>
-<div class="line"><a id="l01072" name="l01072"></a><span class="lineno"> 1072</span>      _In_ PFillFindData FillFindData,</div>
-<div class="line"><a id="l01073" name="l01073"></a><span class="lineno"> 1073</span>      _In_ ULONG FindFlags,</div>
-<div class="line"><a id="l01074" name="l01074"></a><span class="lineno"> 1074</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01075" name="l01075"></a><span class="lineno"> 1075</span></div>
-<div class="line"><a id="l01089" name="l01089"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5ba6a013d523bf537ee33309ab6d6507"> 1089</a></span>  NTSTATUS(DOKAN_CALLBACK *SetFileBasicInformation)(</div>
-<div class="line"><a id="l01090" name="l01090"></a><span class="lineno"> 1090</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01091" name="l01091"></a><span class="lineno"> 1091</span>      _In_ const DOKAN_BASIC_INFORMATION *BasicInfo,</div>
-<div class="line"><a id="l01092" name="l01092"></a><span class="lineno"> 1092</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01093" name="l01093"></a><span class="lineno"> 1093</span></div>
-<div class="line"><a id="l01136" name="l01136"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#abf48f216beedfa4aef92563ccec636d4"> 1136</a></span>  NTSTATUS(DOKAN_CALLBACK *SetFileDisposition)(</div>
-<div class="line"><a id="l01137" name="l01137"></a><span class="lineno"> 1137</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01138" name="l01138"></a><span class="lineno"> 1138</span>      _In_ ULONG DispositionFlags,</div>
-<div class="line"><a id="l01139" name="l01139"></a><span class="lineno"> 1139</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01140" name="l01140"></a><span class="lineno"> 1140</span></div>
-<div class="line"><a id="l01226" name="l01226"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#af7f626f1675ef457ce101dd936a1318e"> 1226</a></span>  NTSTATUS(DOKAN_CALLBACK *MoveFile)(</div>
-<div class="line"><a id="l01227" name="l01227"></a><span class="lineno"> 1227</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01228" name="l01228"></a><span class="lineno"> 1228</span>      _In_ LPCWSTR NewFileName,</div>
-<div class="line"><a id="l01229" name="l01229"></a><span class="lineno"> 1229</span>      _In_ ULONG RenameFlags,</div>
-<div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span></div>
-<div class="line"><a id="l01243" name="l01243"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a64693bec4a74c41b9b2a2a7d0d48dbbb"> 1243</a></span>  NTSTATUS(DOKAN_CALLBACK *SetEndOfFile)(</div>
-<div class="line"><a id="l01244" name="l01244"></a><span class="lineno"> 1244</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01245" name="l01245"></a><span class="lineno"> 1245</span>      _In_ LONGLONG ByteOffset,</div>
-<div class="line"><a id="l01246" name="l01246"></a><span class="lineno"> 1246</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01247" name="l01247"></a><span class="lineno"> 1247</span></div>
-<div class="line"><a id="l01259" name="l01259"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ac08396cbdd833c85704337b16bfcf8aa"> 1259</a></span>  NTSTATUS(DOKAN_CALLBACK *SetAllocationSize)(</div>
-<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01261" name="l01261"></a><span class="lineno"> 1261</span>      _In_ LONGLONG AllocSize,</div>
-<div class="line"><a id="l01262" name="l01262"></a><span class="lineno"> 1262</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01263" name="l01263"></a><span class="lineno"> 1263</span></div>
-<div class="line"><a id="l01277" name="l01277"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa7f8cd1db27b53bb235e05f05f7e4bdf"> 1277</a></span>  NTSTATUS(DOKAN_CALLBACK *SetValidDataLength)(</div>
+<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span></div>
+<div class="line"><a id="l00808" name="l00808"></a><span class="lineno"><a class="line" href="dokan_8h.html#a53e0586fd2ea4a0cd5067077bd69beef">  808</a></span>typedef BOOL(WINAPI *PFillFindStreamData)(</div>
+<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>    _In_ const DOKAN_STREAM_DATA *FindStreamData, _In_ PVOID FindStreamContext);</div>
+<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span> </div>
+<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>// clang-format off</div>
+<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span></div>
+<div class="foldopen" id="foldopen00827" data-start="{" data-end="};">
+<div class="line"><a id="l00827" name="l00827"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html">  827</a></span>typedef struct _DOKAN_OPERATIONS {</div>
+<div class="line"><a id="l00864" name="l00864"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9">  864</a></span>  NTSTATUS(DOKAN_CALLBACK *ZwCreateFile)(</div>
+<div class="line"><a id="l00865" name="l00865"></a><span class="lineno">  865</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l00866" name="l00866"></a><span class="lineno">  866</span>      _In_ PDOKAN_IO_SECURITY_CONTEXT SecurityContext,</div>
+<div class="line"><a id="l00867" name="l00867"></a><span class="lineno">  867</span>      _In_ ACCESS_MASK DesiredAccess,</div>
+<div class="line"><a id="l00868" name="l00868"></a><span class="lineno">  868</span>      _In_ ULONG FileAttributes,</div>
+<div class="line"><a id="l00869" name="l00869"></a><span class="lineno">  869</span>      _In_ ULONG ShareAccess,</div>
+<div class="line"><a id="l00870" name="l00870"></a><span class="lineno">  870</span>      _In_ ULONG CreateDisposition,</div>
+<div class="line"><a id="l00871" name="l00871"></a><span class="lineno">  871</span>      _In_ ULONG CreateOptions,</div>
+<div class="line"><a id="l00872" name="l00872"></a><span class="lineno">  872</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
+<div class="line"><a id="l00873" name="l00873"></a><span class="lineno">  873</span></div>
+<div class="line"><a id="l00914" name="l00914"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a14e89e268368e1ce96fe41283326bfe5">  914</a></span>  void(DOKAN_CALLBACK *Cleanup)(</div>
+<div class="line"><a id="l00915" name="l00915"></a><span class="lineno">  915</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l00916" name="l00916"></a><span class="lineno">  916</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l00917" name="l00917"></a><span class="lineno">  917</span></div>
+<div class="line"><a id="l00938" name="l00938"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a4be363adedb4f120e0b9ea28ea5e4558">  938</a></span>  void(DOKAN_CALLBACK *CloseFile)(</div>
+<div class="line"><a id="l00939" name="l00939"></a><span class="lineno">  939</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l00940" name="l00940"></a><span class="lineno">  940</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l00941" name="l00941"></a><span class="lineno">  941</span></div>
+<div class="line"><a id="l00961" name="l00961"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ae0a75a55c09d0eab75c19991304155aa">  961</a></span>  NTSTATUS(DOKAN_CALLBACK *ReadFile)(</div>
+<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span>      _Out_ LPVOID Buffer,</div>
+<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>      _In_ DWORD BufferLength,</div>
+<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>      _Out_ LPDWORD ReadLength,</div>
+<div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span>      _In_ LONGLONG Offset,</div>
+<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span></div>
+<div class="line"><a id="l00990" name="l00990"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a992b6698aff8e029f8200c7b810051bf">  990</a></span>  NTSTATUS(DOKAN_CALLBACK *WriteFile)(</div>
+<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>      _In_ LPCVOID Buffer,</div>
+<div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span>      _In_ DWORD NumberOfBytesToWrite,</div>
+<div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span>      _Out_ LPDWORD NumberOfBytesWritten,</div>
+<div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span>      _In_ LONGLONG Offset,</div>
+<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span></div>
+<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a4c9bed0bba178a22b8212d3f8be8797a"> 1007</a></span>  NTSTATUS(DOKAN_CALLBACK *FlushFileBuffers)(</div>
+<div class="line"><a id="l01008" name="l01008"></a><span class="lineno"> 1008</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01009" name="l01009"></a><span class="lineno"> 1009</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01010" name="l01010"></a><span class="lineno"> 1010</span></div>
+<div class="line"><a id="l01021" name="l01021"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a90e80448e084605e243213b71216f126"> 1021</a></span>  NTSTATUS(DOKAN_CALLBACK *GetFileInformation)(</div>
+<div class="line"><a id="l01022" name="l01022"></a><span class="lineno"> 1022</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01023" name="l01023"></a><span class="lineno"> 1023</span>      _Out_ PDOKAN_FILE_INFORMATION Buffer,</div>
+<div class="line"><a id="l01024" name="l01024"></a><span class="lineno"> 1024</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01025" name="l01025"></a><span class="lineno"> 1025</span></div>
+<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ad36b0132d8ee5c01a3a7090d64b547b2"> 1062</a></span>  NTSTATUS(DOKAN_CALLBACK *FindFiles)(</div>
+<div class="line"><a id="l01063" name="l01063"></a><span class="lineno"> 1063</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01064" name="l01064"></a><span class="lineno"> 1064</span>      _In_ PFillFindData FillFindData,</div>
+<div class="line"><a id="l01065" name="l01065"></a><span class="lineno"> 1065</span>      _In_ ULONG FindFlags,</div>
+<div class="line"><a id="l01066" name="l01066"></a><span class="lineno"> 1066</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01067" name="l01067"></a><span class="lineno"> 1067</span></div>
+<div class="line"><a id="l01103" name="l01103"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a7670c9a0a568ae534a69bc873e7dd58f"> 1103</a></span>  NTSTATUS(DOKAN_CALLBACK *FindFilesWithPattern)(</div>
+<div class="line"><a id="l01104" name="l01104"></a><span class="lineno"> 1104</span>      _In_ LPCWSTR PathName,</div>
+<div class="line"><a id="l01105" name="l01105"></a><span class="lineno"> 1105</span>      _In_ LPCWSTR SearchPattern,</div>
+<div class="line"><a id="l01106" name="l01106"></a><span class="lineno"> 1106</span>      _In_ PFillFindData FillFindData,</div>
+<div class="line"><a id="l01107" name="l01107"></a><span class="lineno"> 1107</span>      _In_ ULONG FindFlags,</div>
+<div class="line"><a id="l01108" name="l01108"></a><span class="lineno"> 1108</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01109" name="l01109"></a><span class="lineno"> 1109</span></div>
+<div class="line"><a id="l01123" name="l01123"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab74ff4c57dae6c100cb36767066f4daa"> 1123</a></span>  NTSTATUS(DOKAN_CALLBACK *SetFileBasicInformation)(</div>
+<div class="line"><a id="l01124" name="l01124"></a><span class="lineno"> 1124</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01125" name="l01125"></a><span class="lineno"> 1125</span>      _In_ const DOKAN_BASIC_INFORMATION *BasicInfo,</div>
+<div class="line"><a id="l01126" name="l01126"></a><span class="lineno"> 1126</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01127" name="l01127"></a><span class="lineno"> 1127</span></div>
+<div class="line"><a id="l01170" name="l01170"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a0a36e4d773653d34939cfd5bbbeed97f"> 1170</a></span>  NTSTATUS(DOKAN_CALLBACK *SetFileDisposition)(</div>
+<div class="line"><a id="l01171" name="l01171"></a><span class="lineno"> 1171</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01172" name="l01172"></a><span class="lineno"> 1172</span>      _In_ ULONG DispositionFlags,</div>
+<div class="line"><a id="l01173" name="l01173"></a><span class="lineno"> 1173</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01174" name="l01174"></a><span class="lineno"> 1174</span></div>
+<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a93b5195bc995cb36eb1cfe383219b155"> 1260</a></span>  NTSTATUS(DOKAN_CALLBACK *MoveFile)(</div>
+<div class="line"><a id="l01261" name="l01261"></a><span class="lineno"> 1261</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01262" name="l01262"></a><span class="lineno"> 1262</span>      _In_ LPCWSTR NewFileName,</div>
+<div class="line"><a id="l01263" name="l01263"></a><span class="lineno"> 1263</span>      _In_ ULONG RenameFlags,</div>
+<div class="line"><a id="l01264" name="l01264"></a><span class="lineno"> 1264</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01265" name="l01265"></a><span class="lineno"> 1265</span></div>
+<div class="line"><a id="l01277" name="l01277"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a65c1d2362c42df2ad652b4ea61f12fd9"> 1277</a></span>  NTSTATUS(DOKAN_CALLBACK *SetEndOfFile)(</div>
 <div class="line"><a id="l01278" name="l01278"></a><span class="lineno"> 1278</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01279" name="l01279"></a><span class="lineno"> 1279</span>      _In_ LONGLONG ValidDataLength,</div>
-<div class="line"><a id="l01280" name="l01280"></a><span class="lineno"> 1280</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
+<div class="line"><a id="l01279" name="l01279"></a><span class="lineno"> 1279</span>      _In_ LONGLONG ByteOffset,</div>
+<div class="line"><a id="l01280" name="l01280"></a><span class="lineno"> 1280</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
 <div class="line"><a id="l01281" name="l01281"></a><span class="lineno"> 1281</span></div>
-<div class="line"><a id="l01295" name="l01295"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a390ac0622537cd8cd61fad4a77e309ca"> 1295</a></span>  NTSTATUS(DOKAN_CALLBACK *LockFile)(</div>
-<div class="line"><a id="l01296" name="l01296"></a><span class="lineno"> 1296</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01297" name="l01297"></a><span class="lineno"> 1297</span>      _In_ LONGLONG ByteOffset,</div>
-<div class="line"><a id="l01298" name="l01298"></a><span class="lineno"> 1298</span>      _In_ LONGLONG Length,</div>
-<div class="line"><a id="l01299" name="l01299"></a><span class="lineno"> 1299</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01300" name="l01300"></a><span class="lineno"> 1300</span></div>
-<div class="line"><a id="l01314" name="l01314"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a7502b61384479e4a6c50f0e1ec6fab31"> 1314</a></span>  NTSTATUS(DOKAN_CALLBACK *UnlockFile)(</div>
-<div class="line"><a id="l01315" name="l01315"></a><span class="lineno"> 1315</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01316" name="l01316"></a><span class="lineno"> 1316</span>      _In_ LONGLONG ByteOffset,</div>
-<div class="line"><a id="l01317" name="l01317"></a><span class="lineno"> 1317</span>      _In_ LONGLONG Length,</div>
-<div class="line"><a id="l01318" name="l01318"></a><span class="lineno"> 1318</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01319" name="l01319"></a><span class="lineno"> 1319</span></div>
-<div class="line"><a id="l01340" name="l01340"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2c6a5c89f21f531224388043ea3f03d9"> 1340</a></span>  NTSTATUS(DOKAN_CALLBACK *GetDiskFreeSpace)(</div>
-<div class="line"><a id="l01341" name="l01341"></a><span class="lineno"> 1341</span>      _Out_ PULONGLONG FreeBytesAvailable,</div>
-<div class="line"><a id="l01342" name="l01342"></a><span class="lineno"> 1342</span>      _Out_ PULONGLONG TotalNumberOfBytes,</div>
-<div class="line"><a id="l01343" name="l01343"></a><span class="lineno"> 1343</span>      _Out_ PULONGLONG TotalNumberOfFreeBytes,</div>
-<div class="line"><a id="l01344" name="l01344"></a><span class="lineno"> 1344</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01345" name="l01345"></a><span class="lineno"> 1345</span></div>
-<div class="line"><a id="l01385" name="l01385"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ad2ca3e737ea5b65f5668c6f4d126310f"> 1385</a></span>  NTSTATUS(DOKAN_CALLBACK *GetVolumeInformation)(</div>
-<div class="line"><a id="l01386" name="l01386"></a><span class="lineno"> 1386</span>      _Out_ LPWSTR VolumeNameBuffer,</div>
-<div class="line"><a id="l01387" name="l01387"></a><span class="lineno"> 1387</span>      _In_ DWORD VolumeNameSize,</div>
-<div class="line"><a id="l01388" name="l01388"></a><span class="lineno"> 1388</span>      _Out_ LPDWORD VolumeSerialNumber,</div>
-<div class="line"><a id="l01389" name="l01389"></a><span class="lineno"> 1389</span>      _Out_ LPDWORD MaximumComponentLength,</div>
-<div class="line"><a id="l01390" name="l01390"></a><span class="lineno"> 1390</span>      _Out_ LPDWORD FileSystemFlags,</div>
-<div class="line"><a id="l01391" name="l01391"></a><span class="lineno"> 1391</span>      _Out_ LPWSTR FileSystemNameBuffer,</div>
-<div class="line"><a id="l01392" name="l01392"></a><span class="lineno"> 1392</span>      _In_ DWORD FileSystemNameSize,</div>
-<div class="line"><a id="l01393" name="l01393"></a><span class="lineno"> 1393</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01394" name="l01394"></a><span class="lineno"> 1394</span></div>
-<div class="line"><a id="l01408" name="l01408"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5098be0b11370b4d691be6ca3d0c130d"> 1408</a></span>  NTSTATUS(DOKAN_CALLBACK *Mounted)(</div>
-<div class="line"><a id="l01409" name="l01409"></a><span class="lineno"> 1409</span>      _In_ LPCWSTR MountPoint,</div>
-<div class="line"><a id="l01410" name="l01410"></a><span class="lineno"> 1410</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01411" name="l01411"></a><span class="lineno"> 1411</span></div>
-<div class="line"><a id="l01421" name="l01421"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a1972f54d084f59317934e8b50e24b0a2"> 1421</a></span>  NTSTATUS(DOKAN_CALLBACK *Unmounted)(</div>
-<div class="line"><a id="l01422" name="l01422"></a><span class="lineno"> 1422</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01423" name="l01423"></a><span class="lineno"> 1423</span></div>
-<div class="line"><a id="l01443" name="l01443"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a4a44c946dd2859af0b54a70d2656c889"> 1443</a></span>  NTSTATUS(DOKAN_CALLBACK *GetFileSecurity)(</div>
-<div class="line"><a id="l01444" name="l01444"></a><span class="lineno"> 1444</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01445" name="l01445"></a><span class="lineno"> 1445</span>      _In_ PSECURITY_INFORMATION SecurityInformation,</div>
-<div class="line"><a id="l01446" name="l01446"></a><span class="lineno"> 1446</span>      _Out_opt_ PSECURITY_DESCRIPTOR SecurityDescriptor,</div>
-<div class="line"><a id="l01447" name="l01447"></a><span class="lineno"> 1447</span>      _In_ ULONG BufferLength,</div>
-<div class="line"><a id="l01448" name="l01448"></a><span class="lineno"> 1448</span>      _Out_ PULONG LengthNeeded,</div>
-<div class="line"><a id="l01449" name="l01449"></a><span class="lineno"> 1449</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01450" name="l01450"></a><span class="lineno"> 1450</span></div>
-<div class="line"><a id="l01466" name="l01466"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a27637e0d84a9fffc63bbe504a39675e7"> 1466</a></span>  NTSTATUS(DOKAN_CALLBACK *SetFileSecurity)(</div>
-<div class="line"><a id="l01467" name="l01467"></a><span class="lineno"> 1467</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01468" name="l01468"></a><span class="lineno"> 1468</span>      _In_ PSECURITY_INFORMATION SecurityInformation,</div>
-<div class="line"><a id="l01469" name="l01469"></a><span class="lineno"> 1469</span>      _In_ PSECURITY_DESCRIPTOR SecurityDescriptor,</div>
-<div class="line"><a id="l01470" name="l01470"></a><span class="lineno"> 1470</span>      _In_ ULONG BufferLength,</div>
-<div class="line"><a id="l01471" name="l01471"></a><span class="lineno"> 1471</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01472" name="l01472"></a><span class="lineno"> 1472</span></div>
-<div class="line"><a id="l01486" name="l01486"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a1285df5fedda2272b9707b833ebf9b1c"> 1486</a></span>  NTSTATUS(DOKAN_CALLBACK *FindStreams)(</div>
-<div class="line"><a id="l01487" name="l01487"></a><span class="lineno"> 1487</span>      _In_ LPCWSTR FileName,</div>
-<div class="line"><a id="l01488" name="l01488"></a><span class="lineno"> 1488</span>      _In_ PFillFindStreamData FillFindStreamData,</div>
-<div class="line"><a id="l01489" name="l01489"></a><span class="lineno"> 1489</span>      _In_ PVOID FindStreamContext,</div>
-<div class="line"><a id="l01490" name="l01490"></a><span class="lineno"> 1490</span>      _Inout_ PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01491" name="l01491"></a><span class="lineno"> 1491</span> </div>
-<div class="line"><a id="l01492" name="l01492"></a><span class="lineno"> 1492</span>} DOKAN_OPERATIONS, *PDOKAN_OPERATIONS;</div>
+<div class="line"><a id="l01293" name="l01293"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#af0380d0a32306f280396bf76cd47aa91"> 1293</a></span>  NTSTATUS(DOKAN_CALLBACK *SetAllocationSize)(</div>
+<div class="line"><a id="l01294" name="l01294"></a><span class="lineno"> 1294</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01295" name="l01295"></a><span class="lineno"> 1295</span>      _In_ LONGLONG AllocSize,</div>
+<div class="line"><a id="l01296" name="l01296"></a><span class="lineno"> 1296</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01297" name="l01297"></a><span class="lineno"> 1297</span></div>
+<div class="line"><a id="l01311" name="l01311"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a20b203c98d55c858fa36e355c540cf4b"> 1311</a></span>  NTSTATUS(DOKAN_CALLBACK *SetValidDataLength)(</div>
+<div class="line"><a id="l01312" name="l01312"></a><span class="lineno"> 1312</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01313" name="l01313"></a><span class="lineno"> 1313</span>      _In_ LONGLONG ValidDataLength,</div>
+<div class="line"><a id="l01314" name="l01314"></a><span class="lineno"> 1314</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01315" name="l01315"></a><span class="lineno"> 1315</span></div>
+<div class="line"><a id="l01329" name="l01329"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2d26012b1132ec235ec26dad7bc3789a"> 1329</a></span>  NTSTATUS(DOKAN_CALLBACK *LockFile)(</div>
+<div class="line"><a id="l01330" name="l01330"></a><span class="lineno"> 1330</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01331" name="l01331"></a><span class="lineno"> 1331</span>      _In_ LONGLONG ByteOffset,</div>
+<div class="line"><a id="l01332" name="l01332"></a><span class="lineno"> 1332</span>      _In_ LONGLONG Length,</div>
+<div class="line"><a id="l01333" name="l01333"></a><span class="lineno"> 1333</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01334" name="l01334"></a><span class="lineno"> 1334</span></div>
+<div class="line"><a id="l01348" name="l01348"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a71696df48377654df18888717a248961"> 1348</a></span>  NTSTATUS(DOKAN_CALLBACK *UnlockFile)(</div>
+<div class="line"><a id="l01349" name="l01349"></a><span class="lineno"> 1349</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01350" name="l01350"></a><span class="lineno"> 1350</span>      _In_ LONGLONG ByteOffset,</div>
+<div class="line"><a id="l01351" name="l01351"></a><span class="lineno"> 1351</span>      _In_ LONGLONG Length,</div>
+<div class="line"><a id="l01352" name="l01352"></a><span class="lineno"> 1352</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01353" name="l01353"></a><span class="lineno"> 1353</span></div>
+<div class="line"><a id="l01374" name="l01374"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a0597987b0a932838887ce02e94ae3a9c"> 1374</a></span>  NTSTATUS(DOKAN_CALLBACK *GetDiskFreeSpace)(</div>
+<div class="line"><a id="l01375" name="l01375"></a><span class="lineno"> 1375</span>      _Out_ PULONGLONG FreeBytesAvailable,</div>
+<div class="line"><a id="l01376" name="l01376"></a><span class="lineno"> 1376</span>      _Out_ PULONGLONG TotalNumberOfBytes,</div>
+<div class="line"><a id="l01377" name="l01377"></a><span class="lineno"> 1377</span>      _Out_ PULONGLONG TotalNumberOfFreeBytes,</div>
+<div class="line"><a id="l01378" name="l01378"></a><span class="lineno"> 1378</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01379" name="l01379"></a><span class="lineno"> 1379</span></div>
+<div class="line"><a id="l01419" name="l01419"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aca2389475c387aef9964a831331b674f"> 1419</a></span>  NTSTATUS(DOKAN_CALLBACK *GetVolumeInformation)(</div>
+<div class="line"><a id="l01420" name="l01420"></a><span class="lineno"> 1420</span>      _Out_ LPWSTR VolumeNameBuffer,</div>
+<div class="line"><a id="l01421" name="l01421"></a><span class="lineno"> 1421</span>      _In_ DWORD VolumeNameSize,</div>
+<div class="line"><a id="l01422" name="l01422"></a><span class="lineno"> 1422</span>      _Out_ LPDWORD VolumeSerialNumber,</div>
+<div class="line"><a id="l01423" name="l01423"></a><span class="lineno"> 1423</span>      _Out_ LPDWORD MaximumComponentLength,</div>
+<div class="line"><a id="l01424" name="l01424"></a><span class="lineno"> 1424</span>      _Out_ LPDWORD FileSystemFlags,</div>
+<div class="line"><a id="l01425" name="l01425"></a><span class="lineno"> 1425</span>      _Out_ LPWSTR FileSystemNameBuffer,</div>
+<div class="line"><a id="l01426" name="l01426"></a><span class="lineno"> 1426</span>      _In_ DWORD FileSystemNameSize,</div>
+<div class="line"><a id="l01427" name="l01427"></a><span class="lineno"> 1427</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01428" name="l01428"></a><span class="lineno"> 1428</span></div>
+<div class="line"><a id="l01442" name="l01442"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a52b139b7529d12c9a8caeffe87503b75"> 1442</a></span>  NTSTATUS(DOKAN_CALLBACK *Mounted)(</div>
+<div class="line"><a id="l01443" name="l01443"></a><span class="lineno"> 1443</span>      _In_ LPCWSTR MountPoint,</div>
+<div class="line"><a id="l01444" name="l01444"></a><span class="lineno"> 1444</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01445" name="l01445"></a><span class="lineno"> 1445</span></div>
+<div class="line"><a id="l01455" name="l01455"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#afead1ab1e73965928685c2fc06ee846c"> 1455</a></span>  NTSTATUS(DOKAN_CALLBACK *Unmounted)(</div>
+<div class="line"><a id="l01456" name="l01456"></a><span class="lineno"> 1456</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01457" name="l01457"></a><span class="lineno"> 1457</span></div>
+<div class="line"><a id="l01477" name="l01477"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a9c0d97925a9d28a582fb3b9c8a62828e"> 1477</a></span>  NTSTATUS(DOKAN_CALLBACK *GetFileSecurity)(</div>
+<div class="line"><a id="l01478" name="l01478"></a><span class="lineno"> 1478</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01479" name="l01479"></a><span class="lineno"> 1479</span>      _In_ PSECURITY_INFORMATION SecurityInformation,</div>
+<div class="line"><a id="l01480" name="l01480"></a><span class="lineno"> 1480</span>      _Out_opt_ PSECURITY_DESCRIPTOR SecurityDescriptor,</div>
+<div class="line"><a id="l01481" name="l01481"></a><span class="lineno"> 1481</span>      _In_ ULONG BufferLength,</div>
+<div class="line"><a id="l01482" name="l01482"></a><span class="lineno"> 1482</span>      _Out_ PULONG LengthNeeded,</div>
+<div class="line"><a id="l01483" name="l01483"></a><span class="lineno"> 1483</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01484" name="l01484"></a><span class="lineno"> 1484</span></div>
+<div class="line"><a id="l01500" name="l01500"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aaf8c2d6643673c03a8c115c9bacd586e"> 1500</a></span>  NTSTATUS(DOKAN_CALLBACK *SetFileSecurity)(</div>
+<div class="line"><a id="l01501" name="l01501"></a><span class="lineno"> 1501</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01502" name="l01502"></a><span class="lineno"> 1502</span>      _In_ PSECURITY_INFORMATION SecurityInformation,</div>
+<div class="line"><a id="l01503" name="l01503"></a><span class="lineno"> 1503</span>      _In_ PSECURITY_DESCRIPTOR SecurityDescriptor,</div>
+<div class="line"><a id="l01504" name="l01504"></a><span class="lineno"> 1504</span>      _In_ ULONG BufferLength,</div>
+<div class="line"><a id="l01505" name="l01505"></a><span class="lineno"> 1505</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01506" name="l01506"></a><span class="lineno"> 1506</span></div>
+<div class="line"><a id="l01520" name="l01520"></a><span class="lineno"><a class="line" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#adfbc13dc51b86f1f66c6d49a8a5e2536"> 1520</a></span>  NTSTATUS(DOKAN_CALLBACK *FindStreams)(</div>
+<div class="line"><a id="l01521" name="l01521"></a><span class="lineno"> 1521</span>      _In_ LPCWSTR FileName,</div>
+<div class="line"><a id="l01522" name="l01522"></a><span class="lineno"> 1522</span>      _In_ PFillFindStreamData FillFindStreamData,</div>
+<div class="line"><a id="l01523" name="l01523"></a><span class="lineno"> 1523</span>      _In_ PVOID FindStreamContext,</div>
+<div class="line"><a id="l01524" name="l01524"></a><span class="lineno"> 1524</span>      _In_ const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01525" name="l01525"></a><span class="lineno"> 1525</span> </div>
+<div class="line"><a id="l01526" name="l01526"></a><span class="lineno"> 1526</span>} DOKAN_OPERATIONS, *PDOKAN_OPERATIONS;</div>
 </div>
-<div class="line"><a id="l01493" name="l01493"></a><span class="lineno"> 1493</span> </div>
-<div class="line"><a id="l01494" name="l01494"></a><span class="lineno"> 1494</span>// clang-format on</div>
-<div class="line"><a id="l01495" name="l01495"></a><span class="lineno"> 1495</span></div>
-<div class="line"><a id="l01501" name="l01501"></a><span class="lineno"> 1501</span></div>
-<div class="line"><a id="l01503" name="l01503"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#gacf7f86a6eaf5fe282d7a119344feb895"> 1503</a></span>#define DOKAN_SUCCESS 0</div>
-<div class="line"><a id="l01505" name="l01505"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#ga39e6334f1cca7437400660e123c7d98f"> 1505</a></span>#define DOKAN_ERROR -1</div>
-<div class="line"><a id="l01507" name="l01507"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#gaedf29630c5e86f527d04b1359920ae2d"> 1507</a></span>#define DOKAN_DRIVE_LETTER_ERROR -2</div>
-<div class="line"><a id="l01509" name="l01509"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#ga4b7eb5f6baea69ba1e21ea3ae313d3e2"> 1509</a></span>#define DOKAN_DRIVER_INSTALL_ERROR -3</div>
-<div class="line"><a id="l01511" name="l01511"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#ga3c992a2eff4303b57de60b5001d0125a"> 1511</a></span>#define DOKAN_START_ERROR -4</div>
-<div class="line"><a id="l01517" name="l01517"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#gadad4e4bf7120e2832a609aa0a49d530a"> 1517</a></span>#define DOKAN_MOUNT_ERROR -5</div>
-<div class="line"><a id="l01522" name="l01522"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5"> 1522</a></span>#define DOKAN_MOUNT_POINT_ERROR -6</div>
-<div class="line"><a id="l01527" name="l01527"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#gafa64d5fa39855a109a3f212fa4edf32c"> 1527</a></span>#define DOKAN_VERSION_ERROR -7</div>
-<div class="line"><a id="l01528" name="l01528"></a><span class="lineno"> 1528</span></div>
-<div class="line"><a id="l01530" name="l01530"></a><span class="lineno"> 1530</span></div>
+<div class="line"><a id="l01527" name="l01527"></a><span class="lineno"> 1527</span> </div>
+<div class="line"><a id="l01528" name="l01528"></a><span class="lineno"> 1528</span>// clang-format on</div>
+<div class="line"><a id="l01529" name="l01529"></a><span class="lineno"> 1529</span></div>
 <div class="line"><a id="l01535" name="l01535"></a><span class="lineno"> 1535</span></div>
-<div class="line"><a id="l01542" name="l01542"></a><span class="lineno"><a class="line" href="group___dokan.html#gaca408560812d42eb6b630abe14aa2b17"> 1542</a></span>VOID DOKANAPI DokanInit();</div>
-<div class="line"><a id="l01543" name="l01543"></a><span class="lineno"> 1543</span></div>
-<div class="line"><a id="l01550" name="l01550"></a><span class="lineno"><a class="line" href="group___dokan.html#ga2d4659037c0a7d9de34d0016a088666c"> 1550</a></span>VOID DOKANAPI DokanShutdown();</div>
-<div class="line"><a id="l01551" name="l01551"></a><span class="lineno"> 1551</span></div>
-<div class="line"><a id="l01564" name="l01564"></a><span class="lineno"><a class="line" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e"> 1564</a></span>int DOKANAPI DokanMain(PDOKAN_OPTIONS DokanOptions,</div>
-<div class="line"><a id="l01565" name="l01565"></a><span class="lineno"> 1565</span>                       PDOKAN_OPERATIONS DokanOperations);</div>
-<div class="line"><a id="l01566" name="l01566"></a><span class="lineno"> 1566</span></div>
-<div class="line"><a id="l01582" name="l01582"></a><span class="lineno"><a class="line" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3"> 1582</a></span>int DOKANAPI DokanCreateFileSystem(_In_ PDOKAN_OPTIONS DokanOptions,</div>
-<div class="line"><a id="l01583" name="l01583"></a><span class="lineno"> 1583</span>                                   _In_ PDOKAN_OPERATIONS DokanOperations,</div>
-<div class="line"><a id="l01584" name="l01584"></a><span class="lineno"> 1584</span>                                   _Out_ DOKAN_HANDLE *DokanInstance);</div>
+<div class="line"><a id="l01537" name="l01537"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#gacf7f86a6eaf5fe282d7a119344feb895"> 1537</a></span>#define DOKAN_SUCCESS 0</div>
+<div class="line"><a id="l01539" name="l01539"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#ga39e6334f1cca7437400660e123c7d98f"> 1539</a></span>#define DOKAN_ERROR -1</div>
+<div class="line"><a id="l01541" name="l01541"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#gaedf29630c5e86f527d04b1359920ae2d"> 1541</a></span>#define DOKAN_DRIVE_LETTER_ERROR -2</div>
+<div class="line"><a id="l01543" name="l01543"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#ga4b7eb5f6baea69ba1e21ea3ae313d3e2"> 1543</a></span>#define DOKAN_DRIVER_INSTALL_ERROR -3</div>
+<div class="line"><a id="l01545" name="l01545"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#ga3c992a2eff4303b57de60b5001d0125a"> 1545</a></span>#define DOKAN_START_ERROR -4</div>
+<div class="line"><a id="l01551" name="l01551"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#gadad4e4bf7120e2832a609aa0a49d530a"> 1551</a></span>#define DOKAN_MOUNT_ERROR -5</div>
+<div class="line"><a id="l01556" name="l01556"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5"> 1556</a></span>#define DOKAN_MOUNT_POINT_ERROR -6</div>
+<div class="line"><a id="l01561" name="l01561"></a><span class="lineno"><a class="line" href="group___dokan_main_result.html#gafa64d5fa39855a109a3f212fa4edf32c"> 1561</a></span>#define DOKAN_VERSION_ERROR -7</div>
+<div class="line"><a id="l01562" name="l01562"></a><span class="lineno"> 1562</span></div>
+<div class="line"><a id="l01564" name="l01564"></a><span class="lineno"> 1564</span></div>
+<div class="line"><a id="l01569" name="l01569"></a><span class="lineno"> 1569</span></div>
+<div class="line"><a id="l01576" name="l01576"></a><span class="lineno"><a class="line" href="group___dokan.html#gaca408560812d42eb6b630abe14aa2b17"> 1576</a></span>VOID DOKANAPI DokanInit();</div>
+<div class="line"><a id="l01577" name="l01577"></a><span class="lineno"> 1577</span></div>
+<div class="line"><a id="l01584" name="l01584"></a><span class="lineno"><a class="line" href="group___dokan.html#ga2d4659037c0a7d9de34d0016a088666c"> 1584</a></span>VOID DOKANAPI DokanShutdown();</div>
 <div class="line"><a id="l01585" name="l01585"></a><span class="lineno"> 1585</span></div>
-<div class="line"><a id="l01592" name="l01592"></a><span class="lineno"><a class="line" href="group___dokan.html#ga4de34ef862dd5e58017f93f971e4a45a"> 1592</a></span>BOOL DOKANAPI DokanIsFileSystemRunning(_In_ DOKAN_HANDLE DokanInstance);</div>
-<div class="line"><a id="l01593" name="l01593"></a><span class="lineno"> 1593</span></div>
-<div class="line"><a id="l01601" name="l01601"></a><span class="lineno"><a class="line" href="group___dokan.html#ga08219725d8c34a26ef88c337fdb18188"> 1601</a></span>DWORD DOKANAPI DokanWaitForFileSystemClosed(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01602" name="l01602"></a><span class="lineno"> 1602</span>                                            _In_ DWORD dwMilliseconds);</div>
-<div class="line"><a id="l01603" name="l01603"></a><span class="lineno"> 1603</span></div>
-<div class="line"><a id="l01614" name="l01614"></a><span class="lineno"><a class="line" href="group___dokan.html#gad62af4c22ee4c984251dcae1f85abf49"> 1614</a></span>BOOL DOKANAPI DokanRegisterWaitForFileSystemClosed(</div>
-<div class="line"><a id="l01615" name="l01615"></a><span class="lineno"> 1615</span>    _In_ DOKAN_HANDLE DokanInstance, _Out_ PHANDLE WaitHandle,</div>
-<div class="line"><a id="l01616" name="l01616"></a><span class="lineno"> 1616</span>    _In_ WAITORTIMERCALLBACKFUNC Callback, _In_ PVOID Context,</div>
-<div class="line"><a id="l01617" name="l01617"></a><span class="lineno"> 1617</span>    ULONG dwMilliseconds);</div>
-<div class="line"><a id="l01618" name="l01618"></a><span class="lineno"> 1618</span></div>
-<div class="line"><a id="l01626" name="l01626"></a><span class="lineno"><a class="line" href="group___dokan.html#gabbec14f5b5eb7276aea10d9284380f0b"> 1626</a></span>BOOL DOKANAPI DokanUnregisterWaitForFileSystemClosed(_In_ HANDLE WaitHandle,</div>
-<div class="line"><a id="l01627" name="l01627"></a><span class="lineno"> 1627</span>                                                     BOOL WaitForCallbacks);</div>
-<div class="line"><a id="l01628" name="l01628"></a><span class="lineno"> 1628</span></div>
-<div class="line"><a id="l01636" name="l01636"></a><span class="lineno"><a class="line" href="group___dokan.html#ga0673229d1ea1a0666c07df4953c19b86"> 1636</a></span>VOID DOKANAPI DokanCloseHandle(_In_ DOKAN_HANDLE DokanInstance);</div>
+<div class="line"><a id="l01598" name="l01598"></a><span class="lineno"><a class="line" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e"> 1598</a></span>int DOKANAPI DokanMain(PDOKAN_OPTIONS DokanOptions,</div>
+<div class="line"><a id="l01599" name="l01599"></a><span class="lineno"> 1599</span>                       PDOKAN_OPERATIONS DokanOperations);</div>
+<div class="line"><a id="l01600" name="l01600"></a><span class="lineno"> 1600</span></div>
+<div class="line"><a id="l01616" name="l01616"></a><span class="lineno"><a class="line" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3"> 1616</a></span>int DOKANAPI DokanCreateFileSystem(_In_ PDOKAN_OPTIONS DokanOptions,</div>
+<div class="line"><a id="l01617" name="l01617"></a><span class="lineno"> 1617</span>                                   _In_ PDOKAN_OPERATIONS DokanOperations,</div>
+<div class="line"><a id="l01618" name="l01618"></a><span class="lineno"> 1618</span>                                   _Out_ DOKAN_HANDLE *DokanInstance);</div>
+<div class="line"><a id="l01619" name="l01619"></a><span class="lineno"> 1619</span></div>
+<div class="line"><a id="l01626" name="l01626"></a><span class="lineno"><a class="line" href="group___dokan.html#ga4de34ef862dd5e58017f93f971e4a45a"> 1626</a></span>BOOL DOKANAPI DokanIsFileSystemRunning(_In_ DOKAN_HANDLE DokanInstance);</div>
+<div class="line"><a id="l01627" name="l01627"></a><span class="lineno"> 1627</span></div>
+<div class="line"><a id="l01635" name="l01635"></a><span class="lineno"><a class="line" href="group___dokan.html#ga08219725d8c34a26ef88c337fdb18188"> 1635</a></span>DWORD DOKANAPI DokanWaitForFileSystemClosed(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01636" name="l01636"></a><span class="lineno"> 1636</span>                                            _In_ DWORD dwMilliseconds);</div>
 <div class="line"><a id="l01637" name="l01637"></a><span class="lineno"> 1637</span></div>
-<div class="line"><a id="l01644" name="l01644"></a><span class="lineno"><a class="line" href="group___dokan.html#gae9ed3293f6830c8ace6419082434128a"> 1644</a></span>BOOL DOKANAPI DokanUnmount(WCHAR DriveLetter);</div>
-<div class="line"><a id="l01645" name="l01645"></a><span class="lineno"> 1645</span></div>
-<div class="line"><a id="l01654" name="l01654"></a><span class="lineno"><a class="line" href="group___dokan.html#ga5b47eeb4d113e9981b11e4c22890027f"> 1654</a></span>BOOL DOKANAPI DokanRemoveMountPoint(LPCWSTR MountPoint);</div>
-<div class="line"><a id="l01655" name="l01655"></a><span class="lineno"> 1655</span></div>
-<div class="line"><a id="l01678" name="l01678"></a><span class="lineno"><a class="line" href="group___dokan.html#gaaa153896a267e1347131c3036074786d"> 1678</a></span>BOOL DOKANAPI DokanIsNameInExpression(_In_opt_ LPCWSTR Expression,</div>
-<div class="line"><a id="l01679" name="l01679"></a><span class="lineno"> 1679</span>                                      _In_opt_ LPCWSTR Name,</div>
-<div class="line"><a id="l01680" name="l01680"></a><span class="lineno"> 1680</span>                                      _In_ BOOL IgnoreCase);</div>
-<div class="line"><a id="l01681" name="l01681"></a><span class="lineno"> 1681</span></div>
-<div class="line"><a id="l01687" name="l01687"></a><span class="lineno"><a class="line" href="group___dokan.html#gab90d8e0673436901756384a2ebe8ee18"> 1687</a></span>ULONG DOKANAPI DokanVersion();</div>
-<div class="line"><a id="l01688" name="l01688"></a><span class="lineno"> 1688</span></div>
-<div class="line"><a id="l01694" name="l01694"></a><span class="lineno"><a class="line" href="group___dokan.html#ga51cbe6e697d53ecb91be1f3780d2bcca"> 1694</a></span>ULONG DOKANAPI DokanDriverVersion();</div>
-<div class="line"><a id="l01695" name="l01695"></a><span class="lineno"> 1695</span></div>
-<div class="line"><a id="l01703" name="l01703"></a><span class="lineno"><a class="line" href="group___dokan.html#ga1d5b0bf526fbf143a726fe1816fe7f15"> 1703</a></span>BOOL DOKANAPI DokanResetTimeout(ULONG Timeout, PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01704" name="l01704"></a><span class="lineno"> 1704</span></div>
-<div class="line"><a id="l01793" name="l01793"></a><span class="lineno"><a class="line" href="group___dokan.html#ga09859474c6ffee4fdc318e47e30c1a03"> 1793</a></span>HANDLE DOKANAPI DokanOpenRequestorToken(PDOKAN_FILE_INFO DokanFileInfo);</div>
-<div class="line"><a id="l01794" name="l01794"></a><span class="lineno"> 1794</span></div>
-<div class="line"><a id="l01814" name="l01814"></a><span class="lineno"><a class="line" href="group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae"> 1814</a></span>PDOKAN_MOUNT_POINT_INFO DOKANAPI DokanGetMountPointList(BOOL uncOnly, PULONG nbRead);</div>
-<div class="line"><a id="l01815" name="l01815"></a><span class="lineno"> 1815</span></div>
-<div class="line"><a id="l01826" name="l01826"></a><span class="lineno"><a class="line" href="group___dokan.html#ga72de144fdcaf9f047a4591be7c244917"> 1826</a></span>VOID DOKANAPI DokanReleaseMountPointList(PDOKAN_MOUNT_POINT_INFO list);</div>
-<div class="line"><a id="l01827" name="l01827"></a><span class="lineno"> 1827</span></div>
-<div class="line"><a id="l01844" name="l01844"></a><span class="lineno"><a class="line" href="group___dokan.html#ga58cc5a921a84f54042f2ac04b27bbc75"> 1844</a></span>VOID DOKANAPI DokanMapKernelToUserCreateFileFlags(</div>
-<div class="line"><a id="l01845" name="l01845"></a><span class="lineno"> 1845</span>    ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions,</div>
-<div class="line"><a id="l01846" name="l01846"></a><span class="lineno"> 1846</span>    ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess,</div>
-<div class="line"><a id="l01847" name="l01847"></a><span class="lineno"> 1847</span>    DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition);</div>
-<div class="line"><a id="l01848" name="l01848"></a><span class="lineno"> 1848</span></div>
-<div class="line"><a id="l01873" name="l01873"></a><span class="lineno"> 1873</span></div>
-<div class="line"><a id="l01882" name="l01882"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga33176681a9f256fb83ad34fbac3f84d1"> 1882</a></span>BOOL DOKANAPI DokanNotifyCreate(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01883" name="l01883"></a><span class="lineno"> 1883</span>                                _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory);</div>
-<div class="line"><a id="l01884" name="l01884"></a><span class="lineno"> 1884</span></div>
-<div class="line"><a id="l01893" name="l01893"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#gaddbde25ed28d3a74dbb12695079f415a"> 1893</a></span>BOOL DOKANAPI DokanNotifyDelete(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01894" name="l01894"></a><span class="lineno"> 1894</span>                                _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory);</div>
-<div class="line"><a id="l01895" name="l01895"></a><span class="lineno"> 1895</span></div>
-<div class="line"><a id="l01903" name="l01903"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#gad4abd0bd9bec1b93d62ed56b891932e3"> 1903</a></span>BOOL DOKANAPI DokanNotifyUpdate(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01904" name="l01904"></a><span class="lineno"> 1904</span>                                _In_ LPCWSTR FilePath);</div>
-<div class="line"><a id="l01905" name="l01905"></a><span class="lineno"> 1905</span></div>
-<div class="line"><a id="l01913" name="l01913"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga6dca1ac960d10555ca09f2913c6ba7b8"> 1913</a></span>BOOL DOKANAPI DokanNotifyXAttrUpdate(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01914" name="l01914"></a><span class="lineno"> 1914</span>                                     _In_ LPCWSTR FilePath);</div>
-<div class="line"><a id="l01915" name="l01915"></a><span class="lineno"> 1915</span></div>
-<div class="line"><a id="l01927" name="l01927"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga91ab361d6bdbf31221736eb185688358"> 1927</a></span>BOOL DOKANAPI DokanNotifyRename(_In_ DOKAN_HANDLE DokanInstance,</div>
-<div class="line"><a id="l01928" name="l01928"></a><span class="lineno"> 1928</span>                                _In_ LPCWSTR OldPath, _In_ LPCWSTR NewPath,</div>
-<div class="line"><a id="l01929" name="l01929"></a><span class="lineno"> 1929</span>                                _In_ BOOL IsDirectory,</div>
-<div class="line"><a id="l01930" name="l01930"></a><span class="lineno"> 1930</span>                                _In_ BOOL IsInSameDirectory);</div>
-<div class="line"><a id="l01931" name="l01931"></a><span class="lineno"> 1931</span></div>
-<div class="line"><a id="l01933" name="l01933"></a><span class="lineno"> 1933</span></div>
-<div class="line"><a id="l01942" name="l01942"></a><span class="lineno"><a class="line" href="group___dokan.html#ga1bcba8145ee5205cd41fa5eebdffaa82"> 1942</a></span>NTSTATUS DOKANAPI DokanNtStatusFromWin32(DWORD Error);</div>
-<div class="line"><a id="l01943" name="l01943"></a><span class="lineno"> 1943</span></div>
-<div class="line"><a id="l01945" name="l01945"></a><span class="lineno"> 1945</span> </div>
-<div class="line"><a id="l01946" name="l01946"></a><span class="lineno"> 1946</span>#ifdef __cplusplus</div>
-<div class="line"><a id="l01947" name="l01947"></a><span class="lineno"> 1947</span>}</div>
-<div class="line"><a id="l01948" name="l01948"></a><span class="lineno"> 1948</span>#endif</div>
-<div class="line"><a id="l01949" name="l01949"></a><span class="lineno"> 1949</span> </div>
-<div class="line"><a id="l01950" name="l01950"></a><span class="lineno"> 1950</span>#endif // DOKAN_H_</div>
+<div class="line"><a id="l01648" name="l01648"></a><span class="lineno"><a class="line" href="group___dokan.html#gad62af4c22ee4c984251dcae1f85abf49"> 1648</a></span>BOOL DOKANAPI DokanRegisterWaitForFileSystemClosed(</div>
+<div class="line"><a id="l01649" name="l01649"></a><span class="lineno"> 1649</span>    _In_ DOKAN_HANDLE DokanInstance, _Out_ PHANDLE WaitHandle,</div>
+<div class="line"><a id="l01650" name="l01650"></a><span class="lineno"> 1650</span>    _In_ WAITORTIMERCALLBACKFUNC Callback, _In_ PVOID Context,</div>
+<div class="line"><a id="l01651" name="l01651"></a><span class="lineno"> 1651</span>    ULONG dwMilliseconds);</div>
+<div class="line"><a id="l01652" name="l01652"></a><span class="lineno"> 1652</span></div>
+<div class="line"><a id="l01660" name="l01660"></a><span class="lineno"><a class="line" href="group___dokan.html#gabbec14f5b5eb7276aea10d9284380f0b"> 1660</a></span>BOOL DOKANAPI DokanUnregisterWaitForFileSystemClosed(_In_ HANDLE WaitHandle,</div>
+<div class="line"><a id="l01661" name="l01661"></a><span class="lineno"> 1661</span>                                                     BOOL WaitForCallbacks);</div>
+<div class="line"><a id="l01662" name="l01662"></a><span class="lineno"> 1662</span></div>
+<div class="line"><a id="l01670" name="l01670"></a><span class="lineno"><a class="line" href="group___dokan.html#ga0673229d1ea1a0666c07df4953c19b86"> 1670</a></span>VOID DOKANAPI DokanCloseHandle(_In_ DOKAN_HANDLE DokanInstance);</div>
+<div class="line"><a id="l01671" name="l01671"></a><span class="lineno"> 1671</span></div>
+<div class="line"><a id="l01678" name="l01678"></a><span class="lineno"><a class="line" href="group___dokan.html#gae9ed3293f6830c8ace6419082434128a"> 1678</a></span>BOOL DOKANAPI DokanUnmount(WCHAR DriveLetter);</div>
+<div class="line"><a id="l01679" name="l01679"></a><span class="lineno"> 1679</span></div>
+<div class="line"><a id="l01688" name="l01688"></a><span class="lineno"><a class="line" href="group___dokan.html#ga5b47eeb4d113e9981b11e4c22890027f"> 1688</a></span>BOOL DOKANAPI DokanRemoveMountPoint(LPCWSTR MountPoint);</div>
+<div class="line"><a id="l01689" name="l01689"></a><span class="lineno"> 1689</span></div>
+<div class="line"><a id="l01712" name="l01712"></a><span class="lineno"><a class="line" href="group___dokan.html#gaaa153896a267e1347131c3036074786d"> 1712</a></span>BOOL DOKANAPI DokanIsNameInExpression(_In_opt_ LPCWSTR Expression,</div>
+<div class="line"><a id="l01713" name="l01713"></a><span class="lineno"> 1713</span>                                      _In_opt_ LPCWSTR Name,</div>
+<div class="line"><a id="l01714" name="l01714"></a><span class="lineno"> 1714</span>                                      _In_ BOOL IgnoreCase);</div>
+<div class="line"><a id="l01715" name="l01715"></a><span class="lineno"> 1715</span></div>
+<div class="line"><a id="l01721" name="l01721"></a><span class="lineno"><a class="line" href="group___dokan.html#gab90d8e0673436901756384a2ebe8ee18"> 1721</a></span>ULONG DOKANAPI DokanVersion();</div>
+<div class="line"><a id="l01722" name="l01722"></a><span class="lineno"> 1722</span></div>
+<div class="line"><a id="l01728" name="l01728"></a><span class="lineno"><a class="line" href="group___dokan.html#ga51cbe6e697d53ecb91be1f3780d2bcca"> 1728</a></span>ULONG DOKANAPI DokanDriverVersion();</div>
+<div class="line"><a id="l01729" name="l01729"></a><span class="lineno"> 1729</span></div>
+<div class="line"><a id="l01737" name="l01737"></a><span class="lineno"><a class="line" href="group___dokan.html#ga669d93c98a4ee1f029d1ba845e0a2b3e"> 1737</a></span>BOOL DOKANAPI DokanResetTimeout(ULONG Timeout,</div>
+<div class="line"><a id="l01738" name="l01738"></a><span class="lineno"> 1738</span>                                const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01739" name="l01739"></a><span class="lineno"> 1739</span></div>
+<div class="line"><a id="l01828" name="l01828"></a><span class="lineno"><a class="line" href="group___dokan.html#ga93715e18f638668ca28f944ff60a70fd"> 1828</a></span>HANDLE DOKANAPI DokanOpenRequestorToken(const DOKAN_FILE_INFO *DokanFileInfo);</div>
+<div class="line"><a id="l01829" name="l01829"></a><span class="lineno"> 1829</span></div>
+<div class="line"><a id="l01849" name="l01849"></a><span class="lineno"><a class="line" href="group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae"> 1849</a></span>PDOKAN_MOUNT_POINT_INFO DOKANAPI DokanGetMountPointList(BOOL uncOnly, PULONG nbRead);</div>
+<div class="line"><a id="l01850" name="l01850"></a><span class="lineno"> 1850</span></div>
+<div class="line"><a id="l01861" name="l01861"></a><span class="lineno"><a class="line" href="group___dokan.html#ga72de144fdcaf9f047a4591be7c244917"> 1861</a></span>VOID DOKANAPI DokanReleaseMountPointList(PDOKAN_MOUNT_POINT_INFO list);</div>
+<div class="line"><a id="l01862" name="l01862"></a><span class="lineno"> 1862</span></div>
+<div class="line"><a id="l01879" name="l01879"></a><span class="lineno"><a class="line" href="group___dokan.html#ga58cc5a921a84f54042f2ac04b27bbc75"> 1879</a></span>VOID DOKANAPI DokanMapKernelToUserCreateFileFlags(</div>
+<div class="line"><a id="l01880" name="l01880"></a><span class="lineno"> 1880</span>    ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions,</div>
+<div class="line"><a id="l01881" name="l01881"></a><span class="lineno"> 1881</span>    ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess,</div>
+<div class="line"><a id="l01882" name="l01882"></a><span class="lineno"> 1882</span>    DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition);</div>
+<div class="line"><a id="l01883" name="l01883"></a><span class="lineno"> 1883</span></div>
+<div class="line"><a id="l01908" name="l01908"></a><span class="lineno"> 1908</span></div>
+<div class="line"><a id="l01917" name="l01917"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga33176681a9f256fb83ad34fbac3f84d1"> 1917</a></span>BOOL DOKANAPI DokanNotifyCreate(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01918" name="l01918"></a><span class="lineno"> 1918</span>                                _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory);</div>
+<div class="line"><a id="l01919" name="l01919"></a><span class="lineno"> 1919</span></div>
+<div class="line"><a id="l01928" name="l01928"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#gaddbde25ed28d3a74dbb12695079f415a"> 1928</a></span>BOOL DOKANAPI DokanNotifyDelete(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01929" name="l01929"></a><span class="lineno"> 1929</span>                                _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory);</div>
+<div class="line"><a id="l01930" name="l01930"></a><span class="lineno"> 1930</span></div>
+<div class="line"><a id="l01938" name="l01938"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#gad4abd0bd9bec1b93d62ed56b891932e3"> 1938</a></span>BOOL DOKANAPI DokanNotifyUpdate(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01939" name="l01939"></a><span class="lineno"> 1939</span>                                _In_ LPCWSTR FilePath);</div>
+<div class="line"><a id="l01940" name="l01940"></a><span class="lineno"> 1940</span></div>
+<div class="line"><a id="l01948" name="l01948"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga6dca1ac960d10555ca09f2913c6ba7b8"> 1948</a></span>BOOL DOKANAPI DokanNotifyXAttrUpdate(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01949" name="l01949"></a><span class="lineno"> 1949</span>                                     _In_ LPCWSTR FilePath);</div>
+<div class="line"><a id="l01950" name="l01950"></a><span class="lineno"> 1950</span></div>
+<div class="line"><a id="l01962" name="l01962"></a><span class="lineno"><a class="line" href="group___dokan_notify.html#ga91ab361d6bdbf31221736eb185688358"> 1962</a></span>BOOL DOKANAPI DokanNotifyRename(_In_ DOKAN_HANDLE DokanInstance,</div>
+<div class="line"><a id="l01963" name="l01963"></a><span class="lineno"> 1963</span>                                _In_ LPCWSTR OldPath, _In_ LPCWSTR NewPath,</div>
+<div class="line"><a id="l01964" name="l01964"></a><span class="lineno"> 1964</span>                                _In_ BOOL IsDirectory,</div>
+<div class="line"><a id="l01965" name="l01965"></a><span class="lineno"> 1965</span>                                _In_ BOOL IsInSameDirectory);</div>
+<div class="line"><a id="l01966" name="l01966"></a><span class="lineno"> 1966</span></div>
+<div class="line"><a id="l01968" name="l01968"></a><span class="lineno"> 1968</span></div>
+<div class="line"><a id="l01977" name="l01977"></a><span class="lineno"><a class="line" href="group___dokan.html#ga1bcba8145ee5205cd41fa5eebdffaa82"> 1977</a></span>NTSTATUS DOKANAPI DokanNtStatusFromWin32(DWORD Error);</div>
+<div class="line"><a id="l01978" name="l01978"></a><span class="lineno"> 1978</span></div>
+<div class="line"><a id="l01980" name="l01980"></a><span class="lineno"> 1980</span> </div>
+<div class="line"><a id="l01981" name="l01981"></a><span class="lineno"> 1981</span>#ifdef __cplusplus</div>
+<div class="line"><a id="l01982" name="l01982"></a><span class="lineno"> 1982</span>}</div>
+<div class="line"><a id="l01983" name="l01983"></a><span class="lineno"> 1983</span>#endif</div>
+<div class="line"><a id="l01984" name="l01984"></a><span class="lineno"> 1984</span> </div>
+<div class="line"><a id="l01985" name="l01985"></a><span class="lineno"> 1985</span>#endif // DOKAN_H_</div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

@@ -8,9 +8,9 @@ var searchData=
   ['filesystemattributes_5',['FileSystemAttributes',['../struct_f_i_l_e___f_s___a_t_t_r_i_b_u_t_e___i_n_f_o_r_m_a_t_i_o_n.html#afc436cc835c9fdc6072be0d5d0a00900',1,'FILE_FS_ATTRIBUTE_INFORMATION']]],
   ['filesystemname_6',['FileSystemName',['../struct_f_i_l_e___f_s___a_t_t_r_i_b_u_t_e___i_n_f_o_r_m_a_t_i_o_n.html#a775c58e728b0c76847a4565e8764962d',1,'FILE_FS_ATTRIBUTE_INFORMATION']]],
   ['filesystemnamelength_7',['FileSystemNameLength',['../struct_f_i_l_e___f_s___a_t_t_r_i_b_u_t_e___i_n_f_o_r_m_a_t_i_o_n.html#ab9b1e3c819ea6b50d8534f1a235401f0',1,'FILE_FS_ATTRIBUTE_INFORMATION']]],
-  ['findfiles_8',['FindFiles',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a73507286df172c7cd1d494919ddcdc97',1,'DOKAN_OPERATIONS']]],
-  ['findfileswithpattern_9',['FindFilesWithPattern',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5b1745eaad0ad5e28a3ed6befaa4dbce',1,'DOKAN_OPERATIONS']]],
-  ['findstreams_10',['FindStreams',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a1285df5fedda2272b9707b833ebf9b1c',1,'DOKAN_OPERATIONS']]],
+  ['findfiles_8',['FindFiles',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ad36b0132d8ee5c01a3a7090d64b547b2',1,'DOKAN_OPERATIONS']]],
+  ['findfileswithpattern_9',['FindFilesWithPattern',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a7670c9a0a568ae534a69bc873e7dd58f',1,'DOKAN_OPERATIONS']]],
+  ['findstreams_10',['FindStreams',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#adfbc13dc51b86f1f66c6d49a8a5e2536',1,'DOKAN_OPERATIONS']]],
   ['flags_11',['Flags',['../struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#ad5ea304246275d9e95a1e88a3a0d240d',1,'DOKAN_ACCESS_STATE::Flags'],['../struct_f_i_l_e___d_i_s_p_o_s_i_t_i_o_n___i_n_f_o_r_m_a_t_i_o_n___e_x.html#a67973c9df752927108577dfb6096a89c',1,'FILE_DISPOSITION_INFORMATION_EX::Flags'],['../union_f_i_l_e___r_e_n_a_m_e___i_n_f_o_r_m_a_t_i_o_n_1_1_0funion_0e_8____unnamed0____.html#a82e3688463d5d938903217a8385e98dd',1,'FILE_RENAME_INFORMATION::[union].__unnamed0__::Flags']]],
-  ['flushfilebuffers_12',['FlushFileBuffers',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ac98e75bf96d97ff99b54314892b891f4',1,'DOKAN_OPERATIONS']]]
+  ['flushfilebuffers_12',['FlushFileBuffers',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a4c9bed0bba178a22b8212d3f8be8797a',1,'DOKAN_OPERATIONS']]]
 ];

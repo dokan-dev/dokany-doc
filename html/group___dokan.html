@@ -162,10 +162,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:gab90d8e0673436901756384a2ebe8ee18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of Dokan. The returned ULONG is the version number without the dots.  <br /></td></tr>
 <tr class="memitem:ga51cbe6e697d53ecb91be1f3780d2bcca" id="r_ga51cbe6e697d53ecb91be1f3780d2bcca"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#ga51cbe6e697d53ecb91be1f3780d2bcca">DokanDriverVersion</a> ()</td></tr>
 <tr class="memdesc:ga51cbe6e697d53ecb91be1f3780d2bcca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of the Dokan driver. The returned ULONG is the version number without the dots.  <br /></td></tr>
-<tr class="memitem:ga1d5b0bf526fbf143a726fe1816fe7f15" id="r_ga1d5b0bf526fbf143a726fe1816fe7f15"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ga1d5b0bf526fbf143a726fe1816fe7f15">DokanResetTimeout</a> (ULONG Timeout, PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:ga1d5b0bf526fbf143a726fe1816fe7f15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extends the timeout of the current IO operation in driver.  <br /></td></tr>
-<tr class="memitem:ga09859474c6ffee4fdc318e47e30c1a03" id="r_ga09859474c6ffee4fdc318e47e30c1a03"><td class="memItemLeft">HANDLE&#160;</td><td class="memItemRight"><a class="el" href="#ga09859474c6ffee4fdc318e47e30c1a03">DokanOpenRequestorToken</a> (PDOKAN_FILE_INFO DokanFileInfo)</td></tr>
-<tr class="memdesc:ga09859474c6ffee4fdc318e47e30c1a03"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a duplicated impersonation token for the <code>ZwCreateFile</code> caller.  <br /></td></tr>
+<tr class="memitem:ga669d93c98a4ee1f029d1ba845e0a2b3e" id="r_ga669d93c98a4ee1f029d1ba845e0a2b3e"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ga669d93c98a4ee1f029d1ba845e0a2b3e">DokanResetTimeout</a> (ULONG Timeout, const <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">DOKAN_FILE_INFO</a> *DokanFileInfo)</td></tr>
+<tr class="memdesc:ga669d93c98a4ee1f029d1ba845e0a2b3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extends the timeout of the current IO operation in driver.  <br /></td></tr>
+<tr class="memitem:ga93715e18f638668ca28f944ff60a70fd" id="r_ga93715e18f638668ca28f944ff60a70fd"><td class="memItemLeft">HANDLE&#160;</td><td class="memItemRight"><a class="el" href="#ga93715e18f638668ca28f944ff60a70fd">DokanOpenRequestorToken</a> (const <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">DOKAN_FILE_INFO</a> *DokanFileInfo)</td></tr>
+<tr class="memdesc:ga93715e18f638668ca28f944ff60a70fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a duplicated impersonation token for the <code>ZwCreateFile</code> caller.  <br /></td></tr>
 <tr class="memitem:gaafe0e4fde9e4a8f61c19c873ce29e2ae" id="r_gaafe0e4fde9e4a8f61c19c873ce29e2ae"><td class="memItemLeft">PDOKAN_MOUNT_POINT_INFO&#160;</td><td class="memItemRight"><a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae">DokanGetMountPointList</a> (BOOL uncOnly, PULONG nbRead)</td></tr>
 <tr class="memdesc:gaafe0e4fde9e4a8f61c19c873ce29e2ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get active Dokan mount points.  <br /></td></tr>
 <tr class="memitem:ga72de144fdcaf9f047a4591be7c244917" id="r_ga72de144fdcaf9f047a4591be7c244917"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga72de144fdcaf9f047a4591be7c244917">DokanReleaseMountPointList</a> (PDOKAN_MOUNT_POINT_INFO list)</td></tr>
@@ -600,8 +600,8 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 
 </div>
 </div>
-<a id="ga09859474c6ffee4fdc318e47e30c1a03" name="ga09859474c6ffee4fdc318e47e30c1a03"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga09859474c6ffee4fdc318e47e30c1a03">&#9670;&#160;</a></span>DokanOpenRequestorToken()</h2>
+<a id="ga93715e18f638668ca28f944ff60a70fd" name="ga93715e18f638668ca28f944ff60a70fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga93715e18f638668ca28f944ff60a70fd">&#9670;&#160;</a></span>DokanOpenRequestorToken()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -609,7 +609,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
         <tr>
           <td class="memname">HANDLE DokanOpenRequestorToken </td>
           <td>(</td>
-          <td class="paramtype">PDOKAN_FILE_INFO</td>          <td class="paramname"><span class="paramname"><em>DokanFileInfo</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">DOKAN_FILE_INFO</a> *</td>          <td class="paramname"><span class="paramname"><em>DokanFileInfo</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -623,7 +623,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 </ul>
 <p>Token mutation, primary-assignment, and descriptor-write rights (<code>TOKEN_ADJUST_*</code>, <code>TOKEN_ASSIGN_PRIMARY</code>, <code>WRITE_DAC</code>, <code>WRITE_OWNER</code>, <code>DELETE</code>, <code>ACCESS_SYSTEM_SECURITY</code>, and <code>SYNCHRONIZE</code>) are withheld. Each duplicate carries a security descriptor owned by <code>SYSTEM</code> with an explicit DACL (empty on the identification tier; capped to the granted rights on the impersonation tier) to block widening via <code>DuplicateHandle</code> or <code>OpenThreadToken</code>.</p>
 <p>Openers impersonating at <code>SecurityDelegation</code> are capped to <code>SecurityImpersonation</code>, and openers impersonating below <code>SecurityImpersonation</code> fail with <code>ERROR_BAD_IMPERSONATION_LEVEL</code>. Like NTFS, the driver does not restrict on the create request's <code>SECURITY_QUALITY_OF_SERVICE</code> (<code>SECURITY_SQOS_PRESENT</code>), because <code>FILE_FLAG_OPEN_NO_RECALL</code> and <code>FILE_ATTRIBUTE_UNPINNED</code> share bit <code>0x00100000</code> with <code>SECURITY_SQOS_PRESENT</code> (with <code>SECURITY_ANONYMOUS</code> equal to <code>0</code>) in <code>CreateFileW</code>. Sandboxed hosts (restricted, write-restricted, AppContainer, or below-Medium integrity on either the primary or effective token), hosts impersonating below <code>SecurityImpersonation</code>, and requests dispatched outside the originating user-mode process fail with <code>ERROR_ACCESS_DENIED</code>.</p>
-<p><b>Trust model and kernel-mode handle creation:</b> The driver duplicates the opener token using kernel handles and inserts the returned handle into the verified requesting host process using <code>KernelMode</code> access because user-mode hosts lack <code>TOKEN_QUERY</code> on other users' live tokens and the identification tier's empty DACL blocks new opens. Hosts holding enabled <code>SeImpersonatePrivilege</code> (including elevated Administrators and privileged services) can receive <code>SecurityImpersonation</code> tokens for any principal that opens the volume, including <span class="tt">NT AUTHORITY\SYSTEM</span>. On Windows, elevation from Administrator (or a holder of <code>SeImpersonatePrivilege</code>) to <code>SYSTEM</code> is not a security boundary. Custom builds that do not need token export can compile out <code>FSCTL_GET_ACCESS_TOKEN</code> with <code>DOKAN_ENABLE_OPTIONAL_FSCTLS=0</code>; note that the Dokan library also invokes this FSCTL internally on qualifying write opens when <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa7f8cd1db27b53bb235e05f05f7e4bdf" title="DOKAN_OPERATIONS::SetValidDataLength">DOKAN_OPERATIONS::SetValidDataLength</a> is registered, so disabling it causes <code>FileValidDataLengthInformation</code> to fail with <code>STATUS_PRIVILEGE_NOT_HELD</code> before calling that callback.</p>
+<p><b>Trust model and kernel-mode handle creation:</b> The driver duplicates the opener token using kernel handles and inserts the returned handle into the verified requesting host process using <code>KernelMode</code> access because user-mode hosts lack <code>TOKEN_QUERY</code> on other users' live tokens and the identification tier's empty DACL blocks new opens. Hosts holding enabled <code>SeImpersonatePrivilege</code> (including elevated Administrators and privileged services) can receive <code>SecurityImpersonation</code> tokens for any principal that opens the volume, including <span class="tt">NT AUTHORITY\SYSTEM</span>. On Windows, elevation from Administrator (or a holder of <code>SeImpersonatePrivilege</code>) to <code>SYSTEM</code> is not a security boundary. Custom builds that do not need token export can compile out <code>FSCTL_GET_ACCESS_TOKEN</code> with <code>DOKAN_ENABLE_OPTIONAL_FSCTLS=0</code>; note that the Dokan library also invokes this FSCTL internally on qualifying write opens when <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a20b203c98d55c858fa36e355c540cf4b" title="DOKAN_OPERATIONS::SetValidDataLength">DOKAN_OPERATIONS::SetValidDataLength</a> is registered, so disabling it causes <code>FileValidDataLengthInformation</code> to fail with <code>STATUS_PRIVILEGE_NOT_HELD</code> before calling that callback.</p>
 <p><b>Handle lifetime and errors:</b> The returned handle remains valid after <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> returns until the caller closes it with <a href="https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-closehandle">CloseHandle</a>. On failure, this function returns <code>INVALID_HANDLE_VALUE</code> and sets <code>GetLastError()</code>. Filesystems that enforce access control or impersonation must fail closed when <code>INVALID_HANDLE_VALUE</code> is returned.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -737,8 +737,8 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 
 </div>
 </div>
-<a id="ga1d5b0bf526fbf143a726fe1816fe7f15" name="ga1d5b0bf526fbf143a726fe1816fe7f15"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1d5b0bf526fbf143a726fe1816fe7f15">&#9670;&#160;</a></span>DokanResetTimeout()</h2>
+<a id="ga669d93c98a4ee1f029d1ba845e0a2b3e" name="ga669d93c98a4ee1f029d1ba845e0a2b3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga669d93c98a4ee1f029d1ba845e0a2b3e">&#9670;&#160;</a></span>DokanResetTimeout()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -751,7 +751,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">PDOKAN_FILE_INFO</td>          <td class="paramname"><span class="paramname"><em>DokanFileInfo</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">DOKAN_FILE_INFO</a> *</td>          <td class="paramname"><span class="paramname"><em>DokanFileInfo</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
