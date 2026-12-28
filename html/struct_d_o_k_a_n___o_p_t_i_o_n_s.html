@@ -256,7 +256,7 @@ or an existing empty folder path matching \c "X:\subpath" (such as
         </tr>
       </table>
 </div><div class="memdoc">
-<p>UNC Name for the Network Redirector </p><dl class="section see"><dt>See also</dt><dd><a href="https://msdn.microsoft.com/en-us/library/windows/hardware/ff556761(v=vs.85).aspx">Support for UNC Naming</a> </dd></dl>
+<p>UNC Name for the Network Redirector. Must be non-<code>NULL</code> for <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a> drive-letter mounts (pass <span class="tt">L""</span> to omit MUP UNC registration). A non-empty value on a network mount registers a machine-global MUP provider and requires a privileged caller even when <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a> is set; see <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a>. </p><dl class="section see"><dt>See also</dt><dd><a href="https://msdn.microsoft.com/en-us/library/windows/hardware/ff556761(v=vs.85).aspx">Support for UNC Naming</a> </dd></dl>
 
 </div>
 </div>

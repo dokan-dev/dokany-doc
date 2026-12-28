@@ -194,7 +194,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Mount the drive on current session only. Required for non-elevated drive-letter mounts that do not use <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a>. Note: As Windows process only have on sessionID which is here used to define what is the current session, impersonation will not work if someone attend to mount for a user from another one (like system service). Has no effect on non-network <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a> mounts, which are always globally visible. See issue #1196 </p>
+<p>Mount the drive on current session only. Required for non-elevated drive-letter mounts that do not use <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a>. When combined with <a class="el" href="#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a> and a non-empty <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a>, the drive-letter symbolic link is still created in the caller's DOS device map (which is global for <code>LocalSystem</code>), while the MUP UNC registration is machine-global and still requires an unsandboxed caller that is an elevated administrator or has <code>SeLoadDriverPrivilege</code> enabled (see <a class="el" href="#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a>). Note: As Windows process only have on sessionID which is here used to define what is the current session, impersonation will not work if someone attend to mount for a user from another one (like system service). Has no effect on drive-letter <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a> mounts, which are always globally visible. See issue #1196 </p>
 
 </div>
 </div>
@@ -224,7 +224,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Forward the kernel driver global and volume logs to the userland. Can be very slow if single thread is enabled. </p>
+<p>Forward the kernel driver global and volume logs to the userland. Requires an unsandboxed caller that is an elevated administrator or has <code>SeLoadDriverPrivilege</code> enabled; otherwise the kernel driver rejects the mount with <code>STATUS_ACCESS_DENIED</code> (reported as <a class="el" href="group___dokan_main_result.html#ga3c992a2eff4303b57de60b5001d0125a" title="DOKAN_START_ERROR">DOKAN_START_ERROR</a> by <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a>). Can be very slow if single thread is enabled. </p>
 
 </div>
 </div>
@@ -271,6 +271,7 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Use Windows Mount Manager. This option is highly recommended to use for better system integration. Non-elevated callers must specify this option or <a class="el" href="#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a> (for per-session drive letters), as global non-MountManager mounts require a privileged caller.</p>
+<p>Cannot be combined with <a class="el" href="#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a>. <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a> reject the combination with <a class="el" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5" title="DOKAN_MOUNT_POINT_ERROR">DOKAN_MOUNT_POINT_ERROR</a> (and the kernel driver rejects it with <code>STATUS_INVALID_PARAMETER</code>).</p>
 <p>If a drive letter is used but is busy, Mount manager will assign one for us and <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5098be0b11370b4d691be6ca3d0c130d" title="DOKAN_OPERATIONS::Mounted">DOKAN_OPERATIONS::Mounted</a> parameters will contain the new mount point. </p>
 
 </div>
@@ -286,7 +287,8 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Use network drive - Dokan network provider needs to be installed and a <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a> provided </p>
+<p>Use network drive - Dokan network provider needs to be installed and a non-<code>NULL</code> <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a> provided (pass <span class="tt">L""</span> to omit MUP UNC registration).</p>
+<p>When <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a> is non-empty on a network mount, the kernel driver registers a machine-global Multiple UNC Provider (MUP) redirector via <code>FsRtlRegisterUncProvider</code>, so the UNC path is visible across all sessions. Mounting therefore requires an unsandboxed caller that is an elevated administrator or has <code>SeLoadDriverPrivilege</code> enabled, even when <a class="el" href="#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a> is set; otherwise the kernel driver rejects the mount with <code>STATUS_ACCESS_DENIED</code> (reported as <a class="el" href="group___dokan_main_result.html#ga3c992a2eff4303b57de60b5001d0125a" title="DOKAN_START_ERROR">DOKAN_START_ERROR</a> by <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a>). </p>
 
 </div>
 </div>
