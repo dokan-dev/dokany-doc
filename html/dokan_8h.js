@@ -93,9 +93,9 @@ var dokan_8h =
     [ "PFillFindStreamData", "dokan_8h.html#a53e0586fd2ea4a0cd5067077bd69beef", null ],
     [ "DokanCloseHandle", "group___dokan.html#ga0673229d1ea1a0666c07df4953c19b86", null ],
     [ "DokanCreateFileSystem", "group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3", null ],
-    [ "DokanDriverVersion", "group___dokan.html#ga51cbe6e697d53ecb91be1f3780d2bcca", null ],
+    [ "DokanDriverVersion", "group___dokan.html#ga68f1c9d6b340fc9363c9d6372bc3a761", null ],
     [ "DokanGetMountPointList", "group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae", null ],
-    [ "DokanInit", "group___dokan.html#gaca408560812d42eb6b630abe14aa2b17", null ],
+    [ "DokanInit", "group___dokan.html#gae558f672724674071385c916d8e0543f", null ],
     [ "DokanIsFileSystemRunning", "group___dokan.html#ga4de34ef862dd5e58017f93f971e4a45a", null ],
     [ "DokanIsNameInExpression", "group___dokan.html#gaaa153896a267e1347131c3036074786d", null ],
     [ "DokanMain", "group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e", null ],
@@ -111,9 +111,9 @@ var dokan_8h =
     [ "DokanReleaseMountPointList", "group___dokan.html#ga72de144fdcaf9f047a4591be7c244917", null ],
     [ "DokanRemoveMountPoint", "group___dokan.html#ga5b47eeb4d113e9981b11e4c22890027f", null ],
     [ "DokanResetTimeout", "group___dokan.html#ga669d93c98a4ee1f029d1ba845e0a2b3e", null ],
-    [ "DokanShutdown", "group___dokan.html#ga2d4659037c0a7d9de34d0016a088666c", null ],
+    [ "DokanShutdown", "group___dokan.html#ga34b3e586d8ad88eacbd9d52ca775decb", null ],
     [ "DokanUnmount", "group___dokan.html#gae9ed3293f6830c8ace6419082434128a", null ],
     [ "DokanUnregisterWaitForFileSystemClosed", "group___dokan.html#gabbec14f5b5eb7276aea10d9284380f0b", null ],
-    [ "DokanVersion", "group___dokan.html#gab90d8e0673436901756384a2ebe8ee18", null ],
+    [ "DokanVersion", "group___dokan.html#gab30c023d03f0c359a5b2210e6b275ca7", null ],
     [ "DokanWaitForFileSystemClosed", "group___dokan.html#ga08219725d8c34a26ef88c337fdb18188", null ]
 ];

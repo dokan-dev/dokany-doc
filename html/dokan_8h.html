@@ -234,10 +234,10 @@ Typedefs</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:gaca408560812d42eb6b630abe14aa2b17" id="r_gaca408560812d42eb6b630abe14aa2b17"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gaca408560812d42eb6b630abe14aa2b17">DokanInit</a> ()</td></tr>
-<tr class="memdesc:gaca408560812d42eb6b630abe14aa2b17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize all required Dokan internal resources.  <br /></td></tr>
-<tr class="memitem:ga2d4659037c0a7d9de34d0016a088666c" id="r_ga2d4659037c0a7d9de34d0016a088666c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga2d4659037c0a7d9de34d0016a088666c">DokanShutdown</a> ()</td></tr>
-<tr class="memdesc:ga2d4659037c0a7d9de34d0016a088666c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release all allocated resources by <a class="el" href="group___dokan.html#gaca408560812d42eb6b630abe14aa2b17" title="DokanInit">DokanInit</a> when they are no longer needed.  <br /></td></tr>
+<tr class="memitem:gae558f672724674071385c916d8e0543f" id="r_gae558f672724674071385c916d8e0543f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gae558f672724674071385c916d8e0543f">DokanInit</a> (void)</td></tr>
+<tr class="memdesc:gae558f672724674071385c916d8e0543f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize all required Dokan internal resources.  <br /></td></tr>
+<tr class="memitem:ga34b3e586d8ad88eacbd9d52ca775decb" id="r_ga34b3e586d8ad88eacbd9d52ca775decb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga34b3e586d8ad88eacbd9d52ca775decb">DokanShutdown</a> (void)</td></tr>
+<tr class="memdesc:ga34b3e586d8ad88eacbd9d52ca775decb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release all allocated resources by <a class="el" href="group___dokan.html#gae558f672724674071385c916d8e0543f" title="DokanInit">DokanInit</a> when they are no longer needed.  <br /></td></tr>
 <tr class="memitem:ga099fb73df80893f9da337a2dd7a6634e" id="r_ga099fb73df80893f9da337a2dd7a6634e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e">DokanMain</a> (PDOKAN_OPTIONS DokanOptions, PDOKAN_OPERATIONS DokanOperations)</td></tr>
 <tr class="memdesc:ga099fb73df80893f9da337a2dd7a6634e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mount a new Dokan Volume.  <br /></td></tr>
 <tr class="memitem:gaf4f6361fa86397a54471eb9b5d4259c3" id="r_gaf4f6361fa86397a54471eb9b5d4259c3"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3">DokanCreateFileSystem</a> (_In_ PDOKAN_OPTIONS DokanOptions, _In_ PDOKAN_OPERATIONS DokanOperations, _Out_ <a class="el" href="#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> *DokanInstance)</td></tr>
@@ -258,10 +258,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga5b47eeb4d113e9981b11e4c22890027f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmount a Dokan device from a mount point.  <br /></td></tr>
 <tr class="memitem:gaaa153896a267e1347131c3036074786d" id="r_gaaa153896a267e1347131c3036074786d"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gaaa153896a267e1347131c3036074786d">DokanIsNameInExpression</a> (_In_opt_ LPCWSTR Expression, _In_opt_ LPCWSTR Name, _In_ BOOL IgnoreCase)</td></tr>
 <tr class="memdesc:gaaa153896a267e1347131c3036074786d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether Name matches Expression per [MS-FSA 2.1.4.4].  <br /></td></tr>
-<tr class="memitem:gab90d8e0673436901756384a2ebe8ee18" id="r_gab90d8e0673436901756384a2ebe8ee18"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gab90d8e0673436901756384a2ebe8ee18">DokanVersion</a> ()</td></tr>
-<tr class="memdesc:gab90d8e0673436901756384a2ebe8ee18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of Dokan. The returned ULONG is the version number without the dots.  <br /></td></tr>
-<tr class="memitem:ga51cbe6e697d53ecb91be1f3780d2bcca" id="r_ga51cbe6e697d53ecb91be1f3780d2bcca"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga51cbe6e697d53ecb91be1f3780d2bcca">DokanDriverVersion</a> ()</td></tr>
-<tr class="memdesc:ga51cbe6e697d53ecb91be1f3780d2bcca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of the Dokan driver. The returned ULONG is the version number without the dots.  <br /></td></tr>
+<tr class="memitem:gab30c023d03f0c359a5b2210e6b275ca7" id="r_gab30c023d03f0c359a5b2210e6b275ca7"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gab30c023d03f0c359a5b2210e6b275ca7">DokanVersion</a> (void)</td></tr>
+<tr class="memdesc:gab30c023d03f0c359a5b2210e6b275ca7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of Dokan. The returned ULONG is the version number without the dots.  <br /></td></tr>
+<tr class="memitem:ga68f1c9d6b340fc9363c9d6372bc3a761" id="r_ga68f1c9d6b340fc9363c9d6372bc3a761"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga68f1c9d6b340fc9363c9d6372bc3a761">DokanDriverVersion</a> (void)</td></tr>
+<tr class="memdesc:ga68f1c9d6b340fc9363c9d6372bc3a761"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of the Dokan driver. The returned ULONG is the version number without the dots.  <br /></td></tr>
 <tr class="memitem:ga669d93c98a4ee1f029d1ba845e0a2b3e" id="r_ga669d93c98a4ee1f029d1ba845e0a2b3e"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga669d93c98a4ee1f029d1ba845e0a2b3e">DokanResetTimeout</a> (ULONG Timeout, const <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">DOKAN_FILE_INFO</a> *DokanFileInfo)</td></tr>
 <tr class="memdesc:ga669d93c98a4ee1f029d1ba845e0a2b3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extends the timeout of the current IO operation in driver.  <br /></td></tr>
 <tr class="memitem:ga93715e18f638668ca28f944ff60a70fd" id="r_ga93715e18f638668ca28f944ff60a70fd"><td class="memItemLeft">HANDLE&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga93715e18f638668ca28f944ff60a70fd">DokanOpenRequestorToken</a> (const <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">DOKAN_FILE_INFO</a> *DokanFileInfo)</td></tr>
@@ -328,7 +328,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Exception raised when <a class="el" href="group___dokan.html#gaca408560812d42eb6b630abe14aa2b17" title="DokanInit">DokanInit</a> fails to initialize resources. </p>
+<p>Exception raised when <a class="el" href="group___dokan.html#gae558f672724674071385c916d8e0543f" title="DokanInit">DokanInit</a> fails to initialize resources. </p>
 
 </div>
 </div>
@@ -343,7 +343,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Exception raised when Dokan APIs are called before <a class="el" href="group___dokan.html#gaca408560812d42eb6b630abe14aa2b17" title="DokanInit">DokanInit</a>. </p>
+<p>Exception raised when Dokan APIs are called before <a class="el" href="group___dokan.html#gae558f672724674071385c916d8e0543f" title="DokanInit">DokanInit</a>. </p>
 
 </div>
 </div>
@@ -358,7 +358,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Exception raised when <a class="el" href="group___dokan.html#ga2d4659037c0a7d9de34d0016a088666c" title="DokanShutdown">DokanShutdown</a> fails to release resources. </p>
+<p>Exception raised when <a class="el" href="group___dokan.html#ga34b3e586d8ad88eacbd9d52ca775decb" title="DokanShutdown">DokanShutdown</a> fails to release resources. </p>
 
 </div>
 </div>
