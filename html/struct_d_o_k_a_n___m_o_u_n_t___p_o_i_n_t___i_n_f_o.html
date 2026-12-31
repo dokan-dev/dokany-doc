@@ -115,35 +115,39 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a
 </div><!--header-->
 <div class="contents">
 
-<p>Active Dokan mount point entry returned by <a class="el" href="group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>.  
+<p>Extensible active Dokan mount point entry returned by <a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="dokan_8h_source.html">dokan.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
+<tr class="memitem:af5d68c992bba84ac551567154f3637f2" id="r_af5d68c992bba84ac551567154f3637f2"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#af5d68c992bba84ac551567154f3637f2">StructSize</a></td></tr>
+<tr class="memitem:a2ed2c20e6630319d0a3f7752d25dfae0" id="r_a2ed2c20e6630319d0a3f7752d25dfae0"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a2ed2c20e6630319d0a3f7752d25dfae0">NextEntryOffset</a></td></tr>
 <tr class="memitem:a15672b84b1b55bda88e749955f1b919d" id="r_a15672b84b1b55bda88e749955f1b919d"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a15672b84b1b55bda88e749955f1b919d">Type</a></td></tr>
-<tr class="memitem:a6d6e52491a979fbfa8482a4b5bb5f5fc" id="r_a6d6e52491a979fbfa8482a4b5bb5f5fc"><td class="memItemLeft">WCHAR&#160;</td><td class="memItemRight"><a class="el" href="#a6d6e52491a979fbfa8482a4b5bb5f5fc">MountPoint</a> [MAX_PATH]</td></tr>
-<tr class="memitem:aff768ded512779f9befaecfa47f4c13a" id="r_aff768ded512779f9befaecfa47f4c13a"><td class="memItemLeft">WCHAR&#160;</td><td class="memItemRight"><a class="el" href="#aff768ded512779f9befaecfa47f4c13a">UNCName</a> [64]</td></tr>
-<tr class="memitem:ae744dfbb386d00ff6fca31107e96af38" id="r_ae744dfbb386d00ff6fca31107e96af38"><td class="memItemLeft">WCHAR&#160;</td><td class="memItemRight"><a class="el" href="#ae744dfbb386d00ff6fca31107e96af38">DeviceName</a> [64]</td></tr>
 <tr class="memitem:a00dc31dd19129720972e0ff62ad8d303" id="r_a00dc31dd19129720972e0ff62ad8d303"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a00dc31dd19129720972e0ff62ad8d303">SessionId</a></td></tr>
 <tr class="memitem:a2fb4556afe304e76483b4cb3ecdabeda" id="r_a2fb4556afe304e76483b4cb3ecdabeda"><td class="memItemLeft">ULONG64&#160;</td><td class="memItemRight"><a class="el" href="#a2fb4556afe304e76483b4cb3ecdabeda">MountOptions</a></td></tr>
+<tr class="memitem:a5ba7cea254a8e623b4c72d57bf6a5775" id="r_a5ba7cea254a8e623b4c72d57bf6a5775"><td class="memItemLeft">LPCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#a5ba7cea254a8e623b4c72d57bf6a5775">MountPoint</a></td></tr>
+<tr class="memitem:a6be1bf7d52a5dd6db3b365b2da26aafd" id="r_a6be1bf7d52a5dd6db3b365b2da26aafd"><td class="memItemLeft">LPCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#a6be1bf7d52a5dd6db3b365b2da26aafd">UNCName</a></td></tr>
+<tr class="memitem:a25b00c86e57f02e4684e2281ab6d3d18" id="r_a25b00c86e57f02e4684e2281ab6d3d18"><td class="memItemLeft">LPCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#a25b00c86e57f02e4684e2281ab6d3d18">DeviceName</a></td></tr>
+<tr class="memitem:ae40762f83f0e8f34b083c1d0f5852800" id="r_ae40762f83f0e8f34b083c1d0f5852800"><td class="memItemLeft">PVOID&#160;</td><td class="memItemRight"><a class="el" href="#ae40762f83f0e8f34b083c1d0f5852800">ReservedPtr</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Active Dokan mount point entry returned by <a class="el" href="group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>. </p>
+<div class="textblock"><p>Extensible active Dokan mount point entry returned by <a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>. </p>
+<p>Entries are stored inside a single library-owned arena allocation, each 8-byte aligned, with variable-length NUL-terminated UTF-16 strings stored in the same arena. Array indexing (<code>list</code>[i]) is forbidden because entries are separated by variable strides (and future 3.x releases may grow <a class="el" href="#af5d68c992bba84ac551567154f3637f2" title="DOKAN_MOUNT_POINT_INFO::StructSize">DOKAN_MOUNT_POINT_INFO::StructSize</a>); always walk entries using <a class="el" href="dokan_8h.html#a1061f6dd3958cc4f68e56c04afa21430" title="DOKAN_NEXT_MOUNT_POINT_INFO">DOKAN_NEXT_MOUNT_POINT_INFO</a> bounded by <code>*nbRead</code>, and do not dereference the returned sentinel when <code>*nbRead</code> is <code>0</code>. All entries and their <code>LPCWSTR</code> fields remain valid only until <a class="el" href="group___dokan.html#ga782b1cf36481d6f50cad3470c750be87" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a> is called. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
-<a id="ae744dfbb386d00ff6fca31107e96af38" name="ae744dfbb386d00ff6fca31107e96af38"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae744dfbb386d00ff6fca31107e96af38">&#9670;&#160;</a></span>DeviceName</h2>
+<a id="a25b00c86e57f02e4684e2281ab6d3d18" name="a25b00c86e57f02e4684e2281ab6d3d18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25b00c86e57f02e4684e2281ab6d3d18">&#9670;&#160;</a></span>DeviceName</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">WCHAR PDOKAN_MOUNT_POINT_INFO::DeviceName[64]</td>
+          <td class="memname">LPCWSTR PDOKAN_MOUNT_POINT_INFO::DeviceName</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Kernel disk device name. </p>
+<p>Non-<code>NULL</code>, NUL-terminated kernel device name stored in the same arena, or <code>L""</code> when empty. </p>
 
 </div>
 </div>
@@ -158,22 +162,55 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Bitmask of mount options active on this mount point. </p>
+<p>Bitmask of <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html" title="DOKAN_OPTION">DOKAN_OPTION</a> flags active on this mount point, translated from the driver's wire flags (never raw <code>DOKAN_EVENT_*</code> bits).</p>
+<p><a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a> is set when <a class="el" href="#a15672b84b1b55bda88e749955f1b919d" title="DOKAN_MOUNT_POINT_INFO::Type">DOKAN_MOUNT_POINT_INFO::Type</a> is <a class="el" href="group___d_o_k_a_n___f_i_l_e___s_y_s_t_e_m___t_y_p_e.html#ga92985beee5aa291aedc7ff28f0160934" title="DOKAN_NETWORK_FILE_SYSTEM">DOKAN_NETWORK_FILE_SYSTEM</a>. <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga746eed89ee5a4aa3fe97d00e621e8f3a" title="DOKAN_OPTION_ALLOW_IPC_BATCHING">DOKAN_OPTION_ALLOW_IPC_BATCHING</a> reflects the effective IPC batching mode sent to the driver. Bits 13..55 (excluding SDK-only bit 18, which is reserved-zero on the wire) are mapped 1:1, and <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga3d311e85839408cb49b252af1c7fb2cd" title="DOKAN_OPTION_PRIVATE_MASK">DOKAN_OPTION_PRIVATE_MASK</a> (bits 56..63) is preserved unchanged from the wire entry (the standard upstream driver masks private bits off at mount time). Userland-only logging flags (<a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga9892226236c01bb264d701023cfc539b" title="DOKAN_OPTION_DEBUG">DOKAN_OPTION_DEBUG</a> and <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#gacef5c6461b9827136e85b7d5967aff31" title="DOKAN_OPTION_STDERR">DOKAN_OPTION_STDERR</a>) are never set, and wire-only flags (<code>DOKAN_EVENT_DRIVE_LETTER_IN_USE</code>, <code>DOKAN_EVENT_DEBUG_LOCK</code>, and <code>DOKAN_EVENT_DEBUG_OPLOCKS</code>) are not mapped into <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html" title="DOKAN_OPTION">DOKAN_OPTION</a>. </p>
 
 </div>
 </div>
-<a id="a6d6e52491a979fbfa8482a4b5bb5f5fc" name="a6d6e52491a979fbfa8482a4b5bb5f5fc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6d6e52491a979fbfa8482a4b5bb5f5fc">&#9670;&#160;</a></span>MountPoint</h2>
+<a id="a5ba7cea254a8e623b4c72d57bf6a5775" name="a5ba7cea254a8e623b4c72d57bf6a5775"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ba7cea254a8e623b4c72d57bf6a5775">&#9670;&#160;</a></span>MountPoint</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">WCHAR PDOKAN_MOUNT_POINT_INFO::MountPoint[MAX_PATH]</td>
+          <td class="memname">LPCWSTR PDOKAN_MOUNT_POINT_INFO::MountPoint</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Mount point, such as <code>"M:\\"</code> (drive letter) or an NTFS directory path. </p>
+<p>Non-<code>NULL</code>, NUL-terminated mount point stored in the same arena (<code>L""</code> when empty). Any leading <code>\DosDevices\</code> wire prefix (matched ASCII case-insensitively) is stripped, and a stripped bare drive letter such as <code>\DosDevices\M:</code> is normalized to <code>"M:\\"; directory mount
+points such as \c \\DosDevices\\C:\\mount\\dokan become
+\c "C:\mount\dokan"</code>. </p>
+
+</div>
+</div>
+<a id="a2ed2c20e6630319d0a3f7752d25dfae0" name="a2ed2c20e6630319d0a3f7752d25dfae0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ed2c20e6630319d0a3f7752d25dfae0">&#9670;&#160;</a></span>NextEntryOffset</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG PDOKAN_MOUNT_POINT_INFO::NextEntryOffset</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>8-byte-aligned byte offset from the start of this entry to the next entry in the arena, or <code>0</code> on the final entry. </p>
+
+</div>
+</div>
+<a id="ae40762f83f0e8f34b083c1d0f5852800" name="ae40762f83f0e8f34b083c1d0f5852800"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae40762f83f0e8f34b083c1d0f5852800">&#9670;&#160;</a></span>ReservedPtr</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">PVOID PDOKAN_MOUNT_POINT_INFO::ReservedPtr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Reserved pointer for future 3.x use (keeps an even pointer count). Always <code>NULL</code> in Dokan 3.0.0. </p>
 
 </div>
 </div>
@@ -192,6 +229,21 @@ Data Fields</h2></td></tr>
 
 </div>
 </div>
+<a id="af5d68c992bba84ac551567154f3637f2" name="af5d68c992bba84ac551567154f3637f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5d68c992bba84ac551567154f3637f2">&#9670;&#160;</a></span>StructSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG PDOKAN_MOUNT_POINT_INFO::StructSize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Byte size of this entry's fixed header (at least <a class="el" href="dokan_8h.html#ad16d5102348694bd0a9953958fdc885a" title="DOKAN_MOUNT_POINT_INFO_V3_0_SIZE">DOKAN_MOUNT_POINT_INFO_V3_0_SIZE</a>; set to <code>sizeof(DOKAN_MOUNT_POINT_INFO)</code> by the loaded library). Callers compiled against a newer 3.x header must check <a class="el" href="#af5d68c992bba84ac551567154f3637f2" title="DOKAN_MOUNT_POINT_INFO::StructSize">DOKAN_MOUNT_POINT_INFO::StructSize</a> before reading any 3.x tail field. </p>
+
+</div>
+</div>
 <a id="a15672b84b1b55bda88e749955f1b919d" name="a15672b84b1b55bda88e749955f1b919d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a15672b84b1b55bda88e749955f1b919d">&#9670;&#160;</a></span>Type</h2>
 
@@ -203,22 +255,22 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>File system device type (disk or network). </p>
+<p>File system device type: <a class="el" href="group___d_o_k_a_n___f_i_l_e___s_y_s_t_e_m___t_y_p_e.html#ga2bc6d136e181a62282119543c115adef" title="DOKAN_DISK_FILE_SYSTEM">DOKAN_DISK_FILE_SYSTEM</a> (<code>0u</code>) or <a class="el" href="group___d_o_k_a_n___f_i_l_e___s_y_s_t_e_m___t_y_p_e.html#ga92985beee5aa291aedc7ff28f0160934" title="DOKAN_NETWORK_FILE_SYSTEM">DOKAN_NETWORK_FILE_SYSTEM</a> (<code>1u</code>). </p>
 
 </div>
 </div>
-<a id="aff768ded512779f9befaecfa47f4c13a" name="aff768ded512779f9befaecfa47f4c13a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aff768ded512779f9befaecfa47f4c13a">&#9670;&#160;</a></span>UNCName</h2>
+<a id="a6be1bf7d52a5dd6db3b365b2da26aafd" name="a6be1bf7d52a5dd6db3b365b2da26aafd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6be1bf7d52a5dd6db3b365b2da26aafd">&#9670;&#160;</a></span>UNCName</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">WCHAR PDOKAN_MOUNT_POINT_INFO::UNCName[64]</td>
+          <td class="memname">LPCWSTR PDOKAN_MOUNT_POINT_INFO::UNCName</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>UNC name used for a network volume, or an empty string. </p>
+<p>Non-<code>NULL</code>, NUL-terminated UNC name used for a network volume stored in the same arena, or <code>L""</code> when empty. </p>
 
 </div>
 </div>

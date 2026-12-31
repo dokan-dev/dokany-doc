@@ -179,10 +179,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga669d93c98a4ee1f029d1ba845e0a2b3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset the timeout of the current pending I/O operation in the driver.  <br /></td></tr>
 <tr class="memitem:ga93715e18f638668ca28f944ff60a70fd" id="r_ga93715e18f638668ca28f944ff60a70fd"><td class="memItemLeft">HANDLE&#160;</td><td class="memItemRight"><a class="el" href="#ga93715e18f638668ca28f944ff60a70fd">DokanOpenRequestorToken</a> (const <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">DOKAN_FILE_INFO</a> *DokanFileInfo)</td></tr>
 <tr class="memdesc:ga93715e18f638668ca28f944ff60a70fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a duplicated impersonation token for the <code>ZwCreateFile</code> caller.  <br /></td></tr>
-<tr class="memitem:gaafe0e4fde9e4a8f61c19c873ce29e2ae" id="r_gaafe0e4fde9e4a8f61c19c873ce29e2ae"><td class="memItemLeft">PDOKAN_MOUNT_POINT_INFO&#160;</td><td class="memItemRight"><a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae">DokanGetMountPointList</a> (BOOL uncOnly, PULONG nbRead)</td></tr>
-<tr class="memdesc:gaafe0e4fde9e4a8f61c19c873ce29e2ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get active Dokan mount points.  <br /></td></tr>
-<tr class="memitem:ga72de144fdcaf9f047a4591be7c244917" id="r_ga72de144fdcaf9f047a4591be7c244917"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga72de144fdcaf9f047a4591be7c244917">DokanReleaseMountPointList</a> (PDOKAN_MOUNT_POINT_INFO list)</td></tr>
-<tr class="memdesc:ga72de144fdcaf9f047a4591be7c244917"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release Mount point list resources from <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
+<tr class="memitem:gad6dece82b5af1dcb9091f35c2f605e1f" id="r_gad6dece82b5af1dcb9091f35c2f605e1f"><td class="memItemLeft"><a class="el" href="dokan_8h.html#a806a013aaad1f531ba4d518af891bdde">PCDOKAN_MOUNT_POINT_INFO</a>&#160;</td><td class="memItemRight"><a class="el" href="#gad6dece82b5af1dcb9091f35c2f605e1f">DokanGetMountPointList</a> (_In_ BOOL uncOnly, _Out_ PULONG nbRead)</td></tr>
+<tr class="memdesc:gad6dece82b5af1dcb9091f35c2f605e1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get active Dokan mount points.  <br /></td></tr>
+<tr class="memitem:ga782b1cf36481d6f50cad3470c750be87" id="r_ga782b1cf36481d6f50cad3470c750be87"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga782b1cf36481d6f50cad3470c750be87">DokanReleaseMountPointList</a> (_In_opt_ const <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">DOKAN_MOUNT_POINT_INFO</a> *list)</td></tr>
+<tr class="memdesc:ga782b1cf36481d6f50cad3470c750be87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release mount point list resources from <a class="el" href="#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
 <tr class="memitem:ga58cc5a921a84f54042f2ac04b27bbc75" id="r_ga58cc5a921a84f54042f2ac04b27bbc75"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga58cc5a921a84f54042f2ac04b27bbc75">DokanMapKernelToUserCreateFileFlags</a> (ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions, ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess, DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition)</td></tr>
 <tr class="memdesc:ga58cc5a921a84f54042f2ac04b27bbc75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters.  <br /></td></tr>
 <tr class="memitem:ga1bcba8145ee5205cd41fa5eebdffaa82" id="r_ga1bcba8145ee5205cd41fa5eebdffaa82"><td class="memItemLeft">NTSTATUS&#160;</td><td class="memItemRight"><a class="el" href="#ga1bcba8145ee5205cd41fa5eebdffaa82">DokanNtStatusFromWin32</a> (DWORD Error)</td></tr>
@@ -571,36 +571,39 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="gaafe0e4fde9e4a8f61c19c873ce29e2ae" name="gaafe0e4fde9e4a8f61c19c873ce29e2ae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae">&#9670;&#160;</a></span>DokanGetMountPointList()</h2>
+<a id="gad6dece82b5af1dcb9091f35c2f605e1f" name="gad6dece82b5af1dcb9091f35c2f605e1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad6dece82b5af1dcb9091f35c2f605e1f">&#9670;&#160;</a></span>DokanGetMountPointList()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">PDOKAN_MOUNT_POINT_INFO DokanGetMountPointList </td>
+          <td class="memname"><a class="el" href="dokan_8h.html#a806a013aaad1f531ba4d518af891bdde">PCDOKAN_MOUNT_POINT_INFO</a> DokanGetMountPointList </td>
           <td>(</td>
-          <td class="paramtype">BOOL</td>          <td class="paramname"><span class="paramname"><em>uncOnly</em></span>, </td>
+          <td class="paramtype">_In_ BOOL</td>          <td class="paramname"><span class="paramname"><em>uncOnly</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">PULONG</td>          <td class="paramname"><span class="paramname"><em>nbRead</em></span>&#160;)</td>
+          <td class="paramtype">_Out_ PULONG</td>          <td class="paramname"><span class="paramname"><em>nbRead</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Get active Dokan mount points. </p>
-<p>Returned array needs to be released by calling <a class="el" href="#ga72de144fdcaf9f047a4591be7c244917" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a>. When no matching mount points exist, this function returns a valid non-NULL allocation with <code>*nbRead</code> set to 0, which must still be released with <a class="el" href="#ga72de144fdcaf9f047a4591be7c244917" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a>.</p>
+<p>Returns a single dynamically allocated arena containing <code>*nbRead</code> 8-byte-aligned <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a> entries and their NUL-terminated strings, which must be released by calling <a class="el" href="#ga782b1cf36481d6f50cad3470c750be87" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a>. Array indexing (<code>list</code>[i]) is forbidden; walk the entries with <a class="el" href="dokan_8h.html#a1061f6dd3958cc4f68e56c04afa21430" title="DOKAN_NEXT_MOUNT_POINT_INFO">DOKAN_NEXT_MOUNT_POINT_INFO</a> bounded by <code>*nbRead</code>.</p>
+<p>When no matching mount points exist, this function returns a valid non-<code>NULL</code> sentinel allocation with <code>*nbRead</code> set to <code>0</code>. Do not dereference entry fields when <code>*nbRead</code> is <code>0</code>; still release the sentinel with <a class="el" href="#ga782b1cf36481d6f50cad3470c750be87" title="DokanReleaseMountPointList">DokanReleaseMountPointList</a>.</p>
+<p>On failure, this function returns <code>NULL</code> with <code>GetLastError()</code> set (for example, <code>ERROR_INVALID_PARAMETER</code> when <em class="arg">nbRead</em> is <code>NULL</code>, <code>ERROR_OUTOFMEMORY</code> on allocation failure or size overflow, <code>ERROR_INVALID_DATA</code> on a malformed driver response, or <code>ERROR_ACCESS_DENIED</code> when unauthorized) and sets <code>*nbRead</code> to <code>0</code> when <em class="arg">nbRead</em> is non-<code>NULL</code>.</p>
 <p>Sandboxed (restricted, AppContainer, or below-Medium integrity) and sub-SecurityImpersonation callers are rejected with <code>ERROR_ACCESS_DENIED</code> (<code>NULL</code> return). Non-privileged unsandboxed callers see global mounts and mounts in their own session; elevated administrators or callers holding <code>SeLoadDriverPrivilege</code> see mounts across all sessions.</p>
+<dl class="section note"><dt>Note</dt><dd>The return type uses <a class="el" href="dokan_8h.html#a806a013aaad1f531ba4d518af891bdde" title="PCDOKAN_MOUNT_POINT_INFO">PCDOKAN_MOUNT_POINT_INFO</a> (an exact alias for <span class="tt">const <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="Extensible active Dokan mount point entry returned by DokanGetMountPointList.">DOKAN_MOUNT_POINT_INFO</a> *</span>) so <code>DOKANAPI's</code> <span class="tt">__declspec(dllimport)</span> remains in the declaration specifiers rather than after a <span class="tt">*</span> declarator.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">uncOnly</td><td>Get only instances that have UNC Name. </td></tr>
-    <tr><td class="paramname">nbRead</td><td>Number of instances successfully retrieved. </td></tr>
+    <tr><td class="paramname">uncOnly</td><td>Get only instances that have a non-empty UNC name. </td></tr>
+    <tr><td class="paramname">nbRead</td><td>Receives the number of mount point entries returned (must be non-<code>NULL</code>). </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>Allocated array of <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="Active Dokan mount point entry returned by DokanGetMountPointList.">DOKAN_MOUNT_POINT_INFO</a> (possibly with <code>*nbRead</code> == 0 when empty), or <code>NULL</code> on error. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Pointer to the first <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a> entry in the allocated arena (or a non-<code>NULL</code> sentinel with <code>*nbRead</code> == 0 when empty), or <code>NULL</code> on error with <code>GetLastError()</code> set. </dd></dl>
 
 </div>
 </div>
@@ -916,8 +919,8 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 
 </div>
 </div>
-<a id="ga72de144fdcaf9f047a4591be7c244917" name="ga72de144fdcaf9f047a4591be7c244917"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga72de144fdcaf9f047a4591be7c244917">&#9670;&#160;</a></span>DokanReleaseMountPointList()</h2>
+<a id="ga782b1cf36481d6f50cad3470c750be87" name="ga782b1cf36481d6f50cad3470c750be87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga782b1cf36481d6f50cad3470c750be87">&#9670;&#160;</a></span>DokanReleaseMountPointList()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -925,17 +928,17 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
         <tr>
           <td class="memname">void DokanReleaseMountPointList </td>
           <td>(</td>
-          <td class="paramtype">PDOKAN_MOUNT_POINT_INFO</td>          <td class="paramname"><span class="paramname"><em>list</em></span></td><td>)</td>
+          <td class="paramtype">_In_opt_ const <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">DOKAN_MOUNT_POINT_INFO</a> *</td>          <td class="paramname"><span class="paramname"><em>list</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Release Mount point list resources from <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>. </p>
-<p>After <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a> call you will receive a dynamically allocated array of <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="Active Dokan mount point entry returned by DokanGetMountPointList.">DOKAN_MOUNT_POINT_INFO</a>. This array needs to be released when no longer needed by calling this function.</p>
+<p>Release mount point list resources from <a class="el" href="#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>. </p>
+<p>Releases the single-allocation <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a> arena returned by <a class="el" href="#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a> (including the empty-list sentinel when <code>*nbRead</code> == 0). All entry pointers and their <code>MountPoint</code>, <code>UNCName</code>, and <code>DeviceName</code> strings become invalid once this function is called. Passing <code>NULL</code> is a safe no-op.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">list</td><td>Allocated array of <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="Active Dokan mount point entry returned by DokanGetMountPointList.">DOKAN_MOUNT_POINT_INFO</a> from <a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>. </td></tr>
+    <tr><td class="paramname">list</td><td>Allocated <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a> arena returned by <a class="el" href="#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>, or <code>NULL</code>. </td></tr>
   </table>
   </dd>
 </dl>
@@ -960,12 +963,12 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 <p>Unmount a Dokan device from a mount point. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">MountPoint</td><td>Mount point to unmount (<code>"Z"</code>, <code>"Z:"</code>, <code>"Z:\\",
-       \c "Z:\MyMountPoint"</code>). </td></tr>
+    <tr><td class="paramname">MountPoint</td><td>Mount point to unmount (<code>"Z"</code>, <code>"Z:"</code>, <code>"Z:\\", or a
+       directory path such as \c "Z:\MyMountPoint"</code> up to 32754 wide characters excluding the trailing NUL). Trailing backslashes on directory paths are stripped before lookup (allowing one extra trailing backslash, up to 32755 wide characters total). </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd><code>TRUE</code> if device was unmounted or <code>FALSE</code> in case of failure or device not found. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><code>TRUE</code> if device was unmounted or <code>FALSE</code> in case of failure or device not found (with <code>GetLastError()</code> set, including <code>ERROR_INVALID_PARAMETER</code> for <code>NULL</code>, empty, or malformed short non-drive-letter paths, and <code>ERROR_FILENAME_EXCED_RANGE</code> when the length limit is exceeded). </dd></dl>
 
 </div>
 </div>

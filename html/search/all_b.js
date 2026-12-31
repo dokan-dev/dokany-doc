@@ -8,6 +8,6 @@ var searchData=
   ['mounted_5',['Mounted',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a52b139b7529d12c9a8caeffe87503b75',1,'DOKAN_OPERATIONS']]],
   ['mounting_6',['Mounting',['../index.html#autotoc_md4',1,'']]],
   ['mountoptions_7',['MountOptions',['../struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html#a2fb4556afe304e76483b4cb3ecdabeda',1,'DOKAN_MOUNT_POINT_INFO']]],
-  ['mountpoint_8',['MountPoint',['../struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html#a6d6e52491a979fbfa8482a4b5bb5f5fc',1,'DOKAN_MOUNT_POINT_INFO::MountPoint'],['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ac49f11c1c4e5a77df498fc8880cf9f2b',1,'DOKAN_OPTIONS::MountPoint']]],
+  ['mountpoint_8',['MountPoint',['../struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html#a5ba7cea254a8e623b4c72d57bf6a5775',1,'DOKAN_MOUNT_POINT_INFO::MountPoint'],['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ac49f11c1c4e5a77df498fc8880cf9f2b',1,'DOKAN_OPTIONS::MountPoint']]],
   ['movefile_9',['MoveFile',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a93b5195bc995cb36eb1cfe383219b155',1,'DOKAN_OPERATIONS']]]
 ];

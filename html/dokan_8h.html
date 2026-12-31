@@ -126,7 +126,7 @@ Data Structures</h2></td></tr>
 <tr class="memitem:PDOKAN_5FIO_5FSECURITY_5FCONTEXT" id="r_PDOKAN_5FIO_5FSECURITY_5FCONTEXT"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___i_o___s_e_c_u_r_i_t_y___c_o_n_t_e_x_t.html">PDOKAN_IO_SECURITY_CONTEXT</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">User-mode copy of the kernel <code>IO_SECURITY_CONTEXT</code> passed to <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>.  <a href="struct_d_o_k_a_n___i_o___s_e_c_u_r_i_t_y___c_o_n_t_e_x_t.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PDOKAN_5FMOUNT_5FPOINT_5FINFO" id="r_PDOKAN_5FMOUNT_5FPOINT_5FINFO"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">PDOKAN_MOUNT_POINT_INFO</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Active Dokan mount point entry returned by <a class="el" href="group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <a href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extensible active Dokan mount point entry returned by <a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <a href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PDOKAN_5FBASIC_5FINFORMATION" id="r_PDOKAN_5FBASIC_5FINFORMATION"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html">PDOKAN_BASIC_INFORMATION</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">NT-native timestamps and file attributes passed to <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab74ff4c57dae6c100cb36767066f4daa" title="DOKAN_OPERATIONS::SetFileBasicInformation">DOKAN_OPERATIONS::SetFileBasicInformation</a>.  <a href="struct_d_o_k_a_n___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PDOKAN_5FINIT_5FOPTIONS" id="r_PDOKAN_5FINIT_5FOPTIONS"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html">PDOKAN_INIT_OPTIONS</a></td></tr>
@@ -240,6 +240,11 @@ Macros</h2></td></tr>
 <tr class="memitem:ga6018c5e1f8b334e2850d0fe3467cad10" id="r_ga6018c5e1f8b334e2850d0fe3467cad10"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___l_o_g___l_e_v_e_l.html#ga6018c5e1f8b334e2850d0fe3467cad10">DOKAN_LOG_LEVEL_DEBUG</a>&#160;&#160;&#160;4u</td></tr>
 <tr class="memitem:gae7627a98c8b97b46a2f7e2c2b9a0124f" id="r_gae7627a98c8b97b46a2f7e2c2b9a0124f"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___i_n_i_t___f_l_a_g.html#gae7627a98c8b97b46a2f7e2c2b9a0124f">DOKAN_INIT_FLAG_DEBUG</a>&#160;&#160;&#160;(1u &lt;&lt; 0)</td></tr>
 <tr class="memitem:gacb09b78bf630b07b2643ebc3230cf19e" id="r_gacb09b78bf630b07b2643ebc3230cf19e"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___i_n_i_t___f_l_a_g.html#gacb09b78bf630b07b2643ebc3230cf19e">DOKAN_INIT_FLAG_STDERR</a>&#160;&#160;&#160;(1u &lt;&lt; 1)</td></tr>
+<tr class="memitem:ga2bc6d136e181a62282119543c115adef" id="r_ga2bc6d136e181a62282119543c115adef"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___f_i_l_e___s_y_s_t_e_m___t_y_p_e.html#ga2bc6d136e181a62282119543c115adef">DOKAN_DISK_FILE_SYSTEM</a>&#160;&#160;&#160;0u</td></tr>
+<tr class="memitem:ga92985beee5aa291aedc7ff28f0160934" id="r_ga92985beee5aa291aedc7ff28f0160934"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___f_i_l_e___s_y_s_t_e_m___t_y_p_e.html#ga92985beee5aa291aedc7ff28f0160934">DOKAN_NETWORK_FILE_SYSTEM</a>&#160;&#160;&#160;1u</td></tr>
+<tr class="memitem:ad16d5102348694bd0a9953958fdc885a" id="r_ad16d5102348694bd0a9953958fdc885a"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ad16d5102348694bd0a9953958fdc885a">DOKAN_MOUNT_POINT_INFO_V3_0_SIZE</a>&#160;&#160;&#160;40u</td></tr>
+<tr class="memitem:a1061f6dd3958cc4f68e56c04afa21430" id="r_a1061f6dd3958cc4f68e56c04afa21430"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a1061f6dd3958cc4f68e56c04afa21430">DOKAN_NEXT_MOUNT_POINT_INFO</a>(entry)</td></tr>
+<tr class="memdesc:a1061f6dd3958cc4f68e56c04afa21430"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance to the next <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a> entry in an arena returned by <a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
 <tr class="memitem:abf1e533cdcd494776d7bb69b82b49c8e" id="r_abf1e533cdcd494776d7bb69b82b49c8e"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#abf1e533cdcd494776d7bb69b82b49c8e">DOKAN_INIT_OPTIONS_V3_0_SIZE</a>&#160;&#160;&#160;16u</td></tr>
 <tr class="memitem:a27589f41bf45337dcf35d32dca06f9ec" id="r_a27589f41bf45337dcf35d32dca06f9ec"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a27589f41bf45337dcf35d32dca06f9ec">DOKAN_OPTIONS_V3_0_SIZE</a>&#160;&#160;&#160;88u</td></tr>
 <tr class="memitem:a8b63d74a624628be52153ee17ed3528d" id="r_a8b63d74a624628be52153ee17ed3528d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8b63d74a624628be52153ee17ed3528d">DOKAN_ALLOCATION_SIZE_ZERO</a>&#160;&#160;&#160;(-(LONGLONG)1)</td></tr>
@@ -260,6 +265,7 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
+<tr class="memitem:a806a013aaad1f531ba4d518af891bdde" id="r_a806a013aaad1f531ba4d518af891bdde"><td class="memItemLeft">typedef const <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">DOKAN_MOUNT_POINT_INFO</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a806a013aaad1f531ba4d518af891bdde">PCDOKAN_MOUNT_POINT_INFO</a></td></tr>
 <tr class="memitem:ace6d52fff111675104b141c7ac3285a1" id="r_ace6d52fff111675104b141c7ac3285a1"><td class="memItemLeft">typedef struct DOKAN_HANDLE__ *&#160;</td><td class="memItemRight"><a class="el" href="#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a></td></tr>
 <tr class="memitem:a511671bd3ab372adfee3b23669ede960" id="r_a511671bd3ab372adfee3b23669ede960"><td class="memItemLeft">typedef <a class="el" href="#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a511671bd3ab372adfee3b23669ede960">PDOKAN_HANDLE</a></td></tr>
 <tr class="memitem:aa41ca8d69366994de245143e283277f0" id="r_aa41ca8d69366994de245143e283277f0"><td class="memItemLeft">typedef void(*)&#160;</td><td class="memItemRight"><a class="el" href="#aa41ca8d69366994de245143e283277f0">DOKAN_LOG_CALLBACK</a>(_In_ ULONG Level, _In_z_ LPCWSTR Message, _In_opt_ PVOID Context)</td></tr>
@@ -305,10 +311,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga669d93c98a4ee1f029d1ba845e0a2b3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset the timeout of the current pending I/O operation in the driver.  <br /></td></tr>
 <tr class="memitem:ga93715e18f638668ca28f944ff60a70fd" id="r_ga93715e18f638668ca28f944ff60a70fd"><td class="memItemLeft">HANDLE&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga93715e18f638668ca28f944ff60a70fd">DokanOpenRequestorToken</a> (const <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">DOKAN_FILE_INFO</a> *DokanFileInfo)</td></tr>
 <tr class="memdesc:ga93715e18f638668ca28f944ff60a70fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a duplicated impersonation token for the <code>ZwCreateFile</code> caller.  <br /></td></tr>
-<tr class="memitem:gaafe0e4fde9e4a8f61c19c873ce29e2ae" id="r_gaafe0e4fde9e4a8f61c19c873ce29e2ae"><td class="memItemLeft">PDOKAN_MOUNT_POINT_INFO&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae">DokanGetMountPointList</a> (BOOL uncOnly, PULONG nbRead)</td></tr>
-<tr class="memdesc:gaafe0e4fde9e4a8f61c19c873ce29e2ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get active Dokan mount points.  <br /></td></tr>
-<tr class="memitem:ga72de144fdcaf9f047a4591be7c244917" id="r_ga72de144fdcaf9f047a4591be7c244917"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga72de144fdcaf9f047a4591be7c244917">DokanReleaseMountPointList</a> (PDOKAN_MOUNT_POINT_INFO list)</td></tr>
-<tr class="memdesc:ga72de144fdcaf9f047a4591be7c244917"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release Mount point list resources from <a class="el" href="group___dokan.html#gaafe0e4fde9e4a8f61c19c873ce29e2ae" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
+<tr class="memitem:gad6dece82b5af1dcb9091f35c2f605e1f" id="r_gad6dece82b5af1dcb9091f35c2f605e1f"><td class="memItemLeft"><a class="el" href="#a806a013aaad1f531ba4d518af891bdde">PCDOKAN_MOUNT_POINT_INFO</a>&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f">DokanGetMountPointList</a> (_In_ BOOL uncOnly, _Out_ PULONG nbRead)</td></tr>
+<tr class="memdesc:gad6dece82b5af1dcb9091f35c2f605e1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get active Dokan mount points.  <br /></td></tr>
+<tr class="memitem:ga782b1cf36481d6f50cad3470c750be87" id="r_ga782b1cf36481d6f50cad3470c750be87"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga782b1cf36481d6f50cad3470c750be87">DokanReleaseMountPointList</a> (_In_opt_ const <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">DOKAN_MOUNT_POINT_INFO</a> *list)</td></tr>
+<tr class="memdesc:ga782b1cf36481d6f50cad3470c750be87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release mount point list resources from <a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
 <tr class="memitem:ga58cc5a921a84f54042f2ac04b27bbc75" id="r_ga58cc5a921a84f54042f2ac04b27bbc75"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group___dokan.html#ga58cc5a921a84f54042f2ac04b27bbc75">DokanMapKernelToUserCreateFileFlags</a> (ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions, ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess, DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition)</td></tr>
 <tr class="memdesc:ga58cc5a921a84f54042f2ac04b27bbc75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters.  <br /></td></tr>
 <tr class="memitem:ga33176681a9f256fb83ad34fbac3f84d1" id="r_ga33176681a9f256fb83ad34fbac3f84d1"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="group___dokan_notify.html#ga33176681a9f256fb83ad34fbac3f84d1">DokanNotifyCreate</a> (_In_ <a class="el" href="#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a> DokanInstance, _In_ LPCWSTR FilePath, _In_ BOOL IsDirectory)</td></tr>
@@ -368,6 +374,52 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Size, in bytes, of the Dokan 3.0.0 <a class="el" href="struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html" title="DOKAN_INIT_OPTIONS">DOKAN_INIT_OPTIONS</a> layout (16 bytes on 32-bit targets, 24 bytes on 64-bit targets). </p>
+
+</div>
+</div>
+<a id="ad16d5102348694bd0a9953958fdc885a" name="ad16d5102348694bd0a9953958fdc885a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad16d5102348694bd0a9953958fdc885a">&#9670;&#160;</a></span>DOKAN_MOUNT_POINT_INFO_V3_0_SIZE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_MOUNT_POINT_INFO_V3_0_SIZE&#160;&#160;&#160;40u</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Size, in bytes, of the Dokan 3.0.0 <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a> layout (40 bytes on 32-bit targets, 56 bytes on 64-bit targets). </p>
+
+</div>
+</div>
+<a id="a1061f6dd3958cc4f68e56c04afa21430" name="a1061f6dd3958cc4f68e56c04afa21430"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1061f6dd3958cc4f68e56c04afa21430">&#9670;&#160;</a></span>DOKAN_NEXT_MOUNT_POINT_INFO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_NEXT_MOUNT_POINT_INFO</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>entry</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">((entry)-&gt;NextEntryOffset == 0u                                  \</div>
+<div class="line">     ? NULL                                                      \</div>
+<div class="line">     : (<span class="keyword">const</span> <a class="code hl_struct" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">DOKAN_MOUNT_POINT_INFO</a> *)((<span class="keyword">const</span> UCHAR *)(entry) + \</div>
+<div class="line">                                        (entry)-&gt;NextEntryOffset))</div>
+<div class="ttc" id="astruct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o_html"><div class="ttname"><a href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">DOKAN_MOUNT_POINT_INFO</a></div><div class="ttdoc">Extensible active Dokan mount point entry returned by DokanGetMountPointList.</div><div class="ttdef"><b>Definition</b> dokan.h:850</div></div>
+</div><!-- fragment -->
+<p>Advance to the next <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a> entry in an arena returned by <a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">entry</td><td>Non-<code>NULL</code> pointer to a valid entry in a non-empty list (<code>*nbRead</code> &gt; 0). Evaluated more than once; do not pass an expression with side effects. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Pointer to the next 8-byte-aligned entry, or <code>NULL</code> when <em class="arg">entry</em> is the final entry (<code>NextEntryOffset</code> == 0). </dd></dl>
 
 </div>
 </div>
@@ -457,6 +509,21 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a806a013aaad1f531ba4d518af891bdde" name="a806a013aaad1f531ba4d518af891bdde"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a806a013aaad1f531ba4d518af891bdde">&#9670;&#160;</a></span>PCDOKAN_MOUNT_POINT_INFO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef const <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">DOKAN_MOUNT_POINT_INFO</a>* <a class="el" href="#a806a013aaad1f531ba4d518af891bdde">PCDOKAN_MOUNT_POINT_INFO</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Pointer to a constant <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a>. </p>
 
 </div>
 </div>
