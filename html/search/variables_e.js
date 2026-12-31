@@ -19,7 +19,7 @@ var searchData=
   ['streamname_16',['StreamName',['../struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html#aad5c10259be6789ba1a9b90989e15fea',1,'DOKAN_STREAM_DATA::StreamName'],['../struct_f_i_l_e___s_t_r_e_a_m___i_n_f_o_r_m_a_t_i_o_n.html#a2f1a43fc76ad40732562d16e16645c3f',1,'FILE_STREAM_INFORMATION::StreamName']]],
   ['streamnamelength_17',['StreamNameLength',['../struct_f_i_l_e___s_t_r_e_a_m___i_n_f_o_r_m_a_t_i_o_n.html#a36951dbcf016df70b5d2a7742b7c7275',1,'FILE_STREAM_INFORMATION']]],
   ['streamsize_18',['StreamSize',['../struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html#a7422f26f3963ec14a8ab0a3ccbdd3d92',1,'DOKAN_STREAM_DATA::StreamSize'],['../struct_f_i_l_e___s_t_r_e_a_m___i_n_f_o_r_m_a_t_i_o_n.html#ace737710af9d29892d671ee23230a252',1,'FILE_STREAM_INFORMATION::StreamSize']]],
-  ['structsize_19',['StructSize',['../struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html#aacbd9fe6339838137aeb0ac3f881eb02',1,'DOKAN_INIT_OPTIONS']]],
+  ['structsize_19',['StructSize',['../struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html#aacbd9fe6339838137aeb0ac3f881eb02',1,'DOKAN_INIT_OPTIONS::StructSize'],['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a1d7999c42f6c166d9240ad34bbd2a012',1,'DOKAN_OPTIONS::StructSize'],['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5040d8a5d7fd64114e7deaa497bd3799',1,'DOKAN_OPERATIONS::StructSize']]],
   ['supportsobjects_20',['SupportsObjects',['../struct_f_i_l_e___f_s___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n.html#a40f7c7656b6feab56ed5163e4adfbc70',1,'FILE_FS_VOLUME_INFORMATION']]],
   ['synchronousio_21',['SynchronousIo',['../struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#ab84fc040859543b7bd81ddb480d9f9a4',1,'DOKAN_FILE_INFO']]]
 ];

@@ -45,6 +45,7 @@ var group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s =
     [ "FILE_SEQUENTIAL_ONLY", "group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gab5c68841c84c9583dbb4025b082b08e5", null ],
     [ "FILE_SESSION_AWARE", "group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga7293ce05a0ca907ca7e0e494f50808ca", null ],
     [ "FILE_SUPERSEDE", "group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gabf9e94bfd2c1bdcb9e3740c1b4c05ad6", null ],
+    [ "FILE_SUPPORTS_POSIX_UNLINK_RENAME", "group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga4f74f29a7ed045e01778a89feae1e307", null ],
     [ "FILE_SYNCHRONOUS_IO_ALERT", "group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gabb87d1a06284424c0b6f0c74a7cfb37d", null ],
     [ "FILE_SYNCHRONOUS_IO_NONALERT", "group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga8aaf99fa029b0056037ccd8f1fa38844", null ],
     [ "FILE_WRITE_THROUGH", "group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gaabeca9fcc2089896bd310836149eef71", null ]

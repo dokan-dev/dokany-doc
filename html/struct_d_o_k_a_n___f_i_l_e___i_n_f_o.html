@@ -213,7 +213,7 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>A pointer to <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html" title="Dokan mount options used to describe Dokan device behavior.">DOKAN_OPTIONS</a> which was passed to <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> or <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a>. </p>
+<p>Pointer to the shared, library-owned snapshot of the <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html" title="DOKAN_OPTIONS">DOKAN_OPTIONS</a> passed to <a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a> or <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a> (never the caller's original pointer; <code>StructSize</code> is normalized and <code>SectorSize</code> / <code>AllocationUnitSize</code> are resolved to their effective defaults). Borrowed for the duration of the callback; treat as read-only and do not mutate or free it or its referenced buffers. </p>
 
 </div>
 </div>

@@ -5,12 +5,13 @@ var searchData=
   ['length_2',['Length',['../struct_d_o_k_a_n___u_n_i_c_o_d_e___s_t_r_i_n_g.html#ae6bf8907c56258ef5c6f51575085161b',1,'DOKAN_UNICODE_STRING::Length'],['../struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html#ac5f9996f13fbe45ff21d5ff13116b8eb',1,'UNICODE_STRING::Length']]],
   ['life_20time_3',['Dokan File Info Life Time',['../index.html#autotoc_md2',1,'']]],
   ['lockfile_4',['LockFile',['../struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2d26012b1132ec235ec26dad7bc3789a',1,'DOKAN_OPERATIONS']]],
-  ['logcallback_5',['LogCallback',['../struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html#a38d117e3c2b4c3a24d9e05960ae3556f',1,'DOKAN_INIT_OPTIONS']]],
-  ['logcontext_6',['LogContext',['../struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html#ac6260da4e67727ef8d93676480094f30',1,'DOKAN_INIT_OPTIONS']]],
-  ['lxdeviceidmajor_7',['LxDeviceIdMajor',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#a26866d5750f01c68c73edb2d6d119921',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]],
-  ['lxdeviceidminor_8',['LxDeviceIdMinor',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#a9f4a448c4e3fbdd37a4e6408fd49dbeb',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]],
-  ['lxflags_9',['LxFlags',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#ac575f298a2f2b48338aa5667a1799450',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]],
-  ['lxgid_10',['LxGid',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#a1f9bcb740bfe05dfb9db34b7fbed7740',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]],
-  ['lxmode_11',['LxMode',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#abeae9cb17462398321cd9d7b04a07fd6',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]],
-  ['lxuid_12',['LxUid',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#a729f01bb1ea414f9382fb4e5fed23fdf',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]]
+  ['logcallback_5',['LogCallback',['../struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html#a38d117e3c2b4c3a24d9e05960ae3556f',1,'DOKAN_INIT_OPTIONS::LogCallback'],['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a991ea8740ee3767861ab7d5e8be566ef',1,'DOKAN_OPTIONS::LogCallback']]],
+  ['logcontext_6',['LogContext',['../struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html#ac6260da4e67727ef8d93676480094f30',1,'DOKAN_INIT_OPTIONS::LogContext'],['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a56d787a950ad5cbc51cdf58847eba97f',1,'DOKAN_OPTIONS::LogContext']]],
+  ['loglevel_7',['LogLevel',['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html#af26bf81bad6c189d7b87b5cbe7638c6a',1,'DOKAN_OPTIONS']]],
+  ['lxdeviceidmajor_8',['LxDeviceIdMajor',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#a26866d5750f01c68c73edb2d6d119921',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]],
+  ['lxdeviceidminor_9',['LxDeviceIdMinor',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#a9f4a448c4e3fbdd37a4e6408fd49dbeb',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]],
+  ['lxflags_10',['LxFlags',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#ac575f298a2f2b48338aa5667a1799450',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]],
+  ['lxgid_11',['LxGid',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#a1f9bcb740bfe05dfb9db34b7fbed7740',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]],
+  ['lxmode_12',['LxMode',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#abeae9cb17462398321cd9d7b04a07fd6',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]],
+  ['lxuid_13',['LxUid',['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_t___l_x___i_n_f_o_r_m_a_t_i_o_n.html#a729f01bb1ea414f9382fb4e5fed23fdf',1,'DOKAN_NT_FILE_STAT_LX_INFORMATION']]]
 ];

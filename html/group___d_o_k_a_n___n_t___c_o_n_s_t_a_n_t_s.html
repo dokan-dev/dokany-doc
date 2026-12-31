@@ -165,6 +165,7 @@ Macros</h2></td></tr>
 <tr class="memitem:gabd99abb7eeef6c4402eb077a8f692c13" id="r_gabd99abb7eeef6c4402eb077a8f692c13"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gabd99abb7eeef6c4402eb077a8f692c13">FILE_RENAME_FORCE_RESIZE_TARGET_SR</a>&#160;&#160;&#160;0x00000080</td></tr>
 <tr class="memitem:gaa681ca31f6ca69669474ea629e464e0e" id="r_gaa681ca31f6ca69669474ea629e464e0e"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaa681ca31f6ca69669474ea629e464e0e">FILE_RENAME_FORCE_RESIZE_SOURCE_SR</a>&#160;&#160;&#160;0x00000100</td></tr>
 <tr class="memitem:ga8c9fb994cf3387c8411dae01c7f39446" id="r_ga8c9fb994cf3387c8411dae01c7f39446"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga8c9fb994cf3387c8411dae01c7f39446">FILE_RENAME_FORCE_RESIZE_SR</a>&#160;&#160;&#160;0x00000180</td></tr>
+<tr class="memitem:ga4f74f29a7ed045e01778a89feae1e307" id="r_ga4f74f29a7ed045e01778a89feae1e307"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga4f74f29a7ed045e01778a89feae1e307">FILE_SUPPORTS_POSIX_UNLINK_RENAME</a>&#160;&#160;&#160;0x00000400</td></tr>
 <tr class="memitem:ga3b917552366d873ae6df35b2f2da0f26" id="r_ga3b917552366d873ae6df35b2f2da0f26"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga3b917552366d873ae6df35b2f2da0f26">DOS_STAR</a>&#160;&#160;&#160;(L'&lt;')</td></tr>
 <tr class="memitem:ga7db81495c248f76cb10dc4dd843f85b1" id="r_ga7db81495c248f76cb10dc4dd843f85b1"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga7db81495c248f76cb10dc4dd843f85b1">DOS_QM</a>&#160;&#160;&#160;(L'&gt;')</td></tr>
 <tr class="memitem:gacd73121698f26363d9fa987824a2914f" id="r_gacd73121698f26363d9fa987824a2914f"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gacd73121698f26363d9fa987824a2914f">DOS_DOT</a>&#160;&#160;&#160;(L'&quot;')</td></tr>
@@ -845,6 +846,21 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Create disposition: replace existing file or create a new file. </p>
+
+</div>
+</div>
+<a id="ga4f74f29a7ed045e01778a89feae1e307" name="ga4f74f29a7ed045e01778a89feae1e307"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4f74f29a7ed045e01778a89feae1e307">&#9670;&#160;</a></span>FILE_SUPPORTS_POSIX_UNLINK_RENAME</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FILE_SUPPORTS_POSIX_UNLINK_RENAME&#160;&#160;&#160;0x00000400</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Volume attribute flag indicating support for POSIX-style unlink and rename. Do not advertise this flag from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aca2389475c387aef9964a831331b674f" title="DOKAN_OPERATIONS::GetVolumeInformation">DOKAN_OPERATIONS::GetVolumeInformation</a> until <code>FILE_DISPOSITION_POSIX_SEMANTICS</code> is also supported in a future Dokan 3.x release. </p>
 
 </div>
 </div>

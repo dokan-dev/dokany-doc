@@ -133,6 +133,9 @@ Macros</h2></td></tr>
 <tr class="memitem:ga8fcbd3424c84f476bd8444ae8c4c8b46" id="r_ga8fcbd3424c84f476bd8444ae8c4c8b46"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga8fcbd3424c84f476bd8444ae8c4c8b46">DOKAN_OPTION_ENABLE_UNMOUNT_NETWORK_DRIVE</a>&#160;&#160;&#160;(1ULL &lt;&lt; 10)</td></tr>
 <tr class="memitem:gaf4d7082d382e5befb22856c0eef38307" id="r_gaf4d7082d382e5befb22856c0eef38307"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaf4d7082d382e5befb22856c0eef38307">DOKAN_OPTION_DISPATCH_DRIVER_LOGS</a>&#160;&#160;&#160;(1ULL &lt;&lt; 11)</td></tr>
 <tr class="memitem:ga746eed89ee5a4aa3fe97d00e621e8f3a" id="r_ga746eed89ee5a4aa3fe97d00e621e8f3a"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga746eed89ee5a4aa3fe97d00e621e8f3a">DOKAN_OPTION_ALLOW_IPC_BATCHING</a>&#160;&#160;&#160;(1ULL &lt;&lt; 12)</td></tr>
+<tr class="memitem:gaf8f08ccb6a670c4d24b32ce02fea3855" id="r_gaf8f08ccb6a670c4d24b32ce02fea3855"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaf8f08ccb6a670c4d24b32ce02fea3855">DOKAN_OPTION_POSIX_UNLINK_RENAME</a>&#160;&#160;&#160;(1ULL &lt;&lt; 13)</td></tr>
+<tr class="memitem:ga147c111c831f67c9e6eb6c22bfe56a19" id="r_ga147c111c831f67c9e6eb6c22bfe56a19"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga147c111c831f67c9e6eb6c22bfe56a19">DOKAN_OPTION_VALID_STANDARD_MASK</a></td></tr>
+<tr class="memitem:ga3d311e85839408cb49b252af1c7fb2cd" id="r_ga3d311e85839408cb49b252af1c7fb2cd"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga3d311e85839408cb49b252af1c7fb2cd">DOKAN_OPTION_PRIVATE_MASK</a>&#160;&#160;&#160;0xFF00000000000000ULL</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>All DOKAN_OPTION flags used in <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#aaab543510528f3d923ca3c54496a4550">DOKAN_OPTIONS.Options</a>. </p>
@@ -194,7 +197,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Mount the drive on current session only. Required for non-elevated drive-letter mounts that do not use <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a>. When combined with <a class="el" href="#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a> and a non-empty <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a>, the drive-letter symbolic link is still created in the caller's DOS device map (which is global for <code>LocalSystem</code>), while the MUP UNC registration is machine-global and still requires an unsandboxed caller that is an elevated administrator or has <code>SeLoadDriverPrivilege</code> enabled (see <a class="el" href="#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a>). Note: As Windows process only have on sessionID which is here used to define what is the current session, impersonation will not work if someone attend to mount for a user from another one (like system service). Has no effect on drive-letter <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a> mounts, which are always globally visible. See issue #1196 </p>
+<p>Mount the drive on current session only. Requires a drive-letter <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ac49f11c1c4e5a77df498fc8880cf9f2b" title="DOKAN_OPTIONS::MountPoint">DOKAN_OPTIONS::MountPoint</a> and is mutually exclusive with <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a> (<a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a> reject the combination or any non-drive-letter mount point with <a class="el" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5" title="DOKAN_MOUNT_POINT_ERROR">DOKAN_MOUNT_POINT_ERROR</a>; the kernel driver rejects the <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a> combination and empty mount points with <code>STATUS_INVALID_PARAMETER</code>, while non-empty directory mount points are rejected by the library). Required for non-elevated drive-letter mounts that do not use <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a>. When combined with <a class="el" href="#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a> and a non-empty <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a>, the drive-letter symbolic link is still created in the caller's DOS device map (which is global for <code>LocalSystem</code>), while the MUP UNC registration is machine-global and still requires an unsandboxed caller that is an elevated administrator or has <code>SeLoadDriverPrivilege</code> enabled (see <a class="el" href="#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a>). Note: Because a Windows process has only one session ID (used here to define the current session), impersonation does not mount into another user's session (for example, from a system service). See issue #1196. </p>
 
 </div>
 </div>
@@ -209,7 +212,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Enable ouput debug message </p>
+<p>Enable verbose debug log messages (<a class="el" href="group___d_o_k_a_n___l_o_g___l_e_v_e_l.html#ga6018c5e1f8b334e2850d0fe3467cad10" title="DOKAN_LOG_LEVEL_DEBUG">DOKAN_LOG_LEVEL_DEBUG</a>) for this mount instance when <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#af26bf81bad6c189d7b87b5cbe7638c6a" title="DOKAN_OPTIONS::LogLevel">DOKAN_OPTIONS::LogLevel</a> is <a class="el" href="group___d_o_k_a_n___l_o_g___l_e_v_e_l.html#gac754f0b1559e6090da89dbf1c1680172" title="DOKAN_LOG_LEVEL_DEFAULT">DOKAN_LOG_LEVEL_DEFAULT</a>. Does not modify the process-default log flags configured by <a class="el" href="group___dokan.html#gadd3a76fbb17f830a10acd10e8fb8ad7f" title="DokanInit">DokanInit</a>. </p>
 
 </div>
 </div>
@@ -224,7 +227,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Forward the kernel driver global and volume logs to the userland. Requires an unsandboxed caller that is an elevated administrator or has <code>SeLoadDriverPrivilege</code> enabled; otherwise the kernel driver rejects the mount with <code>STATUS_ACCESS_DENIED</code> (reported as <a class="el" href="group___dokan_main_result.html#ga3c992a2eff4303b57de60b5001d0125a" title="DOKAN_START_ERROR">DOKAN_START_ERROR</a> by <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a>). Can be very slow if single thread is enabled. </p>
+<p>Forward the kernel driver global and volume logs to the userland. Requires an unsandboxed caller that is an elevated administrator or has <code>SeLoadDriverPrivilege</code> enabled; otherwise the kernel driver rejects the mount with <code>STATUS_ACCESS_DENIED</code> (reported as <a class="el" href="group___dokan_main_result.html#ga3c992a2eff4303b57de60b5001d0125a" title="DOKAN_START_ERROR">DOKAN_START_ERROR</a> by <a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a>). Can be very slow if single thread is enabled. </p>
 
 </div>
 </div>
@@ -271,7 +274,8 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Use Windows Mount Manager. This option is highly recommended to use for better system integration. Non-elevated callers must specify this option or <a class="el" href="#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a> (for per-session drive letters), as global non-MountManager mounts require a privileged caller.</p>
-<p>Cannot be combined with <a class="el" href="#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a>. <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a> reject the combination with <a class="el" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5" title="DOKAN_MOUNT_POINT_ERROR">DOKAN_MOUNT_POINT_ERROR</a> (and the kernel driver rejects it with <code>STATUS_INVALID_PARAMETER</code>).</p>
+<p>Global-namespace delegation: this option remains permitted for unsandboxed non-elevated callers and creates machine-global <span class="tt">\GLOBAL??</span> symbolic links and <code>MountedDevices</code> registry entries via the Windows Mount Manager.</p>
+<p>Cannot be combined with <a class="el" href="#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a> or <a class="el" href="#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a>. <a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a> reject either combination with <a class="el" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5" title="DOKAN_MOUNT_POINT_ERROR">DOKAN_MOUNT_POINT_ERROR</a> (and the kernel driver rejects it with <code>STATUS_INVALID_PARAMETER</code>).</p>
 <p>If a drive letter is used but is busy, Mount manager will assign one for us and <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a52b139b7529d12c9a8caeffe87503b75" title="DOKAN_OPERATIONS::Mounted">DOKAN_OPERATIONS::Mounted</a> parameters will contain the new mount point. </p>
 
 </div>
@@ -288,7 +292,40 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Use network drive - Dokan network provider needs to be installed and a non-<code>NULL</code> <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a> provided (pass <span class="tt">L""</span> to omit MUP UNC registration).</p>
-<p>When <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a> is non-empty on a network mount, the kernel driver registers a machine-global Multiple UNC Provider (MUP) redirector via <code>FsRtlRegisterUncProvider</code>, so the UNC path is visible across all sessions. Mounting therefore requires an unsandboxed caller that is an elevated administrator or has <code>SeLoadDriverPrivilege</code> enabled, even when <a class="el" href="#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a> is set; otherwise the kernel driver rejects the mount with <code>STATUS_ACCESS_DENIED</code> (reported as <a class="el" href="group___dokan_main_result.html#ga3c992a2eff4303b57de60b5001d0125a" title="DOKAN_START_ERROR">DOKAN_START_ERROR</a> by <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a>). </p>
+<p>Requires a drive-letter <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ac49f11c1c4e5a77df498fc8880cf9f2b" title="DOKAN_OPTIONS::MountPoint">DOKAN_OPTIONS::MountPoint</a>; directory mount points are rejected with <a class="el" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5" title="DOKAN_MOUNT_POINT_ERROR">DOKAN_MOUNT_POINT_ERROR</a>, and an empty or <code>NULL</code> <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ac49f11c1c4e5a77df498fc8880cf9f2b" title="DOKAN_OPTIONS::MountPoint">DOKAN_OPTIONS::MountPoint</a> is rejected for all mounts (including network mounts) with <a class="el" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5" title="DOKAN_MOUNT_POINT_ERROR">DOKAN_MOUNT_POINT_ERROR</a>. Cannot be combined with <a class="el" href="#gaf32d886fd9e36727667e27a1ca4c3285" title="DOKAN_OPTION_MOUNT_MANAGER">DOKAN_OPTION_MOUNT_MANAGER</a>. A non-empty <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a> on a non-network mount is also rejected with <a class="el" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5" title="DOKAN_MOUNT_POINT_ERROR">DOKAN_MOUNT_POINT_ERROR</a>.</p>
+<p>When <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a> is non-empty on a network mount, the kernel driver registers a machine-global Multiple UNC Provider (MUP) redirector via <code>FsRtlRegisterUncProvider</code>, so the UNC path is visible across all sessions. Mounting therefore requires an unsandboxed caller that is an elevated administrator or has <code>SeLoadDriverPrivilege</code> enabled, even when <a class="el" href="#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a> is set; otherwise the kernel driver rejects the mount with <code>STATUS_ACCESS_DENIED</code> (reported as <a class="el" href="group___dokan_main_result.html#ga3c992a2eff4303b57de60b5001d0125a" title="DOKAN_START_ERROR">DOKAN_START_ERROR</a> by <a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a>). </p>
+
+</div>
+</div>
+<a id="gaf8f08ccb6a670c4d24b32ce02fea3855" name="gaf8f08ccb6a670c4d24b32ce02fea3855"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf8f08ccb6a670c4d24b32ce02fea3855">&#9670;&#160;</a></span>DOKAN_OPTION_POSIX_UNLINK_RENAME</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_OPTION_POSIX_UNLINK_RENAME&#160;&#160;&#160;(1ULL &lt;&lt; 13)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Opt in to POSIX-style rename semantics (<code>FILE_RENAME_POSIX_SEMANTICS</code>) on <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a93b5195bc995cb36eb1cfe383219b155" title="DOKAN_OPERATIONS::MoveFile">DOKAN_OPERATIONS::MoveFile</a>.</p>
+<p>When unset, the kernel driver rejects <code>FileRenameInformationEx</code> requests carrying <code>FILE_RENAME_POSIX_SEMANTICS</code> with <code>STATUS_NOT_SUPPORTED</code> without forwarding them to user mode. When set, the filesystem must satisfy the <code>FILE_RENAME_POSIX_SEMANTICS</code> contract documented on <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a93b5195bc995cb36eb1cfe383219b155" title="DOKAN_OPERATIONS::MoveFile">DOKAN_OPERATIONS::MoveFile</a> (including resolving handle I/O and deletion via <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a318f415c3fe401e3949fa31ff1d4cecd" title="DOKAN_FILE_INFO::Context">DOKAN_FILE_INFO::Context</a> rather than by path).</p>
+<p><code>FILE_DISPOSITION_POSIX_SEMANTICS</code> remains rejected with <code>STATUS_NOT_SUPPORTED</code> in Dokan 3.0.0 even when this option is set; do not advertise <code>FILE_SUPPORTS_POSIX_UNLINK_RENAME</code> from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aca2389475c387aef9964a831331b674f" title="DOKAN_OPERATIONS::GetVolumeInformation">DOKAN_OPERATIONS::GetVolumeInformation</a> until <code>FILE_DISPOSITION_POSIX_SEMANTICS</code> ships in a future Dokan 3.x release. </p>
+
+</div>
+</div>
+<a id="ga3d311e85839408cb49b252af1c7fb2cd" name="ga3d311e85839408cb49b252af1c7fb2cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3d311e85839408cb49b252af1c7fb2cd">&#9670;&#160;</a></span>DOKAN_OPTION_PRIVATE_MASK</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_OPTION_PRIVATE_MASK&#160;&#160;&#160;0xFF00000000000000ULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Upper-byte mask (bits 56..63) permanently reserved for implementation-private <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#aaab543510528f3d923ca3c54496a4550" title="DOKAN_OPTIONS::Options">DOKAN_OPTIONS::Options</a> flags. Never assigned or rejected by standard upstream Dokan; forwarded unchanged to the kernel mount request, where the standard upstream driver masks them off. </p>
 
 </div>
 </div>
@@ -318,7 +355,44 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Enable ouput debug message to stderr </p>
+<p>Direct this mount instance's built-in log output to <code>stderr</code> instead of <code>OutputDebugString</code> when neither <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a991ea8740ee3767861ab7d5e8be566ef" title="DOKAN_OPTIONS::LogCallback">DOKAN_OPTIONS::LogCallback</a> nor <a class="el" href="struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html#a38d117e3c2b4c3a24d9e05960ae3556f" title="DOKAN_INIT_OPTIONS::LogCallback">DOKAN_INIT_OPTIONS::LogCallback</a> is active.</p>
+<p>Setting this flag does not enable <a class="el" href="#ga9892226236c01bb264d701023cfc539b" title="DOKAN_OPTION_DEBUG">DOKAN_OPTION_DEBUG</a> on its own and does not modify the process-default log flags configured by <a class="el" href="group___dokan.html#gadd3a76fbb17f830a10acd10e8fb8ad7f" title="DokanInit">DokanInit</a>. When a log callback is active, messages are delivered to that callback instead (narrow messages fall back to the built-in sink only if UTF-16 conversion fails). </p>
+
+</div>
+</div>
+<a id="ga147c111c831f67c9e6eb6c22bfe56a19" name="ga147c111c831f67c9e6eb6c22bfe56a19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga147c111c831f67c9e6eb6c22bfe56a19">&#9670;&#160;</a></span>DOKAN_OPTION_VALID_STANDARD_MASK</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_OPTION_VALID_STANDARD_MASK</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Value:</b><div class="fragment"><div class="line">(<a class="code hl_define" href="#ga9892226236c01bb264d701023cfc539b">DOKAN_OPTION_DEBUG</a> | <a class="code hl_define" href="#gacef5c6461b9827136e85b7d5967aff31">DOKAN_OPTION_STDERR</a> | <a class="code hl_define" href="#ga2b4ad209c39c04c593ded24fb36cb631">DOKAN_OPTION_ALT_STREAM</a> |      \</div>
+<div class="line"> <a class="code hl_define" href="#gaec347fdb574bc347ace4de85ea513978">DOKAN_OPTION_WRITE_PROTECT</a> | <a class="code hl_define" href="#ga6db515a2ec6fd8e19ac98be3aab75a31">DOKAN_OPTION_NETWORK</a> |                       \</div>
+<div class="line"> <a class="code hl_define" href="#ga929e75c76b02d6919589a538e3503264">DOKAN_OPTION_REMOVABLE</a> | <a class="code hl_define" href="#gaf32d886fd9e36727667e27a1ca4c3285">DOKAN_OPTION_MOUNT_MANAGER</a> |                     \</div>
+<div class="line"> <a class="code hl_define" href="#gafeb9b73b1fe996d45290c3fc4d80562c">DOKAN_OPTION_CURRENT_SESSION</a> | <a class="code hl_define" href="#ga60a028554f3d30088c13204a70f700aa">DOKAN_OPTION_FILELOCK_USER_MODE</a> |          \</div>
+<div class="line"> <a class="code hl_define" href="#gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc">DOKAN_OPTION_CASE_SENSITIVE</a> | <a class="code hl_define" href="#ga8fcbd3424c84f476bd8444ae8c4c8b46">DOKAN_OPTION_ENABLE_UNMOUNT_NETWORK_DRIVE</a> | \</div>
+<div class="line"> <a class="code hl_define" href="#gaf4d7082d382e5befb22856c0eef38307">DOKAN_OPTION_DISPATCH_DRIVER_LOGS</a> | <a class="code hl_define" href="#ga746eed89ee5a4aa3fe97d00e621e8f3a">DOKAN_OPTION_ALLOW_IPC_BATCHING</a> |     \</div>
+<div class="line"> <a class="code hl_define" href="#gaf8f08ccb6a670c4d24b32ce02fea3855">DOKAN_OPTION_POSIX_UNLINK_RENAME</a>)</div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_ga2b4ad209c39c04c593ded24fb36cb631"><div class="ttname"><a href="#ga2b4ad209c39c04c593ded24fb36cb631">DOKAN_OPTION_ALT_STREAM</a></div><div class="ttdeci">#define DOKAN_OPTION_ALT_STREAM</div><div class="ttdef"><b>Definition</b> dokan.h:488</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_ga60a028554f3d30088c13204a70f700aa"><div class="ttname"><a href="#ga60a028554f3d30088c13204a70f700aa">DOKAN_OPTION_FILELOCK_USER_MODE</a></div><div class="ttdeci">#define DOKAN_OPTION_FILELOCK_USER_MODE</div><div class="ttdef"><b>Definition</b> dokan.h:576</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_ga6db515a2ec6fd8e19ac98be3aab75a31"><div class="ttname"><a href="#ga6db515a2ec6fd8e19ac98be3aab75a31">DOKAN_OPTION_NETWORK</a></div><div class="ttdeci">#define DOKAN_OPTION_NETWORK</div><div class="ttdef"><b>Definition</b> dokan.h:512</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_ga746eed89ee5a4aa3fe97d00e621e8f3a"><div class="ttname"><a href="#ga746eed89ee5a4aa3fe97d00e621e8f3a">DOKAN_OPTION_ALLOW_IPC_BATCHING</a></div><div class="ttdeci">#define DOKAN_OPTION_ALLOW_IPC_BATCHING</div><div class="ttdef"><b>Definition</b> dokan.h:601</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_ga8fcbd3424c84f476bd8444ae8c4c8b46"><div class="ttname"><a href="#ga8fcbd3424c84f476bd8444ae8c4c8b46">DOKAN_OPTION_ENABLE_UNMOUNT_NETWORK_DRIVE</a></div><div class="ttdeci">#define DOKAN_OPTION_ENABLE_UNMOUNT_NETWORK_DRIVE</div><div class="ttdef"><b>Definition</b> dokan.h:585</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_ga929e75c76b02d6919589a538e3503264"><div class="ttname"><a href="#ga929e75c76b02d6919589a538e3503264">DOKAN_OPTION_REMOVABLE</a></div><div class="ttdeci">#define DOKAN_OPTION_REMOVABLE</div><div class="ttdef"><b>Definition</b> dokan.h:519</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_ga9892226236c01bb264d701023cfc539b"><div class="ttname"><a href="#ga9892226236c01bb264d701023cfc539b">DOKAN_OPTION_DEBUG</a></div><div class="ttdeci">#define DOKAN_OPTION_DEBUG</div><div class="ttdef"><b>Definition</b> dokan.h:470</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_gacef5c6461b9827136e85b7d5967aff31"><div class="ttname"><a href="#gacef5c6461b9827136e85b7d5967aff31">DOKAN_OPTION_STDERR</a></div><div class="ttdeci">#define DOKAN_OPTION_STDERR</div><div class="ttdef"><b>Definition</b> dokan.h:482</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc"><div class="ttname"><a href="#gacf3dcc07c7a4ca2d7aa3e32ef5ae87dc">DOKAN_OPTION_CASE_SENSITIVE</a></div><div class="ttdeci">#define DOKAN_OPTION_CASE_SENSITIVE</div><div class="ttdef"><b>Definition</b> dokan.h:583</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_gaec347fdb574bc347ace4de85ea513978"><div class="ttname"><a href="#gaec347fdb574bc347ace4de85ea513978">DOKAN_OPTION_WRITE_PROTECT</a></div><div class="ttdeci">#define DOKAN_OPTION_WRITE_PROTECT</div><div class="ttdef"><b>Definition</b> dokan.h:490</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_gaf32d886fd9e36727667e27a1ca4c3285"><div class="ttname"><a href="#gaf32d886fd9e36727667e27a1ca4c3285">DOKAN_OPTION_MOUNT_MANAGER</a></div><div class="ttdeci">#define DOKAN_OPTION_MOUNT_MANAGER</div><div class="ttdef"><b>Definition</b> dokan.h:541</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_gaf4d7082d382e5befb22856c0eef38307"><div class="ttname"><a href="#gaf4d7082d382e5befb22856c0eef38307">DOKAN_OPTION_DISPATCH_DRIVER_LOGS</a></div><div class="ttdeci">#define DOKAN_OPTION_DISPATCH_DRIVER_LOGS</div><div class="ttdef"><b>Definition</b> dokan.h:594</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_gaf8f08ccb6a670c4d24b32ce02fea3855"><div class="ttname"><a href="#gaf8f08ccb6a670c4d24b32ce02fea3855">DOKAN_OPTION_POSIX_UNLINK_RENAME</a></div><div class="ttdeci">#define DOKAN_OPTION_POSIX_UNLINK_RENAME</div><div class="ttdef"><b>Definition</b> dokan.h:619</div></div>
+<div class="ttc" id="agroup___d_o_k_a_n___o_p_t_i_o_n_html_gafeb9b73b1fe996d45290c3fc4d80562c"><div class="ttname"><a href="#gafeb9b73b1fe996d45290c3fc4d80562c">DOKAN_OPTION_CURRENT_SESSION</a></div><div class="ttdeci">#define DOKAN_OPTION_CURRENT_SESSION</div><div class="ttdef"><b>Definition</b> dokan.h:562</div></div>
+</div><!-- fragment --><p>Bitmask of all standard <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html" title="DOKAN_OPTION">DOKAN_OPTION</a> flags defined in this header (bits 0..13). Standard bits in 14..55 outside this mask are rejected by <a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a> with <a class="el" href="group___dokan_main_result.html#gac67a85329f753cc1e457b36a6a83b507" title="DOKAN_INVALID_PARAMETER_ERROR">DOKAN_INVALID_PARAMETER_ERROR</a>. </p>
 
 </div>
 </div>

@@ -115,28 +115,40 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a
 </div><!--header-->
 <div class="contents">
 
-<p>Dokan mount options used to describe Dokan device behavior.  
+<p>Extensible Dokan mount options describing Dokan device behavior.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="dokan_8h_source.html">dokan.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
-<tr class="memitem:a3a1a0f2bd42381d5eb6f53d82d473959" id="r_a3a1a0f2bd42381d5eb6f53d82d473959"><td class="memItemLeft">USHORT&#160;</td><td class="memItemRight"><a class="el" href="#a3a1a0f2bd42381d5eb6f53d82d473959">Version</a></td></tr>
-<tr class="memitem:a877c4897df1b4eebff31e2df33fba0c2" id="r_a877c4897df1b4eebff31e2df33fba0c2"><td class="memItemLeft">BOOLEAN&#160;</td><td class="memItemRight"><a class="el" href="#a877c4897df1b4eebff31e2df33fba0c2">SingleThread</a></td></tr>
+<tr class="memitem:a1d7999c42f6c166d9240ad34bbd2a012" id="r_a1d7999c42f6c166d9240ad34bbd2a012"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a1d7999c42f6c166d9240ad34bbd2a012">StructSize</a></td></tr>
+<tr class="memitem:a918f55cae888c541b758a10a92be476b" id="r_a918f55cae888c541b758a10a92be476b"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a918f55cae888c541b758a10a92be476b">Version</a></td></tr>
 <tr class="memitem:aaab543510528f3d923ca3c54496a4550" id="r_aaab543510528f3d923ca3c54496a4550"><td class="memItemLeft">ULONG64&#160;</td><td class="memItemRight"><a class="el" href="#aaab543510528f3d923ca3c54496a4550">Options</a></td></tr>
 <tr class="memitem:aa981b36304c68c9084a7d25a18b0a29c" id="r_aa981b36304c68c9084a7d25a18b0a29c"><td class="memItemLeft">ULONG64&#160;</td><td class="memItemRight"><a class="el" href="#aa981b36304c68c9084a7d25a18b0a29c">GlobalContext</a></td></tr>
-<tr class="memitem:ac49f11c1c4e5a77df498fc8880cf9f2b" id="r_ac49f11c1c4e5a77df498fc8880cf9f2b"><td class="memItemLeft">LPCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#ac49f11c1c4e5a77df498fc8880cf9f2b">MountPoint</a></td></tr>
-<tr class="memitem:afa11cd3d0e4af28ec8d7e2577953df69" id="r_afa11cd3d0e4af28ec8d7e2577953df69"><td class="memItemLeft">LPCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#afa11cd3d0e4af28ec8d7e2577953df69">UNCName</a></td></tr>
+<tr class="memitem:a0ba7aa068b4519af62fb86dbb5ecbc77" id="r_a0ba7aa068b4519af62fb86dbb5ecbc77"><td class="memItemLeft">ULONG64&#160;</td><td class="memItemRight"><a class="el" href="#a0ba7aa068b4519af62fb86dbb5ecbc77">RequestedFeatures</a></td></tr>
+<tr class="memitem:af7f83470da27dc1078eebbc17e84681f" id="r_af7f83470da27dc1078eebbc17e84681f"><td class="memItemLeft">ULONG64&#160;</td><td class="memItemRight"><a class="el" href="#af7f83470da27dc1078eebbc17e84681f">RequiredFeatures</a></td></tr>
 <tr class="memitem:ad953734dbc1baf170937eec8c1b4228b" id="r_ad953734dbc1baf170937eec8c1b4228b"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#ad953734dbc1baf170937eec8c1b4228b">Timeout</a></td></tr>
 <tr class="memitem:a7d264c4d23e3a1ab6068e93cf0530bfa" id="r_a7d264c4d23e3a1ab6068e93cf0530bfa"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a7d264c4d23e3a1ab6068e93cf0530bfa">AllocationUnitSize</a></td></tr>
 <tr class="memitem:af32958deda4f26862bed52b654de9f94" id="r_af32958deda4f26862bed52b654de9f94"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#af32958deda4f26862bed52b654de9f94">SectorSize</a></td></tr>
 <tr class="memitem:a18dc71b53604ad9b71e1fa690707455d" id="r_a18dc71b53604ad9b71e1fa690707455d"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a18dc71b53604ad9b71e1fa690707455d">VolumeSecurityDescriptorLength</a></td></tr>
-<tr class="memitem:afb775f1b1063969bed1420353a5092d5" id="r_afb775f1b1063969bed1420353a5092d5"><td class="memItemLeft">CHAR&#160;</td><td class="memItemRight"><a class="el" href="#afb775f1b1063969bed1420353a5092d5">VolumeSecurityDescriptor</a> [<a class="el" href="group___dokan.html#ga865710c4d7c8cb69aab3a847ac648866">VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE</a>]</td></tr>
+<tr class="memitem:af26bf81bad6c189d7b87b5cbe7638c6a" id="r_af26bf81bad6c189d7b87b5cbe7638c6a"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#af26bf81bad6c189d7b87b5cbe7638c6a">LogLevel</a></td></tr>
+<tr class="memitem:a877c4897df1b4eebff31e2df33fba0c2" id="r_a877c4897df1b4eebff31e2df33fba0c2"><td class="memItemLeft">BOOLEAN&#160;</td><td class="memItemRight"><a class="el" href="#a877c4897df1b4eebff31e2df33fba0c2">SingleThread</a></td></tr>
+<tr class="memitem:a704433bb7c788dd4d5d5648a66957181" id="r_a704433bb7c788dd4d5d5648a66957181"><td class="memItemLeft">UCHAR&#160;</td><td class="memItemRight"><a class="el" href="#a704433bb7c788dd4d5d5648a66957181">Reserved0</a> [3]</td></tr>
+<tr class="memitem:ac49f11c1c4e5a77df498fc8880cf9f2b" id="r_ac49f11c1c4e5a77df498fc8880cf9f2b"><td class="memItemLeft">LPCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#ac49f11c1c4e5a77df498fc8880cf9f2b">MountPoint</a></td></tr>
+<tr class="memitem:afa11cd3d0e4af28ec8d7e2577953df69" id="r_afa11cd3d0e4af28ec8d7e2577953df69"><td class="memItemLeft">LPCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#afa11cd3d0e4af28ec8d7e2577953df69">UNCName</a></td></tr>
+<tr class="memitem:aca1fd891e349edc8b39a300d28fc6206" id="r_aca1fd891e349edc8b39a300d28fc6206"><td class="memItemLeft">const void *&#160;</td><td class="memItemRight"><a class="el" href="#aca1fd891e349edc8b39a300d28fc6206">VolumeSecurityDescriptor</a></td></tr>
+<tr class="memitem:a991ea8740ee3767861ab7d5e8be566ef" id="r_a991ea8740ee3767861ab7d5e8be566ef"><td class="memItemLeft"><a class="el" href="dokan_8h.html#aa41ca8d69366994de245143e283277f0">DOKAN_LOG_CALLBACK</a>&#160;</td><td class="memItemRight"><a class="el" href="#a991ea8740ee3767861ab7d5e8be566ef">LogCallback</a></td></tr>
+<tr class="memitem:a56d787a950ad5cbc51cdf58847eba97f" id="r_a56d787a950ad5cbc51cdf58847eba97f"><td class="memItemLeft">PVOID&#160;</td><td class="memItemRight"><a class="el" href="#a56d787a950ad5cbc51cdf58847eba97f">LogContext</a></td></tr>
+<tr class="memitem:ad2cc3ecb2d740bb066c4ba76afcdd379" id="r_ad2cc3ecb2d740bb066c4ba76afcdd379"><td class="memItemLeft">PVOID&#160;</td><td class="memItemRight"><a class="el" href="#ad2cc3ecb2d740bb066c4ba76afcdd379">ReservedPtr</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Dokan mount options used to describe Dokan device behavior. </p>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="Mount a new Dokan Volume.">DokanMain</a> </dd></dl>
+<div class="textblock"><p>Extensible Dokan mount options describing Dokan device behavior. </p>
+<p>Zero-initialize this structure and set <a class="el" href="#a1d7999c42f6c166d9240ad34bbd2a012" title="DOKAN_OPTIONS::StructSize">DOKAN_OPTIONS::StructSize</a> to <code>sizeof(DOKAN_OPTIONS)</code>. Callers compiled against a newer 3.x header may pass a larger <a class="el" href="#a1d7999c42f6c166d9240ad34bbd2a012" title="DOKAN_OPTIONS::StructSize">DOKAN_OPTIONS::StructSize</a> that is a multiple of 8 bytes provided every trailing byte in <span class="tt">[sizeof(DOKAN_OPTIONS), <a class="el" href="#a1d7999c42f6c166d9240ad34bbd2a012">StructSize</a>)</span> is zero.</p>
+<p><a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a> and <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a> never mutate the caller's structure and deep-copy it (including <a class="el" href="#ac49f11c1c4e5a77df498fc8880cf9f2b" title="DOKAN_OPTIONS::MountPoint">DOKAN_OPTIONS::MountPoint</a>, <a class="el" href="#afa11cd3d0e4af28ec8d7e2577953df69" title="DOKAN_OPTIONS::UNCName">DOKAN_OPTIONS::UNCName</a>, and <a class="el" href="#aca1fd891e349edc8b39a300d28fc6206" title="DOKAN_OPTIONS::VolumeSecurityDescriptor">DOKAN_OPTIONS::VolumeSecurityDescriptor</a>) into a library-owned snapshot. Callbacks borrow that shared, read-only snapshot via <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a828c70044de9d74b50bcbfcff5e80ca7" title="DOKAN_FILE_INFO::DokanOptions">DOKAN_FILE_INFO::DokanOptions</a> (never the caller's original pointer) and must not mutate or free it or its referenced buffers; its <a class="el" href="#a1d7999c42f6c166d9240ad34bbd2a012" title="DOKAN_OPTIONS::StructSize">DOKAN_OPTIONS::StructSize</a> is normalized to the loaded library's <code>sizeof(DOKAN_OPTIONS)</code> and <a class="el" href="#af32958deda4f26862bed52b654de9f94" title="DOKAN_OPTIONS::SectorSize">DOKAN_OPTIONS::SectorSize</a> / <a class="el" href="#a7d264c4d23e3a1ab6068e93cf0530bfa" title="DOKAN_OPTIONS::AllocationUnitSize">DOKAN_OPTIONS::AllocationUnitSize</a> are resolved to their effective non-zero defaults.</p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="Mount a new Dokan Volume.">DokanMain</a> </dd>
+<dd>
+<a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="Mount a new Dokan Volume.">DokanCreateFileSystem</a> </dd></dl>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
 <a id="a7d264c4d23e3a1ab6068e93cf0530bfa" name="a7d264c4d23e3a1ab6068e93cf0530bfa"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7d264c4d23e3a1ab6068e93cf0530bfa">&#9670;&#160;</a></span>AllocationUnitSize</h2>
@@ -149,7 +161,7 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Allocation Unit Size of the volume. This will affect the file size. </p>
+<p>Allocation unit (cluster) size of the volume, in bytes. Setting <code>0</code> selects the default (<code>512</code>, or the resolved <a class="el" href="#af32958deda4f26862bed52b654de9f94" title="SectorSize">SectorSize</a> when <a class="el" href="#af32958deda4f26862bed52b654de9f94" title="SectorSize">SectorSize</a> is non-zero). Non-zero values must be a power of two in <span class="tt">[512, 33554432]</span> (512 B to 32 MiB) and at least the resolved <a class="el" href="#af32958deda4f26862bed52b654de9f94" title="SectorSize">SectorSize</a>; invalid values fail with <a class="el" href="group___dokan_main_result.html#gac67a85329f753cc1e457b36a6a83b507" title="DOKAN_INVALID_PARAMETER_ERROR">DOKAN_INVALID_PARAMETER_ERROR</a> (<code>ERROR_INVALID_PARAMETER</code>) without mutating the caller's structure. </p>
 
 </div>
 </div>
@@ -164,7 +176,52 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>FileSystem can store anything here. </p>
+<p>Opaque caller-defined value stored on the mount snapshot. </p>
+
+</div>
+</div>
+<a id="a991ea8740ee3767861ab7d5e8be566ef" name="a991ea8740ee3767861ab7d5e8be566ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a991ea8740ee3767861ab7d5e8be566ef">&#9670;&#160;</a></span>LogCallback</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="dokan_8h.html#aa41ca8d69366994de245143e283277f0">DOKAN_LOG_CALLBACK</a> PDOKAN_OPTIONS::LogCallback</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Optional per-instance log callback, or <code>NULL</code> to fall back to the process-default sink registered with <a class="el" href="group___dokan.html#gadd3a76fbb17f830a10acd10e8fb8ad7f" title="DokanInit">DokanInit</a> (with <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#gacef5c6461b9827136e85b7d5967aff31" title="DOKAN_OPTION_STDERR">DOKAN_OPTION_STDERR</a> selecting <code>stderr</code> on the built-in sink when <a class="el" href="struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html#a38d117e3c2b4c3a24d9e05960ae3556f" title="DOKAN_INIT_OPTIONS::LogCallback">DOKAN_INIT_OPTIONS::LogCallback</a> is also <code>NULL</code>). See <a class="el" href="dokan_8h.html#aa41ca8d69366994de245143e283277f0" title="DOKAN_LOG_CALLBACK">DOKAN_LOG_CALLBACK</a> for threading, re-entrancy, and lifetime rules. </p>
+
+</div>
+</div>
+<a id="a56d787a950ad5cbc51cdf58847eba97f" name="a56d787a950ad5cbc51cdf58847eba97f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56d787a950ad5cbc51cdf58847eba97f">&#9670;&#160;</a></span>LogContext</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">PVOID PDOKAN_OPTIONS::LogContext</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Opaque caller context forwarded to <a class="el" href="#a991ea8740ee3767861ab7d5e8be566ef" title="DOKAN_OPTIONS::LogCallback">DOKAN_OPTIONS::LogCallback</a>, or <code>NULL</code>. Ignored when <a class="el" href="#a991ea8740ee3767861ab7d5e8be566ef" title="DOKAN_OPTIONS::LogCallback">DOKAN_OPTIONS::LogCallback</a> is <code>NULL</code>. </p>
+
+</div>
+</div>
+<a id="af26bf81bad6c189d7b87b5cbe7638c6a" name="af26bf81bad6c189d7b87b5cbe7638c6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af26bf81bad6c189d7b87b5cbe7638c6a">&#9670;&#160;</a></span>LogLevel</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG PDOKAN_OPTIONS::LogLevel</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Maximum <a class="el" href="group___d_o_k_a_n___l_o_g___l_e_v_e_l.html" title="DOKAN_LOG_LEVEL">DOKAN_LOG_LEVEL</a> severity emitted for this mount instance. <a class="el" href="group___d_o_k_a_n___l_o_g___l_e_v_e_l.html#gac754f0b1559e6090da89dbf1c1680172" title="DOKAN_LOG_LEVEL_DEFAULT">DOKAN_LOG_LEVEL_DEFAULT</a> (<code>0</code>) selects <a class="el" href="group___d_o_k_a_n___l_o_g___l_e_v_e_l.html#ga6018c5e1f8b334e2850d0fe3467cad10" title="DOKAN_LOG_LEVEL_DEBUG">DOKAN_LOG_LEVEL_DEBUG</a> when <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga9892226236c01bb264d701023cfc539b" title="DOKAN_OPTION_DEBUG">DOKAN_OPTION_DEBUG</a> is set (or when <a class="el" href="#a991ea8740ee3767861ab7d5e8be566ef" title="DOKAN_OPTIONS::LogCallback">DOKAN_OPTIONS::LogCallback</a> is <code>NULL</code> and <a class="el" href="group___d_o_k_a_n___i_n_i_t___f_l_a_g.html#gae7627a98c8b97b46a2f7e2c2b9a0124f" title="DOKAN_INIT_FLAG_DEBUG">DOKAN_INIT_FLAG_DEBUG</a> is set on the process-default sink), and <a class="el" href="group___d_o_k_a_n___l_o_g___l_e_v_e_l.html#ga264017ad116d306953c2db5e0b27e94e" title="DOKAN_LOG_LEVEL_INFO">DOKAN_LOG_LEVEL_INFO</a> otherwise. Explicit values from <a class="el" href="group___d_o_k_a_n___l_o_g___l_e_v_e_l.html#ga481f42d38f9b754797332f7c533d53a2" title="DOKAN_LOG_LEVEL_ERROR">DOKAN_LOG_LEVEL_ERROR</a> through <a class="el" href="group___d_o_k_a_n___l_o_g___l_e_v_e_l.html#ga6018c5e1f8b334e2850d0fe3467cad10" title="DOKAN_LOG_LEVEL_DEBUG">DOKAN_LOG_LEVEL_DEBUG</a> override both <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga9892226236c01bb264d701023cfc539b" title="DOKAN_OPTION_DEBUG">DOKAN_OPTION_DEBUG</a> and <a class="el" href="group___d_o_k_a_n___i_n_i_t___f_l_a_g.html#gae7627a98c8b97b46a2f7e2c2b9a0124f" title="DOKAN_INIT_FLAG_DEBUG">DOKAN_INIT_FLAG_DEBUG</a>. Values above <a class="el" href="group___d_o_k_a_n___l_o_g___l_e_v_e_l.html#ga6018c5e1f8b334e2850d0fe3467cad10" title="DOKAN_LOG_LEVEL_DEBUG">DOKAN_LOG_LEVEL_DEBUG</a> are rejected with <a class="el" href="group___dokan_main_result.html#gac67a85329f753cc1e457b36a6a83b507" title="DOKAN_INVALID_PARAMETER_ERROR">DOKAN_INVALID_PARAMETER_ERROR</a>. </p>
 
 </div>
 </div>
@@ -179,9 +236,10 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Mount point. It can be a drive letter like <code>"M:\\" (or \c "M:" / \c "M")
-or an existing empty folder path matching \c "X:\subpath" (such as
-\c "C:\mount\dokan") on an NTFS partition without \c "</code>.." segments. </p>
+<p>Non-empty NUL-terminated mount point (up to <span class="tt">MAX_PATH - 1</span> wide characters; deep-copied during mount). May be a drive letter such as <code>"M:\\" (or
+\c "M:" / \c "M") or an existing empty folder path matching
+\c "X:\subpath" (such as \c "C:\mount\dokan") on an NTFS partition
+without \c "</code>.." segments. Empty or <code>NULL</code> values are rejected with <a class="el" href="group___dokan_main_result.html#gaa4e3c675c622d5f861eb705293aad5a5" title="DOKAN_MOUNT_POINT_ERROR">DOKAN_MOUNT_POINT_ERROR</a>. </p>
 
 </div>
 </div>
@@ -196,7 +254,67 @@ or an existing empty folder path matching \c "X:\subpath" (such as
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Features enabled for the mount. See <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html" title="DOKAN_OPTION">DOKAN_OPTION</a>. </p>
+<p>Option flags enabled for the mount. See <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html" title="DOKAN_OPTION">DOKAN_OPTION</a>. Unknown standard bits (outside <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga147c111c831f67c9e6eb6c22bfe56a19" title="DOKAN_OPTION_VALID_STANDARD_MASK">DOKAN_OPTION_VALID_STANDARD_MASK</a> and <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga3d311e85839408cb49b252af1c7fb2cd" title="DOKAN_OPTION_PRIVATE_MASK">DOKAN_OPTION_PRIVATE_MASK</a>) are rejected with <a class="el" href="group___dokan_main_result.html#gac67a85329f753cc1e457b36a6a83b507" title="DOKAN_INVALID_PARAMETER_ERROR">DOKAN_INVALID_PARAMETER_ERROR</a>. </p>
+
+</div>
+</div>
+<a id="a0ba7aa068b4519af62fb86dbb5ecbc77" name="a0ba7aa068b4519af62fb86dbb5ecbc77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ba7aa068b4519af62fb86dbb5ecbc77">&#9670;&#160;</a></span>RequestedFeatures</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG64 PDOKAN_OPTIONS::RequestedFeatures</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Bitmask of <a class="el" href="group___d_o_k_a_n___f_e_a_t_u_r_e.html" title="DOKAN_FEATURE">DOKAN_FEATURE</a> bits requested for the mount. Standard bits (0..55) are intersected with the features supported by both the loaded library and the loaded kernel driver; unsupported optional standard bits remain inactive without failing the mount. Query the negotiated mask via <a class="el" href="group___dokan.html#gadd5687ad222860b6db2b35e3f715986b" title="DokanGetActiveFeatures">DokanGetActiveFeatures</a>. Bits in <a class="el" href="group___d_o_k_a_n___f_e_a_t_u_r_e.html#ga233a76ee36b68316e056334efff1b9e9" title="DOKAN_FEATURE_PRIVATE_MASK">DOKAN_FEATURE_PRIVATE_MASK</a> are forwarded unchanged to the kernel mount request. </p>
+
+</div>
+</div>
+<a id="af7f83470da27dc1078eebbc17e84681f" name="af7f83470da27dc1078eebbc17e84681f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7f83470da27dc1078eebbc17e84681f">&#9670;&#160;</a></span>RequiredFeatures</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG64 PDOKAN_OPTIONS::RequiredFeatures</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Bitmask of <a class="el" href="group___d_o_k_a_n___f_e_a_t_u_r_e.html" title="DOKAN_FEATURE">DOKAN_FEATURE</a> bits required for the mount. Standard bits (0..55) must be a subset of the standard bits in <a class="el" href="#a0ba7aa068b4519af62fb86dbb5ecbc77" title="RequestedFeatures">RequestedFeatures</a> (otherwise rejected with <a class="el" href="group___dokan_main_result.html#gac67a85329f753cc1e457b36a6a83b507" title="DOKAN_INVALID_PARAMETER_ERROR">DOKAN_INVALID_PARAMETER_ERROR</a> and <code>ERROR_INVALID_PARAMETER</code>). If any required standard bit is not supported by both the loaded library and the loaded kernel driver, the mount fails with <a class="el" href="group___dokan_main_result.html#ga3c992a2eff4303b57de60b5001d0125a" title="DOKAN_START_ERROR">DOKAN_START_ERROR</a> and <code>ERROR_NOT_SUPPORTED</code>. Bits in <a class="el" href="group___d_o_k_a_n___f_e_a_t_u_r_e.html#ga233a76ee36b68316e056334efff1b9e9" title="DOKAN_FEATURE_PRIVATE_MASK">DOKAN_FEATURE_PRIVATE_MASK</a> are excluded from standard checks and forwarded unchanged to the kernel mount request. </p>
+
+</div>
+</div>
+<a id="a704433bb7c788dd4d5d5648a66957181" name="a704433bb7c788dd4d5d5648a66957181"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a704433bb7c788dd4d5d5648a66957181">&#9670;&#160;</a></span>Reserved0</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">UCHAR PDOKAN_OPTIONS::Reserved0[3]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Reserved for future 3.x use. All three bytes must be <code>0</code>. </p>
+
+</div>
+</div>
+<a id="ad2cc3ecb2d740bb066c4ba76afcdd379" name="ad2cc3ecb2d740bb066c4ba76afcdd379"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2cc3ecb2d740bb066c4ba76afcdd379">&#9670;&#160;</a></span>ReservedPtr</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">PVOID PDOKAN_OPTIONS::ReservedPtr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Reserved pointer for future 3.x use (keeps an even pointer count). Must be <code>NULL</code>. </p>
 
 </div>
 </div>
@@ -211,7 +329,7 @@ or an existing empty folder path matching \c "X:\subpath" (such as
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Sector Size of the volume. This will affect the file size. </p>
+<p>Sector size of the volume, in bytes. Setting <code>0</code> selects the default (<code>512</code>). Non-zero values must be a power of two in <span class="tt">[512, 32768]</span>; invalid values fail with <a class="el" href="group___dokan_main_result.html#gac67a85329f753cc1e457b36a6a83b507" title="DOKAN_INVALID_PARAMETER_ERROR">DOKAN_INVALID_PARAMETER_ERROR</a> (<code>ERROR_INVALID_PARAMETER</code>) without mutating the caller's structure. </p>
 
 </div>
 </div>
@@ -226,7 +344,22 @@ or an existing empty folder path matching \c "X:\subpath" (such as
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Only use a single thread to process events. This is highly not recommended as can easily create a bottleneck. </p>
+<p>Only use a single thread to process events. This is strongly discouraged because it can easily create a bottleneck. </p>
+
+</div>
+</div>
+<a id="a1d7999c42f6c166d9240ad34bbd2a012" name="a1d7999c42f6c166d9240ad34bbd2a012"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d7999c42f6c166d9240ad34bbd2a012">&#9670;&#160;</a></span>StructSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG PDOKAN_OPTIONS::StructSize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Size of this structure, in bytes. Must be at least <a class="el" href="dokan_8h.html#a27589f41bf45337dcf35d32dca06f9ec" title="DOKAN_OPTIONS_V3_0_SIZE">DOKAN_OPTIONS_V3_0_SIZE</a> and a multiple of 8. </p>
 
 </div>
 </div>
@@ -243,7 +376,7 @@ or an existing empty folder path matching \c "X:\subpath" (such as
 </div><div class="memdoc">
 <p>Maximum time, in milliseconds, that the driver waits for each pending request to complete before timing it out.</p>
 <p>Setting <code>0</code> selects <a class="el" href="group___dokan.html#ga7c8d3caf53ac75bf002b32797bf02b36" title="DOKAN_IRP_TIMEOUT_DEFAULT_MS">DOKAN_IRP_TIMEOUT_DEFAULT_MS</a> (15000 ms). Non-zero values are clamped by the driver to [<a class="el" href="group___dokan.html#ga5d44f2150dfb8f26ac42bd40ca245ff9" title="DOKAN_IRP_TIMEOUT_MIN_MS">DOKAN_IRP_TIMEOUT_MIN_MS</a>, <a class="el" href="group___dokan.html#ga3aace8c75654d85e22d5499a260d2172" title="DOKAN_IRP_TIMEOUT_MAX_MS">DOKAN_IRP_TIMEOUT_MAX_MS</a>] (15000 to 300000 ms). For an individual in-flight request, <a class="el" href="group___dokan.html#ga669d93c98a4ee1f029d1ba845e0a2b3e" title="DokanResetTimeout">DokanResetTimeout</a> replaces the pending deadline with a new interval measured from the time of the call, capped at <a class="el" href="group___dokan.html#ga3aace8c75654d85e22d5499a260d2172" title="DOKAN_IRP_TIMEOUT_MAX_MS">DOKAN_IRP_TIMEOUT_MAX_MS</a> with no <a class="el" href="group___dokan.html#ga5d44f2150dfb8f26ac42bd40ca245ff9" title="DOKAN_IRP_TIMEOUT_MIN_MS">DOKAN_IRP_TIMEOUT_MIN_MS</a> floor (so a smaller value can shorten the remaining timeout); it requires a driver built with <code>DOKAN_ENABLE_OPTIONAL_FSCTLS</code> enabled (the default).</p>
-<p>When a request times out, the driver cancels that pending request (completing it with <code>STATUS_INSUFFICIENT_RESOURCES</code>, except <code>IRP_MJ_CLEANUP</code>, which still completes with <code>STATUS_SUCCESS</code> after tearing down local handle state). Once the mount's keepalive handle is active (activated automatically by <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a> and <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a>), a timed-out request does not unmount the volume; automatic unmount occurs when the keepalive handle closes (for example, on process exit) or if a request times out before the keepalive handle is activated (including when keepalive activation failed). </p>
+<p>When a request times out, the driver cancels that pending request (completing it with <code>STATUS_INSUFFICIENT_RESOURCES</code>, except <code>IRP_MJ_CLEANUP</code>, which still completes with <code>STATUS_SUCCESS</code> after tearing down local handle state). Once the mount's keepalive handle is active (activated automatically by <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a> and <a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a>), a timed-out request does not unmount the volume; automatic unmount occurs when the keepalive handle closes (for example, on process exit) or if a request times out before the keepalive handle is activated (including when keepalive activation failed). </p>
 
 </div>
 </div>
@@ -258,37 +391,38 @@ or an existing empty folder path matching \c "X:\subpath" (such as
         </tr>
       </table>
 </div><div class="memdoc">
-<p>UNC Name for the Network Redirector. Must be non-<code>NULL</code> for <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a> drive-letter mounts (pass <span class="tt">L""</span> to omit MUP UNC registration). A non-empty value on a network mount registers a machine-global MUP provider and requires a privileged caller even when <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a> is set; see <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a>. </p><dl class="section see"><dt>See also</dt><dd><a href="https://msdn.microsoft.com/en-us/library/windows/hardware/ff556761(v=vs.85).aspx">Support for UNC Naming</a> </dd></dl>
+<p>Optional NUL-terminated UNC name for the Network Redirector (up to 63 wide characters; deep-copied during mount). Must be non-<code>NULL</code> for <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a> drive-letter mounts (pass <span class="tt">L""</span> to omit MUP UNC registration), and must be <code>NULL</code> or <span class="tt">L""</span> when <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a> is not set. A non-empty value on a network mount registers a machine-global MUP provider and requires a privileged caller even when <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#gafeb9b73b1fe996d45290c3fc4d80562c" title="DOKAN_OPTION_CURRENT_SESSION">DOKAN_OPTION_CURRENT_SESSION</a> is set; see <a class="el" href="group___d_o_k_a_n___o_p_t_i_o_n.html#ga6db515a2ec6fd8e19ac98be3aab75a31" title="DOKAN_OPTION_NETWORK">DOKAN_OPTION_NETWORK</a>. </p><dl class="section see"><dt>See also</dt><dd><a href="https://msdn.microsoft.com/en-us/library/windows/hardware/ff556761(v=vs.85).aspx">Support for UNC Naming</a> </dd></dl>
 
 </div>
 </div>
-<a id="a3a1a0f2bd42381d5eb6f53d82d473959" name="a3a1a0f2bd42381d5eb6f53d82d473959"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3a1a0f2bd42381d5eb6f53d82d473959">&#9670;&#160;</a></span>Version</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">USHORT PDOKAN_OPTIONS::Version</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Version of the Dokan features requested without dots (version "123" is equal to Dokan version 1.2.3). </p>
-
-</div>
-</div>
-<a id="afb775f1b1063969bed1420353a5092d5" name="afb775f1b1063969bed1420353a5092d5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afb775f1b1063969bed1420353a5092d5">&#9670;&#160;</a></span>VolumeSecurityDescriptor</h2>
+<a id="a918f55cae888c541b758a10a92be476b" name="a918f55cae888c541b758a10a92be476b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a918f55cae888c541b758a10a92be476b">&#9670;&#160;</a></span>Version</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">CHAR PDOKAN_OPTIONS::VolumeSecurityDescriptor[<a class="el" href="group___dokan.html#ga865710c4d7c8cb69aab3a847ac648866">VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE</a>]</td>
+          <td class="memname">ULONG PDOKAN_OPTIONS::Version</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Optional Volume Security descriptor. See <a href="https://docs.microsoft.com/en-us/windows/win32/api/securitybaseapi/nf-securitybaseapi-initializesecuritydescriptor">InitializeSecurityDescriptor</a> </p>
+<p>Packed Dokan API version requested by the caller (set to <a class="el" href="group___dokan.html#ga62a8c5e57382c969e686a040e7cd4bf2" title="DOKAN_VERSION">DOKAN_VERSION</a> or build with <a class="el" href="group___dokan.html#gab09dfb43792cfadb5178c3c72aa73814" title="DOKAN_MAKE_VERSION">DOKAN_MAKE_VERSION</a>). Must have major version <code>3</code> and be at least <a class="el" href="group___dokan.html#gaab6d243f4854d0162867d2b6940e004b" title="DOKAN_MINIMUM_COMPATIBLE_VERSION">DOKAN_MINIMUM_COMPATIBLE_VERSION</a>; newer <code>3.x</code> minor and patch versions are accepted and governed by <a class="el" href="#a1d7999c42f6c166d9240ad34bbd2a012" title="DOKAN_OPTIONS::StructSize">DOKAN_OPTIONS::StructSize</a> and <a class="el" href="#af7f83470da27dc1078eebbc17e84681f" title="DOKAN_OPTIONS::RequiredFeatures">DOKAN_OPTIONS::RequiredFeatures</a>. </p>
+
+</div>
+</div>
+<a id="aca1fd891e349edc8b39a300d28fc6206" name="aca1fd891e349edc8b39a300d28fc6206"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca1fd891e349edc8b39a300d28fc6206">&#9670;&#160;</a></span>VolumeSecurityDescriptor</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const void* PDOKAN_OPTIONS::VolumeSecurityDescriptor</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Optional pointer to a self-relative <code>SECURITY_DESCRIPTOR</code> (<code>SE_SELF_RELATIVE</code>) of <a class="el" href="#a18dc71b53604ad9b71e1fa690707455d" title="VolumeSecurityDescriptorLength">VolumeSecurityDescriptorLength</a> bytes (at most <a class="el" href="group___dokan.html#ga865710c4d7c8cb69aab3a847ac648866" title="VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE">VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE</a> = 16384 bytes), deep-copied during <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a> and <a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a>. Must be <code>NULL</code> if and only if <a class="el" href="#a18dc71b53604ad9b71e1fa690707455d" title="VolumeSecurityDescriptorLength">VolumeSecurityDescriptorLength</a> is <code>0</code> (a mismatch fails with <a class="el" href="group___dokan_main_result.html#gac67a85329f753cc1e457b36a6a83b507" title="DOKAN_INVALID_PARAMETER_ERROR">DOKAN_INVALID_PARAMETER_ERROR</a> and <code>ERROR_INVALID_PARAMETER</code>).</p>
+<p>When non-<code>NULL</code>, the descriptor must be a valid self-relative security descriptor containing a present, non-<code>NULL</code> DACL. Descriptors without <code>SE_DACL_PRESENT</code> or with a <code>NULL</code> DACL are rejected with <a class="el" href="group___dokan_main_result.html#gac67a85329f753cc1e457b36a6a83b507" title="DOKAN_INVALID_PARAMETER_ERROR">DOKAN_INVALID_PARAMETER_ERROR</a> and <code>ERROR_INVALID_SECURITY_DESCR</code>; callers wanting permissive access must pass an explicit DACL such as <span class="tt">D:(A;;GA;;;WD)</span>. Only the DACL is applied to the volume device; <code>Owner</code>, <code>Group</code>, and <code>SACL</code> components are accepted (when structurally valid) and ignored. </p>
 
 </div>
 </div>
@@ -303,7 +437,7 @@ or an existing empty folder path matching \c "X:\subpath" (such as
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Length of the optional VolumeSecurityDescriptor provided. Set 0 will disable the option. </p>
+<p>Length, in bytes, of the optional self-relative security descriptor pointed to by <a class="el" href="#aca1fd891e349edc8b39a300d28fc6206" title="VolumeSecurityDescriptor">VolumeSecurityDescriptor</a>. Must be <code>0</code> if and only if <a class="el" href="#aca1fd891e349edc8b39a300d28fc6206" title="VolumeSecurityDescriptor">VolumeSecurityDescriptor</a> is <code>NULL</code>; when non-zero, must be between <code>sizeof(SECURITY_DESCRIPTOR_RELATIVE)</code> and <a class="el" href="group___dokan.html#ga865710c4d7c8cb69aab3a847ac648866" title="VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE">VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE</a> inclusive (20 to 16384 bytes). </p>
 
 </div>
 </div>

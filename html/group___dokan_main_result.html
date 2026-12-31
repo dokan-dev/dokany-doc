@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('group___dokan_
 </div><!--header-->
 <div class="contents">
 
-<p>Status codes returned by <a class="el" href="group___dokan.html#gadd3a76fbb17f830a10acd10e8fb8ad7f" title="DokanInit">DokanInit</a>, <a class="el" href="group___dokan.html#gae408f3240f4f07fb13fe112ed9cabdc0" title="DokanShutdown">DokanShutdown</a>, <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a>, and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a>.  
+<p>Status codes returned by <a class="el" href="group___dokan.html#gadd3a76fbb17f830a10acd10e8fb8ad7f" title="DokanInit">DokanInit</a>, <a class="el" href="group___dokan.html#gae408f3240f4f07fb13fe112ed9cabdc0" title="DokanShutdown">DokanShutdown</a>, <a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a>, and <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a>.  
 <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
@@ -133,7 +133,7 @@ Macros</h2></td></tr>
 <tr class="memitem:gae8b56622198d7a13a6ceee13c3cb69f3" id="r_gae8b56622198d7a13a6ceee13c3cb69f3"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gae8b56622198d7a13a6ceee13c3cb69f3">DOKAN_RESOURCE_ERROR</a>&#160;&#160;&#160;(-10)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Status codes returned by <a class="el" href="group___dokan.html#gadd3a76fbb17f830a10acd10e8fb8ad7f" title="DokanInit">DokanInit</a>, <a class="el" href="group___dokan.html#gae408f3240f4f07fb13fe112ed9cabdc0" title="DokanShutdown">DokanShutdown</a>, <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a>, and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a>. </p>
+<div class="textblock"><p>Status codes returned by <a class="el" href="group___dokan.html#gadd3a76fbb17f830a10acd10e8fb8ad7f" title="DokanInit">DokanInit</a>, <a class="el" href="group___dokan.html#gae408f3240f4f07fb13fe112ed9cabdc0" title="DokanShutdown">DokanShutdown</a>, <a class="el" href="group___dokan.html#gac5129b84c1d02a168e77aa47776139c7" title="DokanMain">DokanMain</a>, and <a class="el" href="group___dokan.html#ga8300cee3f2afe7b5fce0f174395cdc76" title="DokanCreateFileSystem">DokanCreateFileSystem</a>. </p>
 </div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="gaedf29630c5e86f527d04b1359920ae2d" name="gaedf29630c5e86f527d04b1359920ae2d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaedf29630c5e86f527d04b1359920ae2d">&#9670;&#160;</a></span>DOKAN_DRIVE_LETTER_ERROR</h2>
@@ -191,7 +191,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>A caller-supplied parameter, <code>StructSize</code>, flag bit, or reserved/trailing field is invalid. Sets <code>GetLastError()</code> to <code>ERROR_INVALID_PARAMETER</code>. </p>
+<p>A caller-supplied parameter, <code>StructSize</code>, flag bit, volume geometry, security descriptor, or reserved/trailing field is invalid. Sets <code>GetLastError()</code> to <code>ERROR_INVALID_PARAMETER</code> (or <code>ERROR_INVALID_SECURITY_DESCR</code> for an invalid non-empty <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#aca1fd891e349edc8b39a300d28fc6206" title="DOKAN_OPTIONS::VolumeSecurityDescriptor">DOKAN_OPTIONS::VolumeSecurityDescriptor</a>). </p>
 
 </div>
 </div>
@@ -296,7 +296,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Dokan mount failed. Requested an incompatible version. </p>
+<p>Dokan mount failed. Requested an incompatible version. Leaves <code>GetLastError()</code> unchanged when <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#a918f55cae888c541b758a10a92be476b" title="DOKAN_OPTIONS::Version">DOKAN_OPTIONS::Version</a> is rejected by the library; on a kernel driver version mismatch, sets <code>GetLastError()</code> to <code>ERROR_REVISION_MISMATCH</code> (or the Win32 error mapped from a non-zero driver failure status). </p>
 
 </div>
 </div>
