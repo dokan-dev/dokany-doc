@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('group___dokan_
 </div><!--header-->
 <div class="contents">
 
-<p><a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a> returns error codes  
+<p>Status codes returned by <a class="el" href="group___dokan.html#gadd3a76fbb17f830a10acd10e8fb8ad7f" title="DokanInit">DokanInit</a>, <a class="el" href="group___dokan.html#gae408f3240f4f07fb13fe112ed9cabdc0" title="DokanShutdown">DokanShutdown</a>, <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a>, and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a>.  
 <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
@@ -128,9 +128,12 @@ Macros</h2></td></tr>
 <tr class="memitem:gadad4e4bf7120e2832a609aa0a49d530a" id="r_gadad4e4bf7120e2832a609aa0a49d530a"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gadad4e4bf7120e2832a609aa0a49d530a">DOKAN_MOUNT_ERROR</a>&#160;&#160;&#160;(-5)</td></tr>
 <tr class="memitem:gaa4e3c675c622d5f861eb705293aad5a5" id="r_gaa4e3c675c622d5f861eb705293aad5a5"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaa4e3c675c622d5f861eb705293aad5a5">DOKAN_MOUNT_POINT_ERROR</a>&#160;&#160;&#160;(-6)</td></tr>
 <tr class="memitem:gafa64d5fa39855a109a3f212fa4edf32c" id="r_gafa64d5fa39855a109a3f212fa4edf32c"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gafa64d5fa39855a109a3f212fa4edf32c">DOKAN_VERSION_ERROR</a>&#160;&#160;&#160;(-7)</td></tr>
+<tr class="memitem:gaf09afb933aa20b0e3ab500535a07c626" id="r_gaf09afb933aa20b0e3ab500535a07c626"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaf09afb933aa20b0e3ab500535a07c626">DOKAN_NOT_INITIALIZED_ERROR</a>&#160;&#160;&#160;(-8)</td></tr>
+<tr class="memitem:gac67a85329f753cc1e457b36a6a83b507" id="r_gac67a85329f753cc1e457b36a6a83b507"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gac67a85329f753cc1e457b36a6a83b507">DOKAN_INVALID_PARAMETER_ERROR</a>&#160;&#160;&#160;(-9)</td></tr>
+<tr class="memitem:gae8b56622198d7a13a6ceee13c3cb69f3" id="r_gae8b56622198d7a13a6ceee13c3cb69f3"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gae8b56622198d7a13a6ceee13c3cb69f3">DOKAN_RESOURCE_ERROR</a>&#160;&#160;&#160;(-10)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p><a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a> <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a> returns error codes </p>
+<div class="textblock"><p>Status codes returned by <a class="el" href="group___dokan.html#gadd3a76fbb17f830a10acd10e8fb8ad7f" title="DokanInit">DokanInit</a>, <a class="el" href="group___dokan.html#gae408f3240f4f07fb13fe112ed9cabdc0" title="DokanShutdown">DokanShutdown</a>, <a class="el" href="group___dokan.html#ga099fb73df80893f9da337a2dd7a6634e" title="DokanMain">DokanMain</a>, and <a class="el" href="group___dokan.html#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a>. </p>
 </div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="gaedf29630c5e86f527d04b1359920ae2d" name="gaedf29630c5e86f527d04b1359920ae2d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaedf29630c5e86f527d04b1359920ae2d">&#9670;&#160;</a></span>DOKAN_DRIVE_LETTER_ERROR</h2>
@@ -177,6 +180,21 @@ Macros</h2></td></tr>
 
 </div>
 </div>
+<a id="gac67a85329f753cc1e457b36a6a83b507" name="gac67a85329f753cc1e457b36a6a83b507"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac67a85329f753cc1e457b36a6a83b507">&#9670;&#160;</a></span>DOKAN_INVALID_PARAMETER_ERROR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_INVALID_PARAMETER_ERROR&#160;&#160;&#160;(-9)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A caller-supplied parameter, <code>StructSize</code>, flag bit, or reserved/trailing field is invalid. Sets <code>GetLastError()</code> to <code>ERROR_INVALID_PARAMETER</code>. </p>
+
+</div>
+</div>
 <a id="gadad4e4bf7120e2832a609aa0a49d530a" name="gadad4e4bf7120e2832a609aa0a49d530a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gadad4e4bf7120e2832a609aa0a49d530a">&#9670;&#160;</a></span>DOKAN_MOUNT_ERROR</h2>
 
@@ -207,6 +225,36 @@ Macros</h2></td></tr>
 
 </div>
 </div>
+<a id="gaf09afb933aa20b0e3ab500535a07c626" name="gaf09afb933aa20b0e3ab500535a07c626"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf09afb933aa20b0e3ab500535a07c626">&#9670;&#160;</a></span>DOKAN_NOT_INITIALIZED_ERROR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_NOT_INITIALIZED_ERROR&#160;&#160;&#160;(-8)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Dokan library is not initialized (call <a class="el" href="group___dokan.html#gadd3a76fbb17f830a10acd10e8fb8ad7f" title="DokanInit">DokanInit</a> first, or avoid unbalanced <a class="el" href="group___dokan.html#gae408f3240f4f07fb13fe112ed9cabdc0" title="DokanShutdown">DokanShutdown</a> calls). Sets <code>GetLastError()</code> to <code>ERROR_NOT_READY</code>. </p>
+
+</div>
+</div>
+<a id="gae8b56622198d7a13a6ceee13c3cb69f3" name="gae8b56622198d7a13a6ceee13c3cb69f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae8b56622198d7a13a6ceee13c3cb69f3">&#9670;&#160;</a></span>DOKAN_RESOURCE_ERROR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_RESOURCE_ERROR&#160;&#160;&#160;(-10)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Failed to allocate or initialize an internal resource (such as memory, a synchronization primitive, or the thread pool), or the initialization reference count would overflow. Call <code>GetLastError()</code> for the Win32 error code (for example <code>ERROR_OUTOFMEMORY</code> or <code>ERROR_ARITHMETIC_OVERFLOW</code>). </p>
+
+</div>
+</div>
 <a id="ga3c992a2eff4303b57de60b5001d0125a" name="ga3c992a2eff4303b57de60b5001d0125a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga3c992a2eff4303b57de60b5001d0125a">&#9670;&#160;</a></span>DOKAN_START_ERROR</h2>
 
@@ -233,7 +281,7 @@ Macros</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Dokan mount succeed. </p>
+<p>Operation succeeded. </p>
 
 </div>
 </div>

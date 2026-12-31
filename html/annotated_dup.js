@@ -5,6 +5,7 @@ var annotated_dup =
     [ "PDOKAN_FILE_INFO", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o" ],
     [ "PDOKAN_FILE_INFORMATION", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n" ],
     [ "PDOKAN_FIND_DATA", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a" ],
+    [ "PDOKAN_INIT_OPTIONS", "struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s.html", "struct_d_o_k_a_n___i_n_i_t___o_p_t_i_o_n_s" ],
     [ "PDOKAN_IO_SECURITY_CONTEXT", "struct_d_o_k_a_n___i_o___s_e_c_u_r_i_t_y___c_o_n_t_e_x_t.html", "struct_d_o_k_a_n___i_o___s_e_c_u_r_i_t_y___c_o_n_t_e_x_t" ],
     [ "PDOKAN_MOUNT_POINT_INFO", "struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html", "struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o" ],
     [ "PDOKAN_NT_FILE_STANDARD_LINK_INFORMATION", "struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html", "struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n" ],
