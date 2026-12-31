@@ -131,6 +131,9 @@ Macros</h2></td></tr>
 <tr class="memitem:ga3e02f6c84b22b39d0458be91ca128e5b" id="r_ga3e02f6c84b22b39d0458be91ca128e5b"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga3e02f6c84b22b39d0458be91ca128e5b">DOKAN_DRIVER_NAME</a>&#160;&#160;&#160;L&quot;dokan&quot; <a class="el" href="#gaf59b2a1df2ad9ad7abeb7d3927a982c7">DOKAN_MAJOR_API_VERSION</a> L&quot;.sys&quot;</td></tr>
 <tr class="memitem:ga86ea525cad934c5998d65263e0a06bec" id="r_ga86ea525cad934c5998d65263e0a06bec"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga86ea525cad934c5998d65263e0a06bec">DOKAN_NP_NAME</a>&#160;&#160;&#160;L&quot;Dokan&quot; <a class="el" href="#gaf59b2a1df2ad9ad7abeb7d3927a982c7">DOKAN_MAJOR_API_VERSION</a></td></tr>
 <tr class="memitem:ga865710c4d7c8cb69aab3a847ac648866" id="r_ga865710c4d7c8cb69aab3a847ac648866"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga865710c4d7c8cb69aab3a847ac648866">VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE</a>&#160;&#160;&#160;(1024 * 16)</td></tr>
+<tr class="memitem:ga7c8d3caf53ac75bf002b32797bf02b36" id="r_ga7c8d3caf53ac75bf002b32797bf02b36"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga7c8d3caf53ac75bf002b32797bf02b36">DOKAN_IRP_TIMEOUT_DEFAULT_MS</a>&#160;&#160;&#160;15000u</td></tr>
+<tr class="memitem:ga5d44f2150dfb8f26ac42bd40ca245ff9" id="r_ga5d44f2150dfb8f26ac42bd40ca245ff9"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga5d44f2150dfb8f26ac42bd40ca245ff9">DOKAN_IRP_TIMEOUT_MIN_MS</a>&#160;&#160;&#160;15000u</td></tr>
+<tr class="memitem:ga3aace8c75654d85e22d5499a260d2172" id="r_ga3aace8c75654d85e22d5499a260d2172"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga3aace8c75654d85e22d5499a260d2172">DOKAN_IRP_TIMEOUT_MAX_MS</a>&#160;&#160;&#160;300000u</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -140,17 +143,17 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga34b3e586d8ad88eacbd9d52ca775decb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release all allocated resources by <a class="el" href="#gae558f672724674071385c916d8e0543f" title="DokanInit">DokanInit</a> when they are no longer needed.  <br /></td></tr>
 <tr class="memitem:ga099fb73df80893f9da337a2dd7a6634e" id="r_ga099fb73df80893f9da337a2dd7a6634e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga099fb73df80893f9da337a2dd7a6634e">DokanMain</a> (PDOKAN_OPTIONS DokanOptions, PDOKAN_OPERATIONS DokanOperations)</td></tr>
 <tr class="memdesc:ga099fb73df80893f9da337a2dd7a6634e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mount a new Dokan Volume.  <br /></td></tr>
-<tr class="memitem:gaf4f6361fa86397a54471eb9b5d4259c3" id="r_gaf4f6361fa86397a54471eb9b5d4259c3"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#gaf4f6361fa86397a54471eb9b5d4259c3">DokanCreateFileSystem</a> (_In_ PDOKAN_OPTIONS DokanOptions, _In_ PDOKAN_OPERATIONS DokanOperations, _Out_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> *DokanInstance)</td></tr>
+<tr class="memitem:gaf4f6361fa86397a54471eb9b5d4259c3" id="r_gaf4f6361fa86397a54471eb9b5d4259c3"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#gaf4f6361fa86397a54471eb9b5d4259c3">DokanCreateFileSystem</a> (_In_ PDOKAN_OPTIONS DokanOptions, _In_ PDOKAN_OPERATIONS DokanOperations, _Out_ <a class="el" href="dokan_8h.html#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a> *DokanInstance)</td></tr>
 <tr class="memdesc:gaf4f6361fa86397a54471eb9b5d4259c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mount a new Dokan Volume.  <br /></td></tr>
-<tr class="memitem:ga4de34ef862dd5e58017f93f971e4a45a" id="r_ga4de34ef862dd5e58017f93f971e4a45a"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ga4de34ef862dd5e58017f93f971e4a45a">DokanIsFileSystemRunning</a> (_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> DokanInstance)</td></tr>
+<tr class="memitem:ga4de34ef862dd5e58017f93f971e4a45a" id="r_ga4de34ef862dd5e58017f93f971e4a45a"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ga4de34ef862dd5e58017f93f971e4a45a">DokanIsFileSystemRunning</a> (_In_ <a class="el" href="dokan_8h.html#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a> DokanInstance)</td></tr>
 <tr class="memdesc:ga4de34ef862dd5e58017f93f971e4a45a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if the FileSystem is still running or not.  <br /></td></tr>
-<tr class="memitem:ga08219725d8c34a26ef88c337fdb18188" id="r_ga08219725d8c34a26ef88c337fdb18188"><td class="memItemLeft">DWORD&#160;</td><td class="memItemRight"><a class="el" href="#ga08219725d8c34a26ef88c337fdb18188">DokanWaitForFileSystemClosed</a> (_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> DokanInstance, _In_ DWORD dwMilliseconds)</td></tr>
+<tr class="memitem:ga08219725d8c34a26ef88c337fdb18188" id="r_ga08219725d8c34a26ef88c337fdb18188"><td class="memItemLeft">DWORD&#160;</td><td class="memItemRight"><a class="el" href="#ga08219725d8c34a26ef88c337fdb18188">DokanWaitForFileSystemClosed</a> (_In_ <a class="el" href="dokan_8h.html#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a> DokanInstance, _In_ DWORD dwMilliseconds)</td></tr>
 <tr class="memdesc:ga08219725d8c34a26ef88c337fdb18188"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wait until the FileSystem is unmount.  <br /></td></tr>
-<tr class="memitem:gad62af4c22ee4c984251dcae1f85abf49" id="r_gad62af4c22ee4c984251dcae1f85abf49"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#gad62af4c22ee4c984251dcae1f85abf49">DokanRegisterWaitForFileSystemClosed</a> (_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> DokanInstance, _Out_ PHANDLE WaitHandle, _In_ WAITORTIMERCALLBACKFUNC Callback, _In_ PVOID Context, ULONG dwMilliseconds)</td></tr>
-<tr class="memdesc:gad62af4c22ee4c984251dcae1f85abf49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register callback for FileSystem unmount.  <br /></td></tr>
+<tr class="memitem:gaada61edfa535105e71c0090f20ad2d93" id="r_gaada61edfa535105e71c0090f20ad2d93"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#gaada61edfa535105e71c0090f20ad2d93">DokanRegisterWaitForFileSystemClosed</a> (_In_ <a class="el" href="dokan_8h.html#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a> DokanInstance, _Out_ PHANDLE WaitHandle, _In_ WAITORTIMERCALLBACKFUNC Callback, _In_opt_ PVOID Context, ULONG dwMilliseconds)</td></tr>
+<tr class="memdesc:gaada61edfa535105e71c0090f20ad2d93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a one-shot callback for FileSystem unmount or wait timeout.  <br /></td></tr>
 <tr class="memitem:gabbec14f5b5eb7276aea10d9284380f0b" id="r_gabbec14f5b5eb7276aea10d9284380f0b"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#gabbec14f5b5eb7276aea10d9284380f0b">DokanUnregisterWaitForFileSystemClosed</a> (_In_ HANDLE WaitHandle, BOOL WaitForCallbacks)</td></tr>
 <tr class="memdesc:gabbec14f5b5eb7276aea10d9284380f0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregister callback for FileSystem unmount.  <br /></td></tr>
-<tr class="memitem:ga0673229d1ea1a0666c07df4953c19b86" id="r_ga0673229d1ea1a0666c07df4953c19b86"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga0673229d1ea1a0666c07df4953c19b86">DokanCloseHandle</a> (_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> DokanInstance)</td></tr>
+<tr class="memitem:ga0673229d1ea1a0666c07df4953c19b86" id="r_ga0673229d1ea1a0666c07df4953c19b86"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga0673229d1ea1a0666c07df4953c19b86">DokanCloseHandle</a> (_In_ <a class="el" href="dokan_8h.html#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a> DokanInstance)</td></tr>
 <tr class="memdesc:ga0673229d1ea1a0666c07df4953c19b86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmount the Dokan instance.  <br /></td></tr>
 <tr class="memitem:gae9ed3293f6830c8ace6419082434128a" id="r_gae9ed3293f6830c8ace6419082434128a"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#gae9ed3293f6830c8ace6419082434128a">DokanUnmount</a> (WCHAR DriveLetter)</td></tr>
 <tr class="memdesc:gae9ed3293f6830c8ace6419082434128a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unmount a Dokan device from a driver letter.  <br /></td></tr>
@@ -161,9 +164,9 @@ Functions</h2></td></tr>
 <tr class="memitem:gab30c023d03f0c359a5b2210e6b275ca7" id="r_gab30c023d03f0c359a5b2210e6b275ca7"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#gab30c023d03f0c359a5b2210e6b275ca7">DokanVersion</a> (void)</td></tr>
 <tr class="memdesc:gab30c023d03f0c359a5b2210e6b275ca7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of Dokan. The returned ULONG is the version number without the dots.  <br /></td></tr>
 <tr class="memitem:ga68f1c9d6b340fc9363c9d6372bc3a761" id="r_ga68f1c9d6b340fc9363c9d6372bc3a761"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#ga68f1c9d6b340fc9363c9d6372bc3a761">DokanDriverVersion</a> (void)</td></tr>
-<tr class="memdesc:ga68f1c9d6b340fc9363c9d6372bc3a761"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the version of the Dokan driver. The returned ULONG is the version number without the dots.  <br /></td></tr>
+<tr class="memdesc:ga68f1c9d6b340fc9363c9d6372bc3a761"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the wire-ABI epoch of the loaded Dokan driver.  <br /></td></tr>
 <tr class="memitem:ga669d93c98a4ee1f029d1ba845e0a2b3e" id="r_ga669d93c98a4ee1f029d1ba845e0a2b3e"><td class="memItemLeft">BOOL&#160;</td><td class="memItemRight"><a class="el" href="#ga669d93c98a4ee1f029d1ba845e0a2b3e">DokanResetTimeout</a> (ULONG Timeout, const <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">DOKAN_FILE_INFO</a> *DokanFileInfo)</td></tr>
-<tr class="memdesc:ga669d93c98a4ee1f029d1ba845e0a2b3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extends the timeout of the current IO operation in driver.  <br /></td></tr>
+<tr class="memdesc:ga669d93c98a4ee1f029d1ba845e0a2b3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset the timeout of the current pending I/O operation in the driver.  <br /></td></tr>
 <tr class="memitem:ga93715e18f638668ca28f944ff60a70fd" id="r_ga93715e18f638668ca28f944ff60a70fd"><td class="memItemLeft">HANDLE&#160;</td><td class="memItemRight"><a class="el" href="#ga93715e18f638668ca28f944ff60a70fd">DokanOpenRequestorToken</a> (const <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html">DOKAN_FILE_INFO</a> *DokanFileInfo)</td></tr>
 <tr class="memdesc:ga93715e18f638668ca28f944ff60a70fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a duplicated impersonation token for the <code>ZwCreateFile</code> caller.  <br /></td></tr>
 <tr class="memitem:gaafe0e4fde9e4a8f61c19c873ce29e2ae" id="r_gaafe0e4fde9e4a8f61c19c873ce29e2ae"><td class="memItemLeft">PDOKAN_MOUNT_POINT_INFO&#160;</td><td class="memItemRight"><a class="el" href="#gaafe0e4fde9e4a8f61c19c873ce29e2ae">DokanGetMountPointList</a> (BOOL uncOnly, PULONG nbRead)</td></tr>
@@ -173,7 +176,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ga58cc5a921a84f54042f2ac04b27bbc75" id="r_ga58cc5a921a84f54042f2ac04b27bbc75"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga58cc5a921a84f54042f2ac04b27bbc75">DokanMapKernelToUserCreateFileFlags</a> (ACCESS_MASK DesiredAccess, ULONG FileAttributes, ULONG CreateOptions, ULONG CreateDisposition, ACCESS_MASK *outDesiredAccess, DWORD *outFileAttributesAndFlags, DWORD *outCreationDisposition)</td></tr>
 <tr class="memdesc:ga58cc5a921a84f54042f2ac04b27bbc75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters.  <br /></td></tr>
 <tr class="memitem:ga1bcba8145ee5205cd41fa5eebdffaa82" id="r_ga1bcba8145ee5205cd41fa5eebdffaa82"><td class="memItemLeft">NTSTATUS&#160;</td><td class="memItemRight"><a class="el" href="#ga1bcba8145ee5205cd41fa5eebdffaa82">DokanNtStatusFromWin32</a> (DWORD Error)</td></tr>
-<tr class="memdesc:ga1bcba8145ee5205cd41fa5eebdffaa82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert WIN32 error to NTSTATUS.  <br /></td></tr>
+<tr class="memdesc:ga1bcba8145ee5205cd41fa5eebdffaa82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a Win32 error code to an <code>NTSTATUS</code> value.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Dokan Library const and methods. </p>
@@ -190,6 +193,51 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Driver file name including the DOKAN_MAJOR_API_VERSION </p>
+
+</div>
+</div>
+<a id="ga7c8d3caf53ac75bf002b32797bf02b36" name="ga7c8d3caf53ac75bf002b32797bf02b36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7c8d3caf53ac75bf002b32797bf02b36">&#9670;&#160;</a></span>DOKAN_IRP_TIMEOUT_DEFAULT_MS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_IRP_TIMEOUT_DEFAULT_MS&#160;&#160;&#160;15000u</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Default per-request IRP timeout, in milliseconds, selected when <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ad953734dbc1baf170937eec8c1b4228b" title="DOKAN_OPTIONS::Timeout">DOKAN_OPTIONS::Timeout</a> is <code>0</code>. </p>
+
+</div>
+</div>
+<a id="ga3aace8c75654d85e22d5499a260d2172" name="ga3aace8c75654d85e22d5499a260d2172"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3aace8c75654d85e22d5499a260d2172">&#9670;&#160;</a></span>DOKAN_IRP_TIMEOUT_MAX_MS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_IRP_TIMEOUT_MAX_MS&#160;&#160;&#160;300000u</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Maximum effective per-request IRP timeout, in milliseconds, for <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ad953734dbc1baf170937eec8c1b4228b" title="DOKAN_OPTIONS::Timeout">DOKAN_OPTIONS::Timeout</a> and each <a class="el" href="#ga669d93c98a4ee1f029d1ba845e0a2b3e" title="DokanResetTimeout">DokanResetTimeout</a> call. </p>
+
+</div>
+</div>
+<a id="ga5d44f2150dfb8f26ac42bd40ca245ff9" name="ga5d44f2150dfb8f26ac42bd40ca245ff9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5d44f2150dfb8f26ac42bd40ca245ff9">&#9670;&#160;</a></span>DOKAN_IRP_TIMEOUT_MIN_MS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_IRP_TIMEOUT_MIN_MS&#160;&#160;&#160;15000u</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Minimum effective per-request IRP timeout, in milliseconds, for non-zero <a class="el" href="struct_d_o_k_a_n___o_p_t_i_o_n_s.html#ad953734dbc1baf170937eec8c1b4228b" title="DOKAN_OPTIONS::Timeout">DOKAN_OPTIONS::Timeout</a> values. </p>
 
 </div>
 </div>
@@ -278,7 +326,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">void DokanCloseHandle </td>
           <td>(</td>
-          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span></td><td>)</td>
+          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -314,7 +362,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">_Out_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a> *</td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>&#160;)</td>
+          <td class="paramtype">_Out_ <a class="el" href="dokan_8h.html#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a> *</td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -350,8 +398,9 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Get the version of the Dokan driver. The returned ULONG is the version number without the dots. </p>
-<dl class="section return"><dt>Returns</dt><dd>The version of Dokan driver or 0 on failure. </dd></dl>
+<p>Get the wire-ABI epoch of the loaded Dokan driver. </p>
+<p>Returns an opaque unsigned <code>ULONG</code> wire-ABI epoch (for example, <code>0x00000300</code> for the <code>3.x</code> series), not a decimal version number without dots. Compare it strictly for unsigned equality (<code>==</code> or <code>!=</code>), never as a signed value or with ordering comparisons (<code>&lt;</code> or <code>&gt;</code>).</p>
+<dl class="section return"><dt>Returns</dt><dd>The Dokan driver wire-ABI epoch, or <code>0</code> on failure. </dd></dl>
 
 </div>
 </div>
@@ -417,7 +466,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">BOOL DokanIsFileSystemRunning </td>
           <td>(</td>
-          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span></td><td>)</td>
+          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -557,6 +606,8 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 
 <p>Convert <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a> parameters to <a href="https://msdn.microsoft.com/en-us/library/windows/desktop/aa363858(v=vs.85).aspx">CreateFile</a> parameters. </p>
 <p>Dokan Kernel forward the DesiredAccess directly from the IRP_MJ_CREATE. This DesiredAccess has been converted from generic rights (user CreateFile request) to standard rights and will be converted back here. <a href="https://msdn.microsoft.com/windows/hardware/drivers/ifs/access-mask">https://msdn.microsoft.com/windows/hardware/drivers/ifs/access-mask</a></p>
+<p><code>FILE_OPEN_NO_RECALL</code> in <em class="arg">CreateOptions</em> maps to <code>FILE_FLAG_OPEN_NO_RECALL</code> in <em class="arg">outFileAttributesAndFlags</em> (note that <code>FILE_FLAG_OPEN_NO_RECALL</code> shares bit <code>0x00100000</code> with <code>SECURITY_SQOS_PRESENT</code> and <code>FILE_ATTRIBUTE_UNPINNED</code> in <code>CreateFileW</code>).</p>
+<dl class="section note"><dt>Note</dt><dd>Mapping <code>FILE_SUPERSEDE</code> is lossy: because Win32 <code>CreateFile</code> has no supersede disposition, both <code>FILE_SUPERSEDE</code> and <code>FILE_OVERWRITE_IF</code> map to <code>CREATE_ALWAYS</code>. Unlike <code>FILE_OVERWRITE_IF</code>, NT <code>FILE_SUPERSEDE</code> requires <code>DELETE</code> access (rather than <code>FILE_WRITE_DATA</code>) to replace an existing file, replaces rather than merges existing file attributes, and reports <code>FILE_SUPERSEDED</code> (rather than <code>FILE_OVERWRITTEN</code>). Callers that need exact <code>FILE_SUPERSEDE</code> semantics must inspect <em class="arg">CreateDisposition</em> directly (for example, forwarding to <code>NtCreateFile</code>).</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">DesiredAccess</td><td>DesiredAccess from <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9" title="DOKAN_OPERATIONS::ZwCreateFile">DOKAN_OPERATIONS::ZwCreateFile</a>. </td></tr>
@@ -588,15 +639,15 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
       </table>
 </div><div class="memdoc">
 
-<p>Convert WIN32 error to NTSTATUS. </p>
-<p><a href="https://support.microsoft.com/en-us/kb/113996">https://support.microsoft.com/en-us/kb/113996</a></p>
+<p>Convert a Win32 error code to an <code>NTSTATUS</code> value. </p>
+<p>Known error codes (including <code>ERROR_SUCCESS</code> / <code>NO_ERROR</code>, mapped to <code>STATUS_SUCCESS</code>) use a fixed lookup table (see <a href="https://support.microsoft.com/en-us/kb/113996">https://support.microsoft.com/en-us/kb/113996</a>). Unmapped values in <code>1</code>..0xFFFF are encoded with <code>NTSTATUS_FROM_WIN32</code> (facility <code>FACILITY_NTWIN32</code>, error severity, so <code>RtlNtStatusToDosError</code> recovers the original code); unmapped values greater than <code>0xFFFF</code> return <code>STATUS_UNSUCCESSFUL</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">Error</td><td>Win32 Error to convert </td></tr>
+    <tr><td class="paramname">Error</td><td>Win32 error code to convert. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>NTSTATUS associate to the ERROR. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><code>NTSTATUS</code> associated with <em class="arg">Error</em>. </dd></dl>
 
 </div>
 </div>
@@ -635,8 +686,8 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 
 </div>
 </div>
-<a id="gad62af4c22ee4c984251dcae1f85abf49" name="gad62af4c22ee4c984251dcae1f85abf49"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad62af4c22ee4c984251dcae1f85abf49">&#9670;&#160;</a></span>DokanRegisterWaitForFileSystemClosed()</h2>
+<a id="gaada61edfa535105e71c0090f20ad2d93" name="gaada61edfa535105e71c0090f20ad2d93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaada61edfa535105e71c0090f20ad2d93">&#9670;&#160;</a></span>DokanRegisterWaitForFileSystemClosed()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -644,7 +695,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
         <tr>
           <td class="memname">BOOL DokanRegisterWaitForFileSystemClosed </td>
           <td>(</td>
-          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>, </td>
+          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -659,7 +710,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">_In_ PVOID</td>          <td class="paramname"><span class="paramname"><em>Context</em></span>, </td>
+          <td class="paramtype">_In_opt_ PVOID</td>          <td class="paramname"><span class="paramname"><em>Context</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -669,14 +720,14 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
       </table>
 </div><div class="memdoc">
 
-<p>Register callback for FileSystem unmount. </p>
+<p>Register a one-shot callback for FileSystem unmount or wait timeout. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">DokanInstance</td><td>The dokan mount context created by <a class="el" href="#gaf4f6361fa86397a54471eb9b5d4259c3" title="DokanCreateFileSystem">DokanCreateFileSystem</a> . </td></tr>
-    <tr><td class="paramname">WaitHandle</td><td>Handle to wait handle registration. This handle needs to be closed by calling <a href="https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-unregisterwait">UnregisterWait</a>, <a href="https://learn.microsoft.com/en-us/windows/win32/sync/unregisterwait">UnregisterWaitEx</a> or <a class="el" href="#gabbec14f5b5eb7276aea10d9284380f0b" title="DokanUnregisterWaitForFileSystemClosed">DokanUnregisterWaitForFileSystemClosed</a> to unregister the callback . </td></tr>
-    <tr><td class="paramname">Callback</td><td>Callback function to be called from a worker thread when file system is unmounted . </td></tr>
-    <tr><td class="paramname">Context</td><td>A context parameter to send to callback function . </td></tr>
-    <tr><td class="paramname">dwMilliseconds</td><td>The time-out interval, in milliseconds. See <a href="https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-registerwaitforsingleobject">RegisterWaitForSingleObject</a>. </td></tr>
+    <tr><td class="paramname">WaitHandle</td><td>Receives the wait registration handle. Even after <em class="arg">Callback</em> has fired, this handle must be closed exclusively by calling <a class="el" href="#gabbec14f5b5eb7276aea10d9284380f0b" title="DokanUnregisterWaitForFileSystemClosed">DokanUnregisterWaitForFileSystemClosed</a> to unregister the wait; do not pass it directly to <code>UnregisterWait</code> or <code>UnregisterWaitEx</code>. </td></tr>
+    <tr><td class="paramname">Callback</td><td>Callback function invoked at most once (<code>WT_EXECUTEONLYONCE</code>) from a worker thread when the file system is unmounted (second <code>BOOLEAN</code> parameter <code>FALSE</code>) or when <em class="arg">dwMilliseconds</em> elapses first (second <code>BOOLEAN</code> parameter <code>TRUE</code>). A finite timeout consumes the registration, so <em class="arg">Callback</em> will not fire again on a later unmount. </td></tr>
+    <tr><td class="paramname">Context</td><td>Optional context parameter to send to the callback function (may be <code>NULL</code>). </td></tr>
+    <tr><td class="paramname">dwMilliseconds</td><td>The time-out interval, in milliseconds. Pass <code>INFINITE</code> for unmount-only notification. See <a href="https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-registerwaitforsingleobject">RegisterWaitForSingleObject</a>. </td></tr>
   </table>
   </dd>
 </dl>
@@ -756,15 +807,17 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
       </table>
 </div><div class="memdoc">
 
-<p>Extends the timeout of the current IO operation in driver. </p>
+<p>Reset the timeout of the current pending I/O operation in the driver. </p>
+<p>Replaces the pending request's deadline with a new interval of <em class="arg">Timeout</em> milliseconds measured from the time of the call (rather than adding to the remaining time). <em class="arg">Timeout</em> is capped at <a class="el" href="#ga3aace8c75654d85e22d5499a260d2172" title="DOKAN_IRP_TIMEOUT_MAX_MS">DOKAN_IRP_TIMEOUT_MAX_MS</a> with no <a class="el" href="#ga5d44f2150dfb8f26ac42bd40ca245ff9" title="DOKAN_IRP_TIMEOUT_MIN_MS">DOKAN_IRP_TIMEOUT_MIN_MS</a> floor, so passing a value smaller than the remaining time can shorten the deadline.</p>
+<p>Requires a driver built with <code>DOKAN_ENABLE_OPTIONAL_FSCTLS</code> enabled (the default); custom driver builds with <code>DOKAN_ENABLE_OPTIONAL_FSCTLS=0</code> reject the request and this function returns <code>FALSE</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">Timeout</td><td>Extended time in milliseconds requested. </td></tr>
-    <tr><td class="paramname">DokanFileInfo</td><td><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html" title="DOKAN_FILE_INFO">DOKAN_FILE_INFO</a> of the operation to extend. </td></tr>
+    <tr><td class="paramname">Timeout</td><td>New timeout interval, in milliseconds, measured from the time of the call (capped at <a class="el" href="#ga3aace8c75654d85e22d5499a260d2172" title="DOKAN_IRP_TIMEOUT_MAX_MS">DOKAN_IRP_TIMEOUT_MAX_MS</a>). </td></tr>
+    <tr><td class="paramname">DokanFileInfo</td><td><a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html" title="DOKAN_FILE_INFO">DOKAN_FILE_INFO</a> of the pending operation to reset. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>If the operation was successful. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd><code>TRUE</code> if the operation succeeded, <code>FALSE</code> otherwise. </dd></dl>
 
 </div>
 </div>
@@ -836,7 +889,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
 <p>Unregister callback for FileSystem unmount. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">WaitHandle</td><td>Handle returned as WaitHandle parameter in previous call to <a class="el" href="#gad62af4c22ee4c984251dcae1f85abf49" title="DokanRegisterWaitForFileSystemClosed">DokanRegisterWaitForFileSystemClosed</a> . </td></tr>
+    <tr><td class="paramname">WaitHandle</td><td>Handle returned as WaitHandle parameter in previous call to <a class="el" href="#gaada61edfa535105e71c0090f20ad2d93" title="DokanRegisterWaitForFileSystemClosed">DokanRegisterWaitForFileSystemClosed</a> . </td></tr>
     <tr><td class="paramname">WaitForCallbacks</td><td>Indicates whether to wait for callbacks to complete before returning. Normally set to TRUE unless called from same thread as callback function. </td></tr>
   </table>
   </dd>
@@ -874,7 +927,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
         <tr>
           <td class="memname">DWORD DokanWaitForFileSystemClosed </td>
           <td>(</td>
-          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#a8b222a3c6eaa324049fe048a638c4c65">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>, </td>
+          <td class="paramtype">_In_ <a class="el" href="dokan_8h.html#ace6d52fff111675104b141c7ac3285a1">DOKAN_HANDLE</a></td>          <td class="paramname"><span class="paramname"><em>DokanInstance</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -892,7 +945,7 @@ When <em class="arg">IgnoreCase</em> is <code>TRUE</code>, characters are case-f
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>See <a href="https://docs.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-waitforsingleobject">WaitForSingleObject</a> for a description of return values. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>See <a href="https://docs.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-waitforsingleobject">WaitForSingleObject</a> for a description of return values. Passing <code>NULL</code> for <em class="arg">DokanInstance</em> is invalid and returns <code>WAIT_FAILED</code> with <code>GetLastError()</code> set to <code>ERROR_INVALID_HANDLE</code>. </dd></dl>
 
 </div>
 </div>

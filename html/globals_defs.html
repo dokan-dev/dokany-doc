@@ -112,7 +112,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('globals_defs.h
 
 <div class="contents">
 <div class="textblock">Here is a list of all documented macros with links to the documentation:</div><br/>
-<div class="qindex"><a class="qindex" href="#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="#index_v">V</a><div class="alphasepar"></div><a class="qindex" href="#index_w">W</a></div>
+<div class="qindex"><a class="qindex" href="#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="#index_v">V</a></div>
 
 
 <h3 class="doxsection"><a id="index_d" name="index_d"></a>- d -</h3><ul>
@@ -127,6 +127,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('globals_defs.h
 <li>DOKAN_EXCEPTION_SHUTDOWN_FAILED&#160;:&#160;<a class="el" href="dokan_8h.html#a1d85f1e14457e1765a27f609239c707e">dokan.h</a></li>
 <li>DOKAN_FIND_RESTART_SCAN&#160;:&#160;<a class="el" href="group___d_o_k_a_n___f_i_n_d.html#ga0640a22207db87d770e79cdb651e796d">dokan.h</a></li>
 <li>DOKAN_FIND_SINGLE_ENTRY&#160;:&#160;<a class="el" href="group___d_o_k_a_n___f_i_n_d.html#gaa48004c1035809a0f6a41f3ce20f6245">dokan.h</a></li>
+<li>DOKAN_IRP_TIMEOUT_DEFAULT_MS&#160;:&#160;<a class="el" href="group___dokan.html#ga7c8d3caf53ac75bf002b32797bf02b36">dokan.h</a></li>
+<li>DOKAN_IRP_TIMEOUT_MAX_MS&#160;:&#160;<a class="el" href="group___dokan.html#ga3aace8c75654d85e22d5499a260d2172">dokan.h</a></li>
+<li>DOKAN_IRP_TIMEOUT_MIN_MS&#160;:&#160;<a class="el" href="group___dokan.html#ga5d44f2150dfb8f26ac42bd40ca245ff9">dokan.h</a></li>
 <li>DOKAN_MAJOR_API_VERSION&#160;:&#160;<a class="el" href="group___dokan.html#gaf59b2a1df2ad9ad7abeb7d3927a982c7">dokan.h</a></li>
 <li>DOKAN_MINIMUM_COMPATIBLE_VERSION&#160;:&#160;<a class="el" href="group___dokan.html#gaab6d243f4854d0162867d2b6940e004b">dokan.h</a></li>
 <li>DOKAN_MOUNT_ERROR&#160;:&#160;<a class="el" href="group___dokan_main_result.html#gadad4e4bf7120e2832a609aa0a49d530a">dokan.h</a></li>
@@ -157,9 +160,11 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('globals_defs.h
 
 
 <h3 class="doxsection"><a id="index_f" name="index_f"></a>- f -</h3><ul>
+<li>FILE_COMPLETE_IF_OPLOCKED&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gad1d7bc03c32073ec631f2f76a7a3b914">dokan.h</a></li>
 <li>FILE_CREATE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga39eafd8be8b38d6867f8ea6f37555154">dokan.h</a></li>
 <li>FILE_DELETE_ON_CLOSE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gaf1d40a5317b615b8da915aa777b15cf8">dokan.h</a></li>
 <li>FILE_DIRECTORY_FILE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga50b1070051c21af89b1a8838745347bf">dokan.h</a></li>
+<li>FILE_DISALLOW_EXCLUSIVE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga3657da5d6ba192e1c1210f5c29539ebf">dokan.h</a></li>
 <li>FILE_DISPOSITION_DELETE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga7051c36627fe071d8d105cc176de6ea2">dokan.h</a></li>
 <li>FILE_DISPOSITION_DO_NOT_DELETE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gabb3a0e3eaf2539d57714450ff390e4fa">dokan.h</a></li>
 <li>FILE_DISPOSITION_FORCE_IMAGE_SECTION_CHECK&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga21bff0b1ebf12d50c532c4c911c2376a">dokan.h</a></li>
@@ -167,14 +172,18 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('globals_defs.h
 <li>FILE_DISPOSITION_ON_CLOSE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga4fad41564e9f41a04b517437441fb5dd">dokan.h</a></li>
 <li>FILE_DISPOSITION_POSIX_SEMANTICS&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga495a09b300f8377196b56a1dd68a1926">dokan.h</a></li>
 <li>FILE_MAXIMUM_DISPOSITION&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga2990f449abde3bac8cff95c222909534">dokan.h</a></li>
+<li>FILE_NO_COMPRESSION&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga2ae6f66d5d08d26a4f9d0e5e5b689956">dokan.h</a></li>
 <li>FILE_NO_EA_KNOWLEDGE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga5c1e059a319d70eaaa10e2f81da4a6ee">dokan.h</a></li>
 <li>FILE_NO_INTERMEDIATE_BUFFERING&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga9fcb97624447d6dd44949f3cdb55a568">dokan.h</a></li>
 <li>FILE_NON_DIRECTORY_FILE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga6cbfd4d87c2e64734d6f8f5abbb455ae">dokan.h</a></li>
 <li>FILE_OPEN&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga2afd29afecff96bf8007d36bef90f905">dokan.h</a></li>
 <li>FILE_OPEN_BY_FILE_ID&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga06c0362f820bdde16dbf2e9c26202f79">dokan.h</a></li>
 <li>FILE_OPEN_FOR_BACKUP_INTENT&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gafe4113ca1dd08b7d0616995c8399563d">dokan.h</a></li>
+<li>FILE_OPEN_FOR_FREE_SPACE_QUERY&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gab25f8d7c4e383a024b2c4046b5b501f5">dokan.h</a></li>
 <li>FILE_OPEN_IF&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gaaf69499bbb58c2614b8bff24e62229d3">dokan.h</a></li>
+<li>FILE_OPEN_NO_RECALL&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gaaf03520bdb64e2dd06fad9b3058ec108">dokan.h</a></li>
 <li>FILE_OPEN_REPARSE_POINT&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga4b74e3ff9c76ca98942755f46694c52d">dokan.h</a></li>
+<li>FILE_OPEN_REQUIRING_OPLOCK&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga483d7108a99f6aad5cad0f6633da4606">dokan.h</a></li>
 <li>FILE_OVERWRITE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gaa938806369171ab6a14a1ead6b3a4211">dokan.h</a></li>
 <li>FILE_OVERWRITE_IF&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga3ffe0bb281e37c04e8e688f93f5bb6f1">dokan.h</a></li>
 <li>FILE_RANDOM_ACCESS&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gaa1282655774a3235e83b0bd6fb75e720">dokan.h</a></li>
@@ -189,7 +198,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('globals_defs.h
 <li>FILE_RENAME_REPLACE_IF_EXISTS&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga99db9b02980ce6eb563d4a840a1b1053">dokan.h</a></li>
 <li>FILE_RENAME_SUPPRESS_PIN_STATE_INHERITANCE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga2bebba5681b870988271616668266a46">dokan.h</a></li>
 <li>FILE_RENAME_SUPPRESS_STORAGE_RESERVE_INHERITANCE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga43946416655155fbfa21d16056ba4262">dokan.h</a></li>
+<li>FILE_RESERVE_OPFILTER&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga7d6ee9c3c68e5c01ca8628cb269ae558">dokan.h</a></li>
 <li>FILE_SEQUENTIAL_ONLY&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gab5c68841c84c9583dbb4025b082b08e5">dokan.h</a></li>
+<li>FILE_SESSION_AWARE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga7293ce05a0ca907ca7e0e494f50808ca">dokan.h</a></li>
 <li>FILE_SUPERSEDE&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gabf9e94bfd2c1bdcb9e3740c1b4c05ad6">dokan.h</a></li>
 <li>FILE_SYNCHRONOUS_IO_ALERT&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#gabb87d1a06284424c0b6f0c74a7cfb37d">dokan.h</a></li>
 <li>FILE_SYNCHRONOUS_IO_NONALERT&#160;:&#160;<a class="el" href="group___d_o_k_a_n___n_t___c_o_n_s_t_a_n_t_s.html#ga8aaf99fa029b0056037ccd8f1fa38844">dokan.h</a></li>
@@ -199,11 +210,6 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('globals_defs.h
 
 <h3 class="doxsection"><a id="index_v" name="index_v"></a>- v -</h3><ul>
 <li>VOLUME_SECURITY_DESCRIPTOR_MAX_SIZE&#160;:&#160;<a class="el" href="group___dokan.html#ga865710c4d7c8cb69aab3a847ac648866">dokan.h</a></li>
-</ul>
-
-
-<h3 class="doxsection"><a id="index_w" name="index_w"></a>- w -</h3><ul>
-<li>WIN32_NO_STATUS&#160;:&#160;<a class="el" href="dokan_8h.html#ac655ab401ed399c26e30292b40ca5dea">dokan.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

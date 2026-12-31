@@ -16,7 +16,7 @@ var searchData=
   ['dokannotifyxattrupdate_13',['DokanNotifyXAttrUpdate',['../group___dokan_notify.html#ga6dca1ac960d10555ca09f2913c6ba7b8',1,'dokan.h']]],
   ['dokanntstatusfromwin32_14',['DokanNtStatusFromWin32',['../group___dokan.html#ga1bcba8145ee5205cd41fa5eebdffaa82',1,'dokan.h']]],
   ['dokanopenrequestortoken_15',['DokanOpenRequestorToken',['../group___dokan.html#ga93715e18f638668ca28f944ff60a70fd',1,'dokan.h']]],
-  ['dokanregisterwaitforfilesystemclosed_16',['DokanRegisterWaitForFileSystemClosed',['../group___dokan.html#gad62af4c22ee4c984251dcae1f85abf49',1,'dokan.h']]],
+  ['dokanregisterwaitforfilesystemclosed_16',['DokanRegisterWaitForFileSystemClosed',['../group___dokan.html#gaada61edfa535105e71c0090f20ad2d93',1,'dokan.h']]],
   ['dokanreleasemountpointlist_17',['DokanReleaseMountPointList',['../group___dokan.html#ga72de144fdcaf9f047a4591be7c244917',1,'dokan.h']]],
   ['dokanremovemountpoint_18',['DokanRemoveMountPoint',['../group___dokan.html#ga5b47eeb4d113e9981b11e4c22890027f',1,'dokan.h']]],
   ['dokanresettimeout_19',['DokanResetTimeout',['../group___dokan.html#ga669d93c98a4ee1f029d1ba845e0a2b3e',1,'dokan.h']]],

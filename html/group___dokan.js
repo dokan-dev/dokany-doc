@@ -2,6 +2,9 @@ var group___dokan =
 [
     [ "Dokan Notify", "group___dokan_notify.html", "group___dokan_notify" ],
     [ "DOKAN_DRIVER_NAME", "group___dokan.html#ga3e02f6c84b22b39d0458be91ca128e5b", null ],
+    [ "DOKAN_IRP_TIMEOUT_DEFAULT_MS", "group___dokan.html#ga7c8d3caf53ac75bf002b32797bf02b36", null ],
+    [ "DOKAN_IRP_TIMEOUT_MAX_MS", "group___dokan.html#ga3aace8c75654d85e22d5499a260d2172", null ],
+    [ "DOKAN_IRP_TIMEOUT_MIN_MS", "group___dokan.html#ga5d44f2150dfb8f26ac42bd40ca245ff9", null ],
     [ "DOKAN_MAJOR_API_VERSION", "group___dokan.html#gaf59b2a1df2ad9ad7abeb7d3927a982c7", null ],
     [ "DOKAN_MINIMUM_COMPATIBLE_VERSION", "group___dokan.html#gaab6d243f4854d0162867d2b6940e004b", null ],
     [ "DOKAN_NP_NAME", "group___dokan.html#ga86ea525cad934c5998d65263e0a06bec", null ],
@@ -18,7 +21,7 @@ var group___dokan =
     [ "DokanMapKernelToUserCreateFileFlags", "group___dokan.html#ga58cc5a921a84f54042f2ac04b27bbc75", null ],
     [ "DokanNtStatusFromWin32", "group___dokan.html#ga1bcba8145ee5205cd41fa5eebdffaa82", null ],
     [ "DokanOpenRequestorToken", "group___dokan.html#ga93715e18f638668ca28f944ff60a70fd", null ],
-    [ "DokanRegisterWaitForFileSystemClosed", "group___dokan.html#gad62af4c22ee4c984251dcae1f85abf49", null ],
+    [ "DokanRegisterWaitForFileSystemClosed", "group___dokan.html#gaada61edfa535105e71c0090f20ad2d93", null ],
     [ "DokanReleaseMountPointList", "group___dokan.html#ga72de144fdcaf9f047a4591be7c244917", null ],
     [ "DokanRemoveMountPoint", "group___dokan.html#ga5b47eeb4d113e9981b11e4c22890027f", null ],
     [ "DokanResetTimeout", "group___dokan.html#ga669d93c98a4ee1f029d1ba845e0a2b3e", null ],
