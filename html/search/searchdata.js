@@ -1,6 +1,6 @@
 var indexSectionsWithContent =
 {
-  0: "[abcdefghilmnoprstuvwz",
+  0: "0123456789[abcdefghiklmnoprstuvwxz",
   1: "[dfu",
   2: "d",
   3: "d",
@@ -8,7 +8,7 @@ var indexSectionsWithContent =
   5: "dp",
   6: "d",
   7: "cdfno",
-  8: "acdfhilmnopstu"
+  8: "0123456789abcdefghiklmnoprstuvwx"
 };
 
 var indexSectionNames =

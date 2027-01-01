@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['misc_0',['Misc',['../index.html#autotoc_md8',1,'']]],
-  ['mounting_1',['Mounting',['../index.html#autotoc_md4',1,'']]]
+  ['7_20ffi_20binding_20notes_0',['7. FFI Binding Notes',['../md_migration-3_80.html#autotoc_md23',1,'']]]
 ];

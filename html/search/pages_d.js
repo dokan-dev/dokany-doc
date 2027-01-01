@@ -1,4 +1,25 @@
 var searchData=
 [
-  ['unmounting_0',['Unmounting',['../index.html#autotoc_md5',1,'']]]
+  ['default_20and_20per_20instance_20logging_0',['Process-Default and Per-Instance Logging',['../md_migration-3_80.html#autotoc_md14',1,'']]],
+  ['dokan_202_20x_20to_203_200_1',['Migrating from Dokan 2.x to 3.0',['../md_migration-3_80.html',1,'']]],
+  ['dokan_20dotnet_20c_2',['&lt;span class=&quot;tt&quot;&gt;dokan-dotnet&lt;/span&gt; (C#)',['../md_migration-3_80.html#autotoc_md24',1,'']]],
+  ['dokan_20doxygen_3',['Dokan Doxygen',['../index.html',1,'']]],
+  ['dokan_20file_20info_20life_20time_4',['Dokan File Info Life Time',['../index.html#autotoc_md2',1,'']]],
+  ['dokan_20operations_5',['Dokan operations',['../index.html#autotoc_md1',1,'']]],
+  ['dokan_20rust_20rust_6',['&lt;span class=&quot;tt&quot;&gt;dokan-rust&lt;/span&gt; (Rust)',['../md_migration-3_80.html#autotoc_md25',1,'']]],
+  ['dokan_5fdriver_5fversion_7',['1. Versioning: &lt;span class=&quot;tt&quot;&gt;DOKAN_VERSION&lt;/span&gt; vs &lt;span class=&quot;tt&quot;&gt;DOKAN_DRIVER_VERSION&lt;/span&gt;',['../md_migration-3_80.html#autotoc_md11',1,'']]],
+  ['dokan_5ffile_5finfo_8',['5. &lt;span class=&quot;tt&quot;&gt;DOKAN_FILE_INFO&lt;/span&gt;',['../md_migration-3_80.html#autotoc_md20',1,'']]],
+  ['dokan_5fmount_5fpoint_5finfo_20arena_9',['4. &lt;span class=&quot;tt&quot;&gt;DOKAN_MOUNT_POINT_INFO&lt;/span&gt; Arena',['../md_migration-3_80.html#autotoc_md19',1,'']]],
+  ['dokan_5fnp_10',['Rebase Checklist for Open Draft PR #1405 (&lt;span class=&quot;tt&quot;&gt;dokan_np&lt;/span&gt;)',['../md_migration-3_80.html#autotoc_md28',1,'']]],
+  ['dokan_5foperations_11',['3. &lt;span class=&quot;tt&quot;&gt;StructSize&lt;/span&gt;, &lt;span class=&quot;tt&quot;&gt;DOKAN_OPTIONS&lt;/span&gt;, and &lt;span class=&quot;tt&quot;&gt;DOKAN_OPERATIONS&lt;/span&gt;',['../md_migration-3_80.html#autotoc_md16',1,'']]],
+  ['dokan_5foperations_20changes_12',['&lt;span class=&quot;tt&quot;&gt;DOKAN_OPTIONS&lt;/span&gt; and &lt;span class=&quot;tt&quot;&gt;DOKAN_OPERATIONS&lt;/span&gt; Changes',['../md_migration-3_80.html#autotoc_md18',1,'']]],
+  ['dokan_5foptions_20and_20dokan_5foperations_13',['3. &lt;span class=&quot;tt&quot;&gt;StructSize&lt;/span&gt;, &lt;span class=&quot;tt&quot;&gt;DOKAN_OPTIONS&lt;/span&gt;, and &lt;span class=&quot;tt&quot;&gt;DOKAN_OPERATIONS&lt;/span&gt;',['../md_migration-3_80.html#autotoc_md16',1,'']]],
+  ['dokan_5foptions_20and_20dokan_5foperations_20changes_14',['&lt;span class=&quot;tt&quot;&gt;DOKAN_OPTIONS&lt;/span&gt; and &lt;span class=&quot;tt&quot;&gt;DOKAN_OPERATIONS&lt;/span&gt; Changes',['../md_migration-3_80.html#autotoc_md18',1,'']]],
+  ['dokan_5fversion_20vs_20dokan_5fdriver_5fversion_15',['1. Versioning: &lt;span class=&quot;tt&quot;&gt;DOKAN_VERSION&lt;/span&gt; vs &lt;span class=&quot;tt&quot;&gt;DOKAN_DRIVER_VERSION&lt;/span&gt;',['../md_migration-3_80.html#autotoc_md11',1,'']]],
+  ['dokaninit_20and_20dokanshutdown_20no_20seh_16',['&lt;span class=&quot;tt&quot;&gt;DokanInit&lt;/span&gt; and &lt;span class=&quot;tt&quot;&gt;DokanShutdown&lt;/span&gt; (No SEH)',['../md_migration-3_80.html#autotoc_md13',1,'']]],
+  ['dokanshutdown_20no_20seh_17',['&lt;span class=&quot;tt&quot;&gt;DokanInit&lt;/span&gt; and &lt;span class=&quot;tt&quot;&gt;DokanShutdown&lt;/span&gt; (No SEH)',['../md_migration-3_80.html#autotoc_md13',1,'']]],
+  ['dotnet_20c_18',['&lt;span class=&quot;tt&quot;&gt;dokan-dotnet&lt;/span&gt; (C#)',['../md_migration-3_80.html#autotoc_md24',1,'']]],
+  ['doxygen_19',['Dokan Doxygen',['../index.html',1,'']]],
+  ['draft_20pr_201405_20dokan_5fnp_20',['Rebase Checklist for Open Draft PR #1405 (&lt;span class=&quot;tt&quot;&gt;dokan_np&lt;/span&gt;)',['../md_migration-3_80.html#autotoc_md28',1,'']]],
+  ['draft_20pr_20rebase_20checklist_20and_20abi_20freeze_20status_21',['9. Draft PR Rebase Checklist and ABI Freeze Status',['../md_migration-3_80.html#autotoc_md27',1,'']]]
 ];

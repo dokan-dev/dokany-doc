@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['_5bunion_5d_2e_5f_5funnamed0_5f_5f_0',['[union].__unnamed0__',['../union_f_i_l_e___r_e_n_a_m_e___i_n_f_o_r_m_a_t_i_o_n_1_1_0funion_0e_8____unnamed0____.html',1,'FILE_RENAME_INFORMATION']]]
+  ['0_0',['0',['../md_migration-3_80.html#autotoc_md21',1,'6. Callback Signature Changes (2.x to 3.0.0)'],['../md_migration-3_80.html',1,'Migrating from Dokan 2.x to 3.0']]],
+  ['0_200_1',['6. Callback Signature Changes (2.x to 3.0.0)',['../md_migration-3_80.html#autotoc_md21',1,'']]]
 ];
