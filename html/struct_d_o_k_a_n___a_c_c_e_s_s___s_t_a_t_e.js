@@ -9,6 +9,6 @@ var struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e =
     [ "OriginalDesiredAccess", "struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#a21b2d24f5242662ef06e82f12b6628b9", null ],
     [ "PreviouslyGrantedAccess", "struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#aa20d1830417b47017701664e2b76a603", null ],
     [ "RemainingDesiredAccess", "struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#ae7736aef814684554d7c201e3d2edb23", null ],
-    [ "SecurityDescriptor", "struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#a941955ddd3f897be0f40728235200c62", null ],
+    [ "SecurityDescriptor", "struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#a274477c9e3111ee1784e9c6002904574", null ],
     [ "SecurityEvaluated", "struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html#a0911d445c1217923df0fc03086084379", null ]
 ];

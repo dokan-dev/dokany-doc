@@ -2,6 +2,8 @@ var annotated_dup =
 [
     [ "PDOKAN_ACCESS_STATE", "struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e.html", "struct_d_o_k_a_n___a_c_c_e_s_s___s_t_a_t_e" ],
     [ "PDOKAN_BASIC_INFORMATION", "struct_d_o_k_a_n___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html", "struct_d_o_k_a_n___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n" ],
+    [ "PDOKAN_CREATE_PARAMS", "struct_d_o_k_a_n___c_r_e_a_t_e___p_a_r_a_m_s.html", "struct_d_o_k_a_n___c_r_e_a_t_e___p_a_r_a_m_s" ],
+    [ "PDOKAN_CREATE_RESULT", "struct_d_o_k_a_n___c_r_e_a_t_e___r_e_s_u_l_t.html", "struct_d_o_k_a_n___c_r_e_a_t_e___r_e_s_u_l_t" ],
     [ "PDOKAN_FILE_INFO", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o" ],
     [ "PDOKAN_FILE_INFORMATION", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n.html", "struct_d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n" ],
     [ "PDOKAN_FIND_DATA", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a" ],

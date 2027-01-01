@@ -127,6 +127,12 @@ Macros</h2></td></tr>
 <tr class="memitem:gaa938806369171ab6a14a1ead6b3a4211" id="r_gaa938806369171ab6a14a1ead6b3a4211"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaa938806369171ab6a14a1ead6b3a4211">FILE_OVERWRITE</a>&#160;&#160;&#160;0x00000004</td></tr>
 <tr class="memitem:ga3ffe0bb281e37c04e8e688f93f5bb6f1" id="r_ga3ffe0bb281e37c04e8e688f93f5bb6f1"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga3ffe0bb281e37c04e8e688f93f5bb6f1">FILE_OVERWRITE_IF</a>&#160;&#160;&#160;0x00000005</td></tr>
 <tr class="memitem:ga2990f449abde3bac8cff95c222909534" id="r_ga2990f449abde3bac8cff95c222909534"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga2990f449abde3bac8cff95c222909534">FILE_MAXIMUM_DISPOSITION</a>&#160;&#160;&#160;0x00000005</td></tr>
+<tr class="memitem:ga9afe438446773f9ba58f18101d216755" id="r_ga9afe438446773f9ba58f18101d216755"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga9afe438446773f9ba58f18101d216755">FILE_SUPERSEDED</a>&#160;&#160;&#160;0x00000000</td></tr>
+<tr class="memitem:gacb53c55140ce02915e54cb703cd03f88" id="r_gacb53c55140ce02915e54cb703cd03f88"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gacb53c55140ce02915e54cb703cd03f88">FILE_OPENED</a>&#160;&#160;&#160;0x00000001</td></tr>
+<tr class="memitem:ga69419791eb259c01559cb09b3d96f881" id="r_ga69419791eb259c01559cb09b3d96f881"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga69419791eb259c01559cb09b3d96f881">FILE_CREATED</a>&#160;&#160;&#160;0x00000002</td></tr>
+<tr class="memitem:ga836b28fd5dccec1ef0a83776cf4482df" id="r_ga836b28fd5dccec1ef0a83776cf4482df"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga836b28fd5dccec1ef0a83776cf4482df">FILE_OVERWRITTEN</a>&#160;&#160;&#160;0x00000003</td></tr>
+<tr class="memitem:ga9ed196c61ace7160e1a9c32b5867d790" id="r_ga9ed196c61ace7160e1a9c32b5867d790"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga9ed196c61ace7160e1a9c32b5867d790">FILE_EXISTS</a>&#160;&#160;&#160;0x00000004</td></tr>
+<tr class="memitem:ga24bf3eeada04e097fea8e2937b79eb7a" id="r_ga24bf3eeada04e097fea8e2937b79eb7a"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga24bf3eeada04e097fea8e2937b79eb7a">FILE_DOES_NOT_EXIST</a>&#160;&#160;&#160;0x00000005</td></tr>
 <tr class="memitem:ga50b1070051c21af89b1a8838745347bf" id="r_ga50b1070051c21af89b1a8838745347bf"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga50b1070051c21af89b1a8838745347bf">FILE_DIRECTORY_FILE</a>&#160;&#160;&#160;0x00000001</td></tr>
 <tr class="memitem:gaabeca9fcc2089896bd310836149eef71" id="r_gaabeca9fcc2089896bd310836149eef71"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gaabeca9fcc2089896bd310836149eef71">FILE_WRITE_THROUGH</a>&#160;&#160;&#160;0x00000002</td></tr>
 <tr class="memitem:gab5c68841c84c9583dbb4025b082b08e5" id="r_gab5c68841c84c9583dbb4025b082b08e5"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#gab5c68841c84c9583dbb4025b082b08e5">FILE_SEQUENTIAL_ONLY</a>&#160;&#160;&#160;0x00000004</td></tr>
@@ -246,6 +252,21 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Create disposition: create a new file; fail if it already exists. </p>
+
+</div>
+</div>
+<a id="ga69419791eb259c01559cb09b3d96f881" name="ga69419791eb259c01559cb09b3d96f881"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga69419791eb259c01559cb09b3d96f881">&#9670;&#160;</a></span>FILE_CREATED</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FILE_CREATED&#160;&#160;&#160;0x00000002</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Create result information: a new file or directory was created. </p>
 
 </div>
 </div>
@@ -381,6 +402,36 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Disposition flag: request POSIX unlink semantics on delete. </p>
+
+</div>
+</div>
+<a id="ga24bf3eeada04e097fea8e2937b79eb7a" name="ga24bf3eeada04e097fea8e2937b79eb7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga24bf3eeada04e097fea8e2937b79eb7a">&#9670;&#160;</a></span>FILE_DOES_NOT_EXIST</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FILE_DOES_NOT_EXIST&#160;&#160;&#160;0x00000005</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Create result information: the target object does not exist. </p>
+
+</div>
+</div>
+<a id="ga9ed196c61ace7160e1a9c32b5867d790" name="ga9ed196c61ace7160e1a9c32b5867d790"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9ed196c61ace7160e1a9c32b5867d790">&#9670;&#160;</a></span>FILE_EXISTS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FILE_EXISTS&#160;&#160;&#160;0x00000004</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Create result information: the target object already exists. </p>
 
 </div>
 </div>
@@ -579,6 +630,21 @@ Macros</h2></td></tr>
 
 </div>
 </div>
+<a id="gacb53c55140ce02915e54cb703cd03f88" name="gacb53c55140ce02915e54cb703cd03f88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gacb53c55140ce02915e54cb703cd03f88">&#9670;&#160;</a></span>FILE_OPENED</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FILE_OPENED&#160;&#160;&#160;0x00000001</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Create result information: an existing file or directory was opened. </p>
+
+</div>
+</div>
 <a id="gaa938806369171ab6a14a1ead6b3a4211" name="gaa938806369171ab6a14a1ead6b3a4211"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaa938806369171ab6a14a1ead6b3a4211">&#9670;&#160;</a></span>FILE_OVERWRITE</h2>
 
@@ -606,6 +672,21 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Create disposition: overwrite existing file or create a new file. </p>
+
+</div>
+</div>
+<a id="ga836b28fd5dccec1ef0a83776cf4482df" name="ga836b28fd5dccec1ef0a83776cf4482df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga836b28fd5dccec1ef0a83776cf4482df">&#9670;&#160;</a></span>FILE_OVERWRITTEN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FILE_OVERWRITTEN&#160;&#160;&#160;0x00000003</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Create result information: an existing file was overwritten. </p>
 
 </div>
 </div>
@@ -846,6 +927,21 @@ Macros</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Create disposition: replace existing file or create a new file. </p>
+
+</div>
+</div>
+<a id="ga9afe438446773f9ba58f18101d216755" name="ga9afe438446773f9ba58f18101d216755"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9afe438446773f9ba58f18101d216755">&#9670;&#160;</a></span>FILE_SUPERSEDED</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define FILE_SUPERSEDED&#160;&#160;&#160;0x00000000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Create result information: an existing file was superseded. </p>
 
 </div>
 </div>

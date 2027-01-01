@@ -124,23 +124,23 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a
 Data Fields</h2></td></tr>
 <tr class="memitem:ae6bf8907c56258ef5c6f51575085161b" id="r_ae6bf8907c56258ef5c6f51575085161b"><td class="memItemLeft">USHORT&#160;</td><td class="memItemRight"><a class="el" href="#ae6bf8907c56258ef5c6f51575085161b">Length</a></td></tr>
 <tr class="memitem:a6d99c4ba86047ac07fad962908940559" id="r_a6d99c4ba86047ac07fad962908940559"><td class="memItemLeft">USHORT&#160;</td><td class="memItemRight"><a class="el" href="#a6d99c4ba86047ac07fad962908940559">MaximumLength</a></td></tr>
-<tr class="memitem:a5bd773e8846f34d5122ce4ee51920652" id="r_a5bd773e8846f34d5122ce4ee51920652"><td class="memItemLeft">PWSTR&#160;</td><td class="memItemRight"><a class="el" href="#a5bd773e8846f34d5122ce4ee51920652">Buffer</a></td></tr>
+<tr class="memitem:a755ca3b7bbeb1dc8ba405ccd131e7157" id="r_a755ca3b7bbeb1dc8ba405ccd131e7157"><td class="memItemLeft">PCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#a755ca3b7bbeb1dc8ba405ccd131e7157">Buffer</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Layout-compatible counted UTF-16 string descriptor matching NT <code><a class="el" href="struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html" title="Structure is used to define Unicode strings.">UNICODE_STRING</a></code> without requiring <code>&lt;winternl.h&gt;</code>. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
-<a id="a5bd773e8846f34d5122ce4ee51920652" name="a5bd773e8846f34d5122ce4ee51920652"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5bd773e8846f34d5122ce4ee51920652">&#9670;&#160;</a></span>Buffer</h2>
+<a id="a755ca3b7bbeb1dc8ba405ccd131e7157" name="a755ca3b7bbeb1dc8ba405ccd131e7157"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a755ca3b7bbeb1dc8ba405ccd131e7157">&#9670;&#160;</a></span>Buffer</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">PWSTR PDOKAN_UNICODE_STRING::Buffer</td>
+          <td class="memname">PCWSTR PDOKAN_UNICODE_STRING::Buffer</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Pointer to the UTF-16 character buffer. </p>
+<p>Read-only pointer to the UTF-16 character buffer. </p>
 
 </div>
 </div>
@@ -155,7 +155,7 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Length, in bytes, of the string stored in <a class="el" href="#a5bd773e8846f34d5122ce4ee51920652" title="Buffer">Buffer</a> (excluding any NUL). </p>
+<p>Length, in bytes, of the string stored in <a class="el" href="#a755ca3b7bbeb1dc8ba405ccd131e7157" title="Buffer">Buffer</a> (excluding any NUL). </p>
 
 </div>
 </div>
@@ -170,7 +170,7 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Allocated capacity, in bytes, of <a class="el" href="#a5bd773e8846f34d5122ce4ee51920652" title="Buffer">Buffer</a>. </p>
+<p>Allocated capacity, in bytes, of <a class="el" href="#a755ca3b7bbeb1dc8ba405ccd131e7157" title="Buffer">Buffer</a>. </p>
 
 </div>
 </div>

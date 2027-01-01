@@ -8,7 +8,7 @@ var struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s =
     [ "FlushFileBuffers", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a4c9bed0bba178a22b8212d3f8be8797a", null ],
     [ "GetDiskFreeSpace", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a0597987b0a932838887ce02e94ae3a9c", null ],
     [ "GetFileInformation", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ad43c1e71c3cb84d885581c2b4e83c931", null ],
-    [ "GetFileSecurity", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a9c0d97925a9d28a582fb3b9c8a62828e", null ],
+    [ "GetFileSecurity", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a6598ed8d2541a4e238a1cafea816dc20", null ],
     [ "GetVolumeInformation", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aca2389475c387aef9964a831331b674f", null ],
     [ "LockFile", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2d26012b1132ec235ec26dad7bc3789a", null ],
     [ "Mounted", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a52b139b7529d12c9a8caeffe87503b75", null ],
@@ -19,11 +19,11 @@ var struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s =
     [ "SetEndOfFile", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a65c1d2362c42df2ad652b4ea61f12fd9", null ],
     [ "SetFileBasicInformation", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab74ff4c57dae6c100cb36767066f4daa", null ],
     [ "SetFileDisposition", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a0a36e4d773653d34939cfd5bbbeed97f", null ],
-    [ "SetFileSecurity", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aaf8c2d6643673c03a8c115c9bacd586e", null ],
+    [ "SetFileSecurity", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aea99e9fa05e70aa701edcb31e7184e8e", null ],
     [ "SetValidDataLength", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a20b203c98d55c858fa36e355c540cf4b", null ],
     [ "StructSize", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a5040d8a5d7fd64114e7deaa497bd3799", null ],
     [ "UnlockFile", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a71696df48377654df18888717a248961", null ],
     [ "Unmounted", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#afead1ab1e73965928685c2fc06ee846c", null ],
     [ "WriteFile", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a992b6698aff8e029f8200c7b810051bf", null ],
-    [ "ZwCreateFile", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a2aee5e6875191c19018262cde2cc33f9", null ]
+    [ "ZwCreateFile", "struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a03f841e9e9d0d03e573a82495f8e162b", null ]
 ];
