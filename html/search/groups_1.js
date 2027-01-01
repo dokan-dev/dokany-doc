@@ -4,10 +4,11 @@ var searchData=
   ['dokan_20notify_1',['Dokan Notify',['../group___dokan_notify.html',1,'']]],
   ['dokan_5ffeature_2',['DOKAN_FEATURE',['../group___d_o_k_a_n___f_e_a_t_u_r_e.html',1,'']]],
   ['dokan_5ffile_5finfo_5fflag_3',['DOKAN_FILE_INFO_FLAG',['../group___d_o_k_a_n___f_i_l_e___i_n_f_o___f_l_a_g.html',1,'']]],
-  ['dokan_5ffile_5fsystem_5ftype_4',['DOKAN_FILE_SYSTEM_TYPE',['../group___d_o_k_a_n___f_i_l_e___s_y_s_t_e_m___t_y_p_e.html',1,'']]],
-  ['dokan_5ffind_5',['DOKAN_FIND',['../group___d_o_k_a_n___f_i_n_d.html',1,'']]],
-  ['dokan_5finit_5fflag_6',['DOKAN_INIT_FLAG',['../group___d_o_k_a_n___i_n_i_t___f_l_a_g.html',1,'']]],
-  ['dokan_5flog_5flevel_7',['DOKAN_LOG_LEVEL',['../group___d_o_k_a_n___l_o_g___l_e_v_e_l.html',1,'']]],
-  ['dokan_5foption_8',['DOKAN_OPTION',['../group___d_o_k_a_n___o_p_t_i_o_n.html',1,'']]],
-  ['dokanmainresult_9',['DokanMainResult',['../group___dokan_main_result.html',1,'']]]
+  ['dokan_5ffile_5finformation_5fflag_4',['DOKAN_FILE_INFORMATION_FLAG',['../group___d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n___f_l_a_g.html',1,'']]],
+  ['dokan_5ffile_5fsystem_5ftype_5',['DOKAN_FILE_SYSTEM_TYPE',['../group___d_o_k_a_n___f_i_l_e___s_y_s_t_e_m___t_y_p_e.html',1,'']]],
+  ['dokan_5ffind_6',['DOKAN_FIND',['../group___d_o_k_a_n___f_i_n_d.html',1,'']]],
+  ['dokan_5finit_5fflag_7',['DOKAN_INIT_FLAG',['../group___d_o_k_a_n___i_n_i_t___f_l_a_g.html',1,'']]],
+  ['dokan_5flog_5flevel_8',['DOKAN_LOG_LEVEL',['../group___d_o_k_a_n___l_o_g___l_e_v_e_l.html',1,'']]],
+  ['dokan_5foption_9',['DOKAN_OPTION',['../group___d_o_k_a_n___o_p_t_i_o_n.html',1,'']]],
+  ['dokanmainresult_10',['DokanMainResult',['../group___dokan_main_result.html',1,'']]]
 ];

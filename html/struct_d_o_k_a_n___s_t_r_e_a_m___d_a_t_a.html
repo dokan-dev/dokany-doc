@@ -115,20 +115,54 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a
 </div><!--header-->
 <div class="contents">
 
-<p>NT-native stream entry passed to <a class="el" href="dokan_8h.html#a53e0586fd2ea4a0cd5067077bd69beef" title="PFillFindStreamData">PFillFindStreamData</a> during <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#adfbc13dc51b86f1f66c6d49a8a5e2536" title="DOKAN_OPERATIONS::FindStreams">DOKAN_OPERATIONS::FindStreams</a> enumeration.  
+<p>Extensible NT-native stream entry passed to <a class="el" href="dokan_8h.html#acde0ca8d752b31cbca4e76a64e9d7216" title="PFillFindStreamData">PFillFindStreamData</a> during <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a8e68fc7756f36e7c3f200c65b864981e" title="DOKAN_OPERATIONS::FindStreams">DOKAN_OPERATIONS::FindStreams</a> enumeration.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="dokan_8h_source.html">dokan.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
+<tr class="memitem:a1ac3c28e47123fb46cab9b52dbf5ed1d" id="r_a1ac3c28e47123fb46cab9b52dbf5ed1d"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a1ac3c28e47123fb46cab9b52dbf5ed1d">StructSize</a></td></tr>
+<tr class="memitem:a6611ea4986eefef05635d2915b1d76b6" id="r_a6611ea4986eefef05635d2915b1d76b6"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a6611ea4986eefef05635d2915b1d76b6">Flags</a></td></tr>
 <tr class="memitem:a7422f26f3963ec14a8ab0a3ccbdd3d92" id="r_a7422f26f3963ec14a8ab0a3ccbdd3d92"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a7422f26f3963ec14a8ab0a3ccbdd3d92">StreamSize</a></td></tr>
 <tr class="memitem:adfe1e1a0779d48453f6ba854b9c6327b" id="r_adfe1e1a0779d48453f6ba854b9c6327b"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#adfe1e1a0779d48453f6ba854b9c6327b">StreamAllocationSize</a></td></tr>
 <tr class="memitem:aad5c10259be6789ba1a9b90989e15fea" id="r_aad5c10259be6789ba1a9b90989e15fea"><td class="memItemLeft">LPCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#aad5c10259be6789ba1a9b90989e15fea">StreamName</a></td></tr>
+<tr class="memitem:a3c37d9de2c1484cdece9efb3a4cd7f50" id="r_a3c37d9de2c1484cdece9efb3a4cd7f50"><td class="memItemLeft">PVOID&#160;</td><td class="memItemRight"><a class="el" href="#a3c37d9de2c1484cdece9efb3a4cd7f50">ReservedPtr</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>NT-native stream entry passed to <a class="el" href="dokan_8h.html#a53e0586fd2ea4a0cd5067077bd69beef" title="PFillFindStreamData">PFillFindStreamData</a> during <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#adfbc13dc51b86f1f66c6d49a8a5e2536" title="DOKAN_OPERATIONS::FindStreams">DOKAN_OPERATIONS::FindStreams</a> enumeration. </p>
+<div class="textblock"><p>Extensible NT-native stream entry passed to <a class="el" href="dokan_8h.html#acde0ca8d752b31cbca4e76a64e9d7216" title="PFillFindStreamData">PFillFindStreamData</a> during <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a8e68fc7756f36e7c3f200c65b864981e" title="DOKAN_OPERATIONS::FindStreams">DOKAN_OPERATIONS::FindStreams</a> enumeration. </p>
+<p>Zero-initialize this structure (32 bytes on Win32, 40 bytes on x64 and ARM64, zero implicit padding) and set <a class="el" href="#a1ac3c28e47123fb46cab9b52dbf5ed1d" title="DOKAN_STREAM_DATA::StructSize">DOKAN_STREAM_DATA::StructSize</a> to <code>sizeof(DOKAN_STREAM_DATA)</code>. Callers compiled against a newer 3.x header may pass a larger <a class="el" href="#a1ac3c28e47123fb46cab9b52dbf5ed1d" title="DOKAN_STREAM_DATA::StructSize">DOKAN_STREAM_DATA::StructSize</a> that is a multiple of 8 bytes provided every trailing byte in <span class="tt">[sizeof(DOKAN_STREAM_DATA), <a class="el" href="#a1ac3c28e47123fb46cab9b52dbf5ed1d">StructSize</a>)</span> is zero. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
+<a id="a6611ea4986eefef05635d2915b1d76b6" name="a6611ea4986eefef05635d2915b1d76b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6611ea4986eefef05635d2915b1d76b6">&#9670;&#160;</a></span>Flags</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG PDOKAN_STREAM_DATA::Flags</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Reserved for future 3.x use. Must be <code>0</code>. </p>
+
+</div>
+</div>
+<a id="a3c37d9de2c1484cdece9efb3a4cd7f50" name="a3c37d9de2c1484cdece9efb3a4cd7f50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c37d9de2c1484cdece9efb3a4cd7f50">&#9670;&#160;</a></span>ReservedPtr</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">PVOID PDOKAN_STREAM_DATA::ReservedPtr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Reserved pointer for future 3.x use (keeps an even pointer count). Must be <code>NULL</code>. </p>
+
+</div>
+</div>
 <a id="adfe1e1a0779d48453f6ba854b9c6327b" name="adfe1e1a0779d48453f6ba854b9c6327b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adfe1e1a0779d48453f6ba854b9c6327b">&#9670;&#160;</a></span>StreamAllocationSize</h2>
 
@@ -155,7 +189,7 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Non-empty NUL-terminated NT stream name (for example, <code>"::$DATA"</code> or <code>":alt:$DATA"</code>, at most 32767 WCHARs). Copied by <a class="el" href="dokan_8h.html#a53e0586fd2ea4a0cd5067077bd69beef" title="PFillFindStreamData">PFillFindStreamData</a> before returning. Passing <code>NULL</code> or an empty string fails the query with <code>STATUS_INVALID_PARAMETER</code>; exceeding 32767 WCHARs fails with <code>STATUS_NAME_TOO_LONG</code>. </p>
+<p>Non-empty NUL-terminated NT stream name (for example, <code>"::$DATA"</code> or <code>":alt:$DATA"</code>, at most 32767 WCHARs). Copied by <a class="el" href="dokan_8h.html#acde0ca8d752b31cbca4e76a64e9d7216" title="PFillFindStreamData">PFillFindStreamData</a> before returning. Passing <code>NULL</code> or an empty string fails the query with <code>STATUS_INVALID_PARAMETER</code>; exceeding 32767 WCHARs fails with <code>STATUS_NAME_TOO_LONG</code>. </p>
 
 </div>
 </div>
@@ -171,6 +205,21 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Logical stream size in bytes. </p>
+
+</div>
+</div>
+<a id="a1ac3c28e47123fb46cab9b52dbf5ed1d" name="a1ac3c28e47123fb46cab9b52dbf5ed1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ac3c28e47123fb46cab9b52dbf5ed1d">&#9670;&#160;</a></span>StructSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG PDOKAN_STREAM_DATA::StructSize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Size of this structure, in bytes. Must be at least <a class="el" href="dokan_8h.html#aea71ba37dce4bb24e8132d325e0d561e" title="DOKAN_STREAM_DATA_V3_0_SIZE">DOKAN_STREAM_DATA_V3_0_SIZE</a> and a multiple of 8. </p>
 
 </div>
 </div>

@@ -115,13 +115,15 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a
 </div><!--header-->
 <div class="contents">
 
-<p>NT-native directory entry passed to <a class="el" href="dokan_8h.html#a83e586bdbb5b52bf3c556934ac7eac6d" title="PFillFindData">PFillFindData</a> during directory enumeration.  
+<p>Extensible NT-native directory entry passed to <a class="el" href="dokan_8h.html#a1964a409b87885a7fe69ade93f7a940d" title="PFillFindData">PFillFindData</a> during directory enumeration.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="dokan_8h_source.html">dokan.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
+<tr class="memitem:aae09a3e06fb7791b9288b1f047c3037d" id="r_aae09a3e06fb7791b9288b1f047c3037d"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#aae09a3e06fb7791b9288b1f047c3037d">StructSize</a></td></tr>
+<tr class="memitem:a94945ea181d53ff8db9e3866faaa0e6c" id="r_a94945ea181d53ff8db9e3866faaa0e6c"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a94945ea181d53ff8db9e3866faaa0e6c">Flags</a></td></tr>
 <tr class="memitem:a133cd7ff0f408bfb65eea2916c9e3e0c" id="r_a133cd7ff0f408bfb65eea2916c9e3e0c"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a133cd7ff0f408bfb65eea2916c9e3e0c">FileAttributes</a></td></tr>
 <tr class="memitem:a7cba374cc298878d9a252118d796ba10" id="r_a7cba374cc298878d9a252118d796ba10"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a7cba374cc298878d9a252118d796ba10">ReparseTag</a></td></tr>
 <tr class="memitem:a5db2a16609b6a7e7b20d30a0e79a5b8b" id="r_a5db2a16609b6a7e7b20d30a0e79a5b8b"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a5db2a16609b6a7e7b20d30a0e79a5b8b">CreationTime</a></td></tr>
@@ -132,9 +134,11 @@ Data Fields</h2></td></tr>
 <tr class="memitem:a9261c1578ae5e8a8658ccd164fbd9351" id="r_a9261c1578ae5e8a8658ccd164fbd9351"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a9261c1578ae5e8a8658ccd164fbd9351">EndOfFile</a></td></tr>
 <tr class="memitem:a81dac727585c6e5e5e772b396effc787" id="r_a81dac727585c6e5e5e772b396effc787"><td class="memItemLeft">ULONG64&#160;</td><td class="memItemRight"><a class="el" href="#a81dac727585c6e5e5e772b396effc787">FileIndex</a></td></tr>
 <tr class="memitem:a2419bed51e83a08b29acebbc2e312c65" id="r_a2419bed51e83a08b29acebbc2e312c65"><td class="memItemLeft">LPCWSTR&#160;</td><td class="memItemRight"><a class="el" href="#a2419bed51e83a08b29acebbc2e312c65">FileName</a></td></tr>
+<tr class="memitem:aa3f1a309b9e218ace58a5cc8bbda321f" id="r_aa3f1a309b9e218ace58a5cc8bbda321f"><td class="memItemLeft">PVOID&#160;</td><td class="memItemRight"><a class="el" href="#aa3f1a309b9e218ace58a5cc8bbda321f">ReservedPtr</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>NT-native directory entry passed to <a class="el" href="dokan_8h.html#a83e586bdbb5b52bf3c556934ac7eac6d" title="PFillFindData">PFillFindData</a> during directory enumeration. </p>
+<div class="textblock"><p>Extensible NT-native directory entry passed to <a class="el" href="dokan_8h.html#a1964a409b87885a7fe69ade93f7a940d" title="PFillFindData">PFillFindData</a> during directory enumeration. </p>
+<p>Zero-initialize this structure (80 bytes on Win32, 88 bytes on x64 and ARM64, zero implicit padding) and set <a class="el" href="#aae09a3e06fb7791b9288b1f047c3037d" title="DOKAN_FIND_DATA::StructSize">DOKAN_FIND_DATA::StructSize</a> to <code>sizeof(DOKAN_FIND_DATA)</code>. Callers compiled against a newer 3.x header may pass a larger <a class="el" href="#aae09a3e06fb7791b9288b1f047c3037d" title="DOKAN_FIND_DATA::StructSize">DOKAN_FIND_DATA::StructSize</a> that is a multiple of 8 bytes provided every trailing byte in <span class="tt">[sizeof(DOKAN_FIND_DATA), <a class="el" href="#aae09a3e06fb7791b9288b1f047c3037d">StructSize</a>)</span> is zero. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
 <a id="ac3f86ce33fdd1527a74af3624765d9cd" name="ac3f86ce33fdd1527a74af3624765d9cd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac3f86ce33fdd1527a74af3624765d9cd">&#9670;&#160;</a></span>AllocationSize</h2>
@@ -237,7 +241,22 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Non-empty NUL-terminated directory entry component name (at most 32767 WCHARs). Copied by <a class="el" href="dokan_8h.html#a83e586bdbb5b52bf3c556934ac7eac6d" title="PFillFindData">PFillFindData</a> before returning; must remain valid only for the duration of the <a class="el" href="dokan_8h.html#a83e586bdbb5b52bf3c556934ac7eac6d" title="PFillFindData">PFillFindData</a> call. Passing <code>NULL</code> or an empty string fails the enumeration with <code>STATUS_INVALID_PARAMETER</code>; exceeding 32767 WCHARs fails with <code>STATUS_NAME_TOO_LONG</code>. </p>
+<p>Non-empty NUL-terminated directory entry component name (at most 32767 WCHARs). Copied by <a class="el" href="dokan_8h.html#a1964a409b87885a7fe69ade93f7a940d" title="PFillFindData">PFillFindData</a> before returning; must remain valid only for the duration of the <a class="el" href="dokan_8h.html#a1964a409b87885a7fe69ade93f7a940d" title="PFillFindData">PFillFindData</a> call. Passing <code>NULL</code> or an empty string fails the enumeration with <code>STATUS_INVALID_PARAMETER</code>; exceeding 32767 WCHARs fails with <code>STATUS_NAME_TOO_LONG</code>. </p>
+
+</div>
+</div>
+<a id="a94945ea181d53ff8db9e3866faaa0e6c" name="a94945ea181d53ff8db9e3866faaa0e6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94945ea181d53ff8db9e3866faaa0e6c">&#9670;&#160;</a></span>Flags</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG PDOKAN_FIND_DATA::Flags</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Reserved for future 3.x use. Must be <code>0</code>. </p>
 
 </div>
 </div>
@@ -283,6 +302,36 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Reparse point tag for FileIdExtd* directory queries. </p>
+
+</div>
+</div>
+<a id="aa3f1a309b9e218ace58a5cc8bbda321f" name="aa3f1a309b9e218ace58a5cc8bbda321f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3f1a309b9e218ace58a5cc8bbda321f">&#9670;&#160;</a></span>ReservedPtr</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">PVOID PDOKAN_FIND_DATA::ReservedPtr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Reserved pointer for future 3.x use (keeps an even pointer count). Must be <code>NULL</code>. </p>
+
+</div>
+</div>
+<a id="aae09a3e06fb7791b9288b1f047c3037d" name="aae09a3e06fb7791b9288b1f047c3037d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae09a3e06fb7791b9288b1f047c3037d">&#9670;&#160;</a></span>StructSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG PDOKAN_FIND_DATA::StructSize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Size of this structure, in bytes. Must be at least <a class="el" href="dokan_8h.html#a5c449f0d06516d209be10b404ade2ce4" title="DOKAN_FIND_DATA_V3_0_SIZE">DOKAN_FIND_DATA_V3_0_SIZE</a> and a multiple of 8. </p>
 
 </div>
 </div>

@@ -50,8 +50,8 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a5a49b00053d14e953f9a88fed9459c15",
-"struct_f_i_l_e___i_d___b_o_t_h___d_i_r___i_n_f_o_r_m_a_t_i_o_n.html#a671c48a55f2f8ec60393b1083d5771ba"
+"struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a19976a114fcafc992eb9e8b2209b85df",
+"struct_f_i_l_e___f_u_l_l___d_i_r___i_n_f_o_r_m_a_t_i_o_n.html#a9840aaf987c6f775d39774934d3b97eb"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

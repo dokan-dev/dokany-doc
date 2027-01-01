@@ -7,7 +7,10 @@ var struct_d_o_k_a_n___f_i_n_d___d_a_t_a =
     [ "FileAttributes", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a133cd7ff0f408bfb65eea2916c9e3e0c", null ],
     [ "FileIndex", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a81dac727585c6e5e5e772b396effc787", null ],
     [ "FileName", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a2419bed51e83a08b29acebbc2e312c65", null ],
+    [ "Flags", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a94945ea181d53ff8db9e3866faaa0e6c", null ],
     [ "LastAccessTime", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a590323c96bd4524e82688e9c97a89e62", null ],
     [ "LastWriteTime", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a73c0eec7e65a542ff40b9618ee3926e2", null ],
-    [ "ReparseTag", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a7cba374cc298878d9a252118d796ba10", null ]
+    [ "ReparseTag", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a7cba374cc298878d9a252118d796ba10", null ],
+    [ "ReservedPtr", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#aa3f1a309b9e218ace58a5cc8bbda321f", null ],
+    [ "StructSize", "struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#aae09a3e06fb7791b9288b1f047c3037d", null ]
 ];

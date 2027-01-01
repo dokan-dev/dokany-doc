@@ -115,21 +115,23 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_d_o_k_a
 </div><!--header-->
 <div class="contents">
 
-<p>NT-native timestamps and file attributes passed to <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab74ff4c57dae6c100cb36767066f4daa" title="DOKAN_OPERATIONS::SetFileBasicInformation">DOKAN_OPERATIONS::SetFileBasicInformation</a>.  
+<p>Extensible NT-native timestamps and file attributes passed to <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab74ff4c57dae6c100cb36767066f4daa" title="DOKAN_OPERATIONS::SetFileBasicInformation">DOKAN_OPERATIONS::SetFileBasicInformation</a>.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="dokan_8h_source.html">dokan.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Data Fields</h2></td></tr>
+<tr class="memitem:ac5f72d57a08e03364f5e53149b84350c" id="r_ac5f72d57a08e03364f5e53149b84350c"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#ac5f72d57a08e03364f5e53149b84350c">StructSize</a></td></tr>
+<tr class="memitem:a7789319f83f6c3470a14e226e50b01d3" id="r_a7789319f83f6c3470a14e226e50b01d3"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a7789319f83f6c3470a14e226e50b01d3">FileAttributes</a></td></tr>
 <tr class="memitem:aaecbb2d2be543436d4d803a1376ce253" id="r_aaecbb2d2be543436d4d803a1376ce253"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#aaecbb2d2be543436d4d803a1376ce253">CreationTime</a></td></tr>
 <tr class="memitem:a4c921570aaaa5a10817cbc87d5cf6143" id="r_a4c921570aaaa5a10817cbc87d5cf6143"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a4c921570aaaa5a10817cbc87d5cf6143">LastAccessTime</a></td></tr>
 <tr class="memitem:ae21647d6bcc348c5e4e39d7673409e44" id="r_ae21647d6bcc348c5e4e39d7673409e44"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#ae21647d6bcc348c5e4e39d7673409e44">LastWriteTime</a></td></tr>
 <tr class="memitem:a2b1bfd797973a17a0eb07141ed2a7d64" id="r_a2b1bfd797973a17a0eb07141ed2a7d64"><td class="memItemLeft">LARGE_INTEGER&#160;</td><td class="memItemRight"><a class="el" href="#a2b1bfd797973a17a0eb07141ed2a7d64">ChangeTime</a></td></tr>
-<tr class="memitem:a7789319f83f6c3470a14e226e50b01d3" id="r_a7789319f83f6c3470a14e226e50b01d3"><td class="memItemLeft">ULONG&#160;</td><td class="memItemRight"><a class="el" href="#a7789319f83f6c3470a14e226e50b01d3">FileAttributes</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>NT-native timestamps and file attributes passed to <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab74ff4c57dae6c100cb36767066f4daa" title="DOKAN_OPERATIONS::SetFileBasicInformation">DOKAN_OPERATIONS::SetFileBasicInformation</a>. </p>
+<div class="textblock"><p>Extensible NT-native timestamps and file attributes passed to <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ab74ff4c57dae6c100cb36767066f4daa" title="DOKAN_OPERATIONS::SetFileBasicInformation">DOKAN_OPERATIONS::SetFileBasicInformation</a>. </p>
+<p>Populated by the Dokan library (40 bytes on Win32, x64, and ARM64, zero implicit padding) with <a class="el" href="#ac5f72d57a08e03364f5e53149b84350c" title="DOKAN_BASIC_INFORMATION::StructSize">DOKAN_BASIC_INFORMATION::StructSize</a> set to <code>sizeof(DOKAN_BASIC_INFORMATION)</code>. Unlike WDK <code><a class="el" href="struct_f_i_l_e___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html" title="Used as an argument to routines that query or set file information.">FILE_BASIC_INFORMATION</a></code>, <a class="el" href="#a7789319f83f6c3470a14e226e50b01d3" title="DOKAN_BASIC_INFORMATION::FileAttributes">DOKAN_BASIC_INFORMATION::FileAttributes</a> sits at offset 4 immediately after <a class="el" href="#ac5f72d57a08e03364f5e53149b84350c" title="DOKAN_BASIC_INFORMATION::StructSize">DOKAN_BASIC_INFORMATION::StructSize</a>; always copy field by field rather than via <code>memcpy</code>.</p>
 <p>Per [MS-FSCC], a timestamp value of 0 leaves that timestamp unchanged, -1 freezes automatic updates on the handle, and -2 restores automatic updates. A <a class="el" href="#a7789319f83f6c3470a14e226e50b01d3" title="FileAttributes">FileAttributes</a> value of 0 leaves file attributes unchanged. </p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Field Documentation</h2>
 <a id="a2b1bfd797973a17a0eb07141ed2a7d64" name="a2b1bfd797973a17a0eb07141ed2a7d64"></a>
@@ -204,6 +206,21 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>File last write time (100-nanosecond intervals since January 1, 1601 UTC), or 0 / -1 / -2. </p>
+
+</div>
+</div>
+<a id="ac5f72d57a08e03364f5e53149b84350c" name="ac5f72d57a08e03364f5e53149b84350c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5f72d57a08e03364f5e53149b84350c">&#9670;&#160;</a></span>StructSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ULONG PDOKAN_BASIC_INFORMATION::StructSize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Size of this structure, in bytes (at least <a class="el" href="dokan_8h.html#abea6aa53596c88189e54e38fec0bb19a" title="DOKAN_BASIC_INFORMATION_V3_0_SIZE">DOKAN_BASIC_INFORMATION_V3_0_SIZE</a>; set to <code>sizeof(DOKAN_BASIC_INFORMATION)</code> by the loaded library). Callbacks compiled against a newer 3.x header must check <a class="el" href="#ac5f72d57a08e03364f5e53149b84350c" title="DOKAN_BASIC_INFORMATION::StructSize">DOKAN_BASIC_INFORMATION::StructSize</a> before reading any future 3.x tail field. </p>
 
 </div>
 </div>
