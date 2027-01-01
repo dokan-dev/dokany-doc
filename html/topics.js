@@ -12,6 +12,8 @@ var topics =
     [ "DOKAN_WRITE_RESULT_FLAG", "group___d_o_k_a_n___w_r_i_t_e___r_e_s_u_l_t___f_l_a_g.html", "group___d_o_k_a_n___w_r_i_t_e___r_e_s_u_l_t___f_l_a_g" ],
     [ "DOKAN_MUTATION_RESULT_FLAG", "group___d_o_k_a_n___m_u_t_a_t_i_o_n___r_e_s_u_l_t___f_l_a_g.html", "group___d_o_k_a_n___m_u_t_a_t_i_o_n___r_e_s_u_l_t___f_l_a_g" ],
     [ "DOKAN_CLEANUP_OUTCOME", "group___d_o_k_a_n___c_l_e_a_n_u_p___o_u_t_c_o_m_e.html", "group___d_o_k_a_n___c_l_e_a_n_u_p___o_u_t_c_o_m_e" ],
+    [ "DOKAN_VOLUME_INFO_FLAG", "group___d_o_k_a_n___v_o_l_u_m_e___i_n_f_o___f_l_a_g.html", "group___d_o_k_a_n___v_o_l_u_m_e___i_n_f_o___f_l_a_g" ],
+    [ "DOKAN_LOCK_FLAG", "group___d_o_k_a_n___l_o_c_k___f_l_a_g.html", "group___d_o_k_a_n___l_o_c_k___f_l_a_g" ],
     [ "DOKAN_FILE_INFO_FLAG", "group___d_o_k_a_n___f_i_l_e___i_n_f_o___f_l_a_g.html", "group___d_o_k_a_n___f_i_l_e___i_n_f_o___f_l_a_g" ],
     [ "DOKAN_FIND", "group___d_o_k_a_n___f_i_n_d.html", "group___d_o_k_a_n___f_i_n_d" ],
     [ "DOKAN_FILE_INFORMATION_FLAG", "group___d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n___f_l_a_g.html", "group___d_o_k_a_n___f_i_l_e___i_n_f_o_r_m_a_t_i_o_n___f_l_a_g" ],

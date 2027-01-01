@@ -15,6 +15,7 @@ var searchData=
   ['dokan_5foperations_5fv3_5f0_5fsize_12',['DOKAN_OPERATIONS_V3_0_SIZE',['../dokan_8h.html#aae7e70937ba63f61a1d9379855ac06cc',1,'dokan.h']]],
   ['dokan_5foptions_5fv3_5f0_5fsize_13',['DOKAN_OPTIONS_V3_0_SIZE',['../dokan_8h.html#a27589f41bf45337dcf35d32dca06f9ec',1,'dokan.h']]],
   ['dokan_5fstream_5fdata_5fv3_5f0_5fsize_14',['DOKAN_STREAM_DATA_V3_0_SIZE',['../dokan_8h.html#aea71ba37dce4bb24e8132d325e0d561e',1,'dokan.h']]],
-  ['dokan_5fwrite_5fresult_5fv3_5f0_5fsize_15',['DOKAN_WRITE_RESULT_V3_0_SIZE',['../dokan_8h.html#a8f8361d81ff08992c2c79573e18aebf1',1,'dokan.h']]],
-  ['dokanapi_16',['DOKANAPI',['../dokan_8h.html#af58380418f905c3e9d59baeb1a05e8a4',1,'dokan.h']]]
+  ['dokan_5fvolume_5finformation_5fv3_5f0_5fsize_15',['DOKAN_VOLUME_INFORMATION_V3_0_SIZE',['../dokan_8h.html#a6de35abc898c62475288dba8c879c634',1,'dokan.h']]],
+  ['dokan_5fwrite_5fresult_5fv3_5f0_5fsize_16',['DOKAN_WRITE_RESULT_V3_0_SIZE',['../dokan_8h.html#a8f8361d81ff08992c2c79573e18aebf1',1,'dokan.h']]],
+  ['dokanapi_17',['DOKANAPI',['../dokan_8h.html#af58380418f905c3e9d59baeb1a05e8a4',1,'dokan.h']]]
 ];

@@ -241,7 +241,8 @@ Data Fields</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Non-empty NUL-terminated directory entry component name (at most 32767 WCHARs). Copied by <a class="el" href="dokan_8h.html#a1964a409b87885a7fe69ade93f7a940d" title="PFillFindData">PFillFindData</a> before returning; must remain valid only for the duration of the <a class="el" href="dokan_8h.html#a1964a409b87885a7fe69ade93f7a940d" title="PFillFindData">PFillFindData</a> call. Passing <code>NULL</code> or an empty string fails the enumeration with <code>STATUS_INVALID_PARAMETER</code>; exceeding 32767 WCHARs fails with <code>STATUS_NAME_TOO_LONG</code>. </p>
+<p>Non-empty NUL-terminated directory entry component name (at most 32767 WCHARs). Copied by <a class="el" href="dokan_8h.html#a1964a409b87885a7fe69ade93f7a940d" title="PFillFindData">PFillFindData</a> before returning; must remain valid only for the duration of the <a class="el" href="dokan_8h.html#a1964a409b87885a7fe69ade93f7a940d" title="PFillFindData">PFillFindData</a> call. Passing <code>NULL</code> or an empty string fails the enumeration with <code>STATUS_INVALID_PARAMETER</code>; exceeding 32767 WCHARs fails with <code>STATUS_NAME_TOO_LONG</code>.</p>
+<p>Per the 3.0.0 caller contract, directory-entry <code>FileName</code> values (and <code>ShortName</code> values on the wire) must not contain <code>U+0000</code>, backslash (<code>U+005C</code>), <code>'/'</code>, or <code>'</code>:' (<code>"."</code> and <code>".."</code> remain valid whole <code>FileName</code> entries). </p>
 
 </div>
 </div>

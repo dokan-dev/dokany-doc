@@ -18,5 +18,6 @@ var searchData=
   ['dokan_5foptions_15',['DOKAN_OPTIONS',['../struct_d_o_k_a_n___o_p_t_i_o_n_s.html',1,'']]],
   ['dokan_5fstream_5fdata_16',['DOKAN_STREAM_DATA',['../struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html',1,'']]],
   ['dokan_5funicode_5fstring_17',['DOKAN_UNICODE_STRING',['../struct_d_o_k_a_n___u_n_i_c_o_d_e___s_t_r_i_n_g.html',1,'']]],
-  ['dokan_5fwrite_5fresult_18',['DOKAN_WRITE_RESULT',['../struct_d_o_k_a_n___w_r_i_t_e___r_e_s_u_l_t.html',1,'']]]
+  ['dokan_5fvolume_5finformation_18',['DOKAN_VOLUME_INFORMATION',['../struct_d_o_k_a_n___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n.html',1,'']]],
+  ['dokan_5fwrite_5fresult_19',['DOKAN_WRITE_RESULT',['../struct_d_o_k_a_n___w_r_i_t_e___r_e_s_u_l_t.html',1,'']]]
 ];

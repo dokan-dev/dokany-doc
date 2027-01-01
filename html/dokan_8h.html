@@ -133,6 +133,8 @@ Data Structures</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extensible output structure populated by <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a1b7c8c6d22db972b8175c67ab84aa11d" title="DOKAN_OPERATIONS::WriteFile">DOKAN_OPERATIONS::WriteFile</a> on <code>STATUS_SUCCESS</code>.  <a href="struct_d_o_k_a_n___w_r_i_t_e___r_e_s_u_l_t.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PDOKAN_5FMUTATION_5FRESULT" id="r_PDOKAN_5FMUTATION_5FRESULT"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___m_u_t_a_t_i_o_n___r_e_s_u_l_t.html">PDOKAN_MUTATION_RESULT</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extensible output structure populated by <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a47cf4e8795b0ba2b67e2802486a1f663" title="DOKAN_OPERATIONS::Cleanup">DOKAN_OPERATIONS::Cleanup</a> and <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#aa5fdff48295088c3504276e722ec13c8" title="DOKAN_OPERATIONS::SetAllocationSize">DOKAN_OPERATIONS::SetAllocationSize</a>.  <a href="struct_d_o_k_a_n___m_u_t_a_t_i_o_n___r_e_s_u_l_t.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PDOKAN_5FVOLUME_5FINFORMATION" id="r_PDOKAN_5FVOLUME_5FINFORMATION"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n.html">PDOKAN_VOLUME_INFORMATION</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extensible volume and file system metadata buffer passed to <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a1dfaf2690f4bfe9abb8bdbf3f6f597ae" title="DOKAN_OPERATIONS::GetVolumeInformation">DOKAN_OPERATIONS::GetVolumeInformation</a>.  <a href="struct_d_o_k_a_n___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PDOKAN_5FMOUNT_5FPOINT_5FINFO" id="r_PDOKAN_5FMOUNT_5FPOINT_5FINFO"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">PDOKAN_MOUNT_POINT_INFO</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extensible active Dokan mount point entry returned by <a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <a href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PDOKAN_5FBASIC_5FINFORMATION" id="r_PDOKAN_5FBASIC_5FINFORMATION"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_d_o_k_a_n___b_a_s_i_c___i_n_f_o_r_m_a_t_i_o_n.html">PDOKAN_BASIC_INFORMATION</a></td></tr>
@@ -273,6 +275,10 @@ Macros</h2></td></tr>
 <tr class="memitem:gad29590cc6efb17ec09e9020bcf8504bd" id="r_gad29590cc6efb17ec09e9020bcf8504bd"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___c_l_e_a_n_u_p___o_u_t_c_o_m_e.html#gad29590cc6efb17ec09e9020bcf8504bd">DOKAN_CLEANUP_OUTCOME_DECLINED</a>&#160;&#160;&#160;2u</td></tr>
 <tr class="memitem:ga45cef7bd0df24020c91e17b9f4d4f6f0" id="r_ga45cef7bd0df24020c91e17b9f4d4f6f0"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___c_l_e_a_n_u_p___o_u_t_c_o_m_e.html#ga45cef7bd0df24020c91e17b9f4d4f6f0">DOKAN_CLEANUP_OUTCOME_REMOVED</a>&#160;&#160;&#160;3u</td></tr>
 <tr class="memitem:ac0b95d79c44dee2284cf0f9b2f24970f" id="r_ac0b95d79c44dee2284cf0f9b2f24970f"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ac0b95d79c44dee2284cf0f9b2f24970f">DOKAN_MUTATION_RESULT_V3_0_SIZE</a>&#160;&#160;&#160;32u</td></tr>
+<tr class="memitem:ga108aa13ef3492d01ec80e16b3fd30197" id="r_ga108aa13ef3492d01ec80e16b3fd30197"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___v_o_l_u_m_e___i_n_f_o___f_l_a_g.html#ga108aa13ef3492d01ec80e16b3fd30197">DOKAN_VOLUME_INFO_HAS_CREATION_TIME</a>&#160;&#160;&#160;(1u &lt;&lt; 0)</td></tr>
+<tr class="memitem:a6de35abc898c62475288dba8c879c634" id="r_a6de35abc898c62475288dba8c879c634"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a6de35abc898c62475288dba8c879c634">DOKAN_VOLUME_INFORMATION_V3_0_SIZE</a>&#160;&#160;&#160;56u</td></tr>
+<tr class="memitem:ga43113f5d4af5613c940bd5d06aa86f5a" id="r_ga43113f5d4af5613c940bd5d06aa86f5a"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___l_o_c_k___f_l_a_g.html#ga43113f5d4af5613c940bd5d06aa86f5a">DOKAN_LOCK_EXCLUSIVE</a>&#160;&#160;&#160;(1u &lt;&lt; 0)</td></tr>
+<tr class="memitem:ga1822f222fcc8050b8e133979035581b7" id="r_ga1822f222fcc8050b8e133979035581b7"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___l_o_c_k___f_l_a_g.html#ga1822f222fcc8050b8e133979035581b7">DOKAN_LOCK_FAIL_IMMEDIATELY</a>&#160;&#160;&#160;(1u &lt;&lt; 1)</td></tr>
 <tr class="memitem:ad16d5102348694bd0a9953958fdc885a" id="r_ad16d5102348694bd0a9953958fdc885a"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ad16d5102348694bd0a9953958fdc885a">DOKAN_MOUNT_POINT_INFO_V3_0_SIZE</a>&#160;&#160;&#160;40u</td></tr>
 <tr class="memitem:a1061f6dd3958cc4f68e56c04afa21430" id="r_a1061f6dd3958cc4f68e56c04afa21430"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a1061f6dd3958cc4f68e56c04afa21430">DOKAN_NEXT_MOUNT_POINT_INFO</a>(entry)</td></tr>
 <tr class="memdesc:a1061f6dd3958cc4f68e56c04afa21430"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance to the next <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a> entry in an arena returned by <a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
@@ -556,7 +562,7 @@ Functions</h2></td></tr>
 <div class="line">     ? NULL                                                      \</div>
 <div class="line">     : (<span class="keyword">const</span> <a class="code hl_struct" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">DOKAN_MOUNT_POINT_INFO</a> *)((<span class="keyword">const</span> UCHAR *)(entry) + \</div>
 <div class="line">                                        (entry)-&gt;NextEntryOffset))</div>
-<div class="ttc" id="astruct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o_html"><div class="ttname"><a href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">DOKAN_MOUNT_POINT_INFO</a></div><div class="ttdoc">Extensible active Dokan mount point entry returned by DokanGetMountPointList.</div><div class="ttdef"><b>Definition</b> dokan.h:1403</div></div>
+<div class="ttc" id="astruct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o_html"><div class="ttname"><a href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html">DOKAN_MOUNT_POINT_INFO</a></div><div class="ttdoc">Extensible active Dokan mount point entry returned by DokanGetMountPointList.</div><div class="ttdef"><b>Definition</b> dokan.h:1571</div></div>
 </div><!-- fragment -->
 <p>Advance to the next <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a> entry in an arena returned by <a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
@@ -611,6 +617,21 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Size, in bytes, of the Dokan 3.0.0 <a class="el" href="struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html" title="DOKAN_STREAM_DATA">DOKAN_STREAM_DATA</a> layout (32 bytes on 32-bit targets, 40 bytes on 64-bit targets). </p>
+
+</div>
+</div>
+<a id="a6de35abc898c62475288dba8c879c634" name="a6de35abc898c62475288dba8c879c634"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6de35abc898c62475288dba8c879c634">&#9670;&#160;</a></span>DOKAN_VOLUME_INFORMATION_V3_0_SIZE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_VOLUME_INFORMATION_V3_0_SIZE&#160;&#160;&#160;56u</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Size, in bytes, of the Dokan 3.0.0 <a class="el" href="struct_d_o_k_a_n___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n.html" title="DOKAN_VOLUME_INFORMATION">DOKAN_VOLUME_INFORMATION</a> layout (56 bytes on 32-bit targets, 64 bytes on 64-bit targets). </p>
 
 </div>
 </div>
@@ -732,6 +753,7 @@ Functions</h2></td></tr>
 
 <p>Callback used to add an entry in <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#ad36b0132d8ee5c01a3a7090d64b547b2" title="DOKAN_OPERATIONS::FindFiles">DOKAN_OPERATIONS::FindFiles</a> and <a class="el" href="struct_d_o_k_a_n___o_p_e_r_a_t_i_o_n_s.html#a7670c9a0a568ae534a69bc873e7dd58f" title="DOKAN_OPERATIONS::FindFilesWithPattern">DOKAN_OPERATIONS::FindFilesWithPattern</a> operations. </p>
 <p>Valid only while the enclosing <code>FindFiles</code> or <code>FindFilesWithPattern</code> callback is executing for <em class="arg">DokanFileInfo</em>; passing a <em class="arg">DokanFileInfo</em> after its callback returns (or with a fabricated non-zero <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a208f636fe8d4ddd3340e51985a08d564" title="DOKAN_FILE_INFO::DokanContext">DOKAN_FILE_INFO::DokanContext</a>) is undefined behavior. Once an entry error occurs on an active dispatch, it is latched and returned on subsequent calls during that dispatch, and overrides a <code>STATUS_SUCCESS</code>, <code>STATUS_MORE_ENTRIES</code>, <code>STATUS_NO_MEMORY</code>, or <code>STATUS_INSUFFICIENT_RESOURCES</code> return from the callback.</p>
+<p>Per the 3.0.0 caller contract, each submitted entry's <a class="el" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#a2419bed51e83a08b29acebbc2e312c65" title="DOKAN_FIND_DATA::FileName">DOKAN_FIND_DATA::FileName</a> (and any <code>ShortName</code> on the wire) must not contain <code>U+0000</code>, backslash (<code>U+005C</code>), <code>'/'</code>, or <code>'</code>:' (<code>"."</code> and <code>".."</code> remain valid whole <code>FileName</code> entries).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">FindData</td><td>Directory entry metadata to append (with <a class="el" href="struct_d_o_k_a_n___f_i_n_d___d_a_t_a.html#aae09a3e06fb7791b9288b1f047c3037d" title="DOKAN_FIND_DATA::StructSize">DOKAN_FIND_DATA::StructSize</a> initialized). </td></tr>

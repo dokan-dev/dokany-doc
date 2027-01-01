@@ -50,8 +50,8 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"index.html#autotoc_md2",
-"struct_f_i_l_e___b_o_t_h___d_i_r___i_n_f_o_r_m_a_t_i_o_n.html#aa660045ca3ac63ebdffad3966fc285f5"
+"group___dokan_notify.html#gad4abd0bd9bec1b93d62ed56b891932e3",
+"struct_f_i_l_e___a_l_l___i_n_f_o_r_m_a_t_i_o_n.html#ae7fb7202776ad6ea9bf9130d13b36a69"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

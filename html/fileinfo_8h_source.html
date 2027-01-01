@@ -688,76 +688,82 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('fileinfo_8h_so
 <div class="line"><a id="l01426" name="l01426"></a><span class="lineno"> 1426</span>#define SL_OPEN_TARGET_DIRECTORY 0x04</div>
 <div class="line"><a id="l01427" name="l01427"></a><span class="lineno"> 1427</span>#define SL_CASE_SENSITIVE 0x80</div>
 <div class="line"><a id="l01428" name="l01428"></a><span class="lineno"> 1428</span> </div>
-<div class="line"><a id="l01429" name="l01429"></a><span class="lineno"> 1429</span>#define ALIGN_DOWN(length, type) ((ULONG)(length) &amp; ~(sizeof(type) - 1))</div>
-<div class="line"><a id="l01430" name="l01430"></a><span class="lineno"> 1430</span> </div>
-<div class="line"><a id="l01431" name="l01431"></a><span class="lineno"> 1431</span>#define ALIGN_UP(length, type)                                                 \</div>
-<div class="line"><a id="l01432" name="l01432"></a><span class="lineno"> 1432</span>  (ALIGN_DOWN(((ULONG)(length) + sizeof(type) - 1), type))</div>
-<div class="line"><a id="l01433" name="l01433"></a><span class="lineno"> 1433</span> </div>
-<div class="line"><a id="l01434" name="l01434"></a><span class="lineno"> 1434</span>#define ALIGN_DOWN_POINTER(address, type)                                      \</div>
-<div class="line"><a id="l01435" name="l01435"></a><span class="lineno"> 1435</span>  ((PVOID)((ULONG_PTR)(address) &amp; ~((ULONG_PTR)sizeof(type) - 1)))</div>
+<div class="line"><a id="l01429" name="l01429"></a><span class="lineno"> 1429</span>// IRP_MJ_LOCK_CONTROL stack-location flags (matching WDK wdm.h). Note that</div>
+<div class="line"><a id="l01430" name="l01430"></a><span class="lineno"> 1430</span>// these bits are in the opposite order of DOKAN_LOCK_EXCLUSIVE (1u) and</div>
+<div class="line"><a id="l01431" name="l01431"></a><span class="lineno"> 1431</span>// DOKAN_LOCK_FAIL_IMMEDIATELY (2u).</div>
+<div class="line"><a id="l01432" name="l01432"></a><span class="lineno"> 1432</span>#define SL_FAIL_IMMEDIATELY 0x01</div>
+<div class="line"><a id="l01433" name="l01433"></a><span class="lineno"> 1433</span>#define SL_EXCLUSIVE_LOCK 0x02</div>
+<div class="line"><a id="l01434" name="l01434"></a><span class="lineno"> 1434</span> </div>
+<div class="line"><a id="l01435" name="l01435"></a><span class="lineno"> 1435</span>#define ALIGN_DOWN(length, type) ((ULONG)(length) &amp; ~(sizeof(type) - 1))</div>
 <div class="line"><a id="l01436" name="l01436"></a><span class="lineno"> 1436</span> </div>
-<div class="line"><a id="l01437" name="l01437"></a><span class="lineno"> 1437</span>#define ALIGN_UP_POINTER(address, type)                                        \</div>
-<div class="line"><a id="l01438" name="l01438"></a><span class="lineno"> 1438</span>  (ALIGN_DOWN_POINTER(((ULONG_PTR)(address) + sizeof(type) - 1), type))</div>
+<div class="line"><a id="l01437" name="l01437"></a><span class="lineno"> 1437</span>#define ALIGN_UP(length, type)                                                 \</div>
+<div class="line"><a id="l01438" name="l01438"></a><span class="lineno"> 1438</span>  (ALIGN_DOWN(((ULONG)(length) + sizeof(type) - 1), type))</div>
 <div class="line"><a id="l01439" name="l01439"></a><span class="lineno"> 1439</span> </div>
-<div class="line"><a id="l01440" name="l01440"></a><span class="lineno"> 1440</span>#define WordAlign(Val) (ALIGN_UP(Val, WORD))</div>
-<div class="line"><a id="l01441" name="l01441"></a><span class="lineno"> 1441</span> </div>
-<div class="line"><a id="l01442" name="l01442"></a><span class="lineno"> 1442</span>#define WordAlignPtr(Ptr) (ALIGN_UP_POINTER(Ptr, WORD))</div>
-<div class="line"><a id="l01443" name="l01443"></a><span class="lineno"> 1443</span> </div>
-<div class="line"><a id="l01444" name="l01444"></a><span class="lineno"> 1444</span>#define LongAlign(Val) (ALIGN_UP(Val, LONG))</div>
+<div class="line"><a id="l01440" name="l01440"></a><span class="lineno"> 1440</span>#define ALIGN_DOWN_POINTER(address, type)                                      \</div>
+<div class="line"><a id="l01441" name="l01441"></a><span class="lineno"> 1441</span>  ((PVOID)((ULONG_PTR)(address) &amp; ~((ULONG_PTR)sizeof(type) - 1)))</div>
+<div class="line"><a id="l01442" name="l01442"></a><span class="lineno"> 1442</span> </div>
+<div class="line"><a id="l01443" name="l01443"></a><span class="lineno"> 1443</span>#define ALIGN_UP_POINTER(address, type)                                        \</div>
+<div class="line"><a id="l01444" name="l01444"></a><span class="lineno"> 1444</span>  (ALIGN_DOWN_POINTER(((ULONG_PTR)(address) + sizeof(type) - 1), type))</div>
 <div class="line"><a id="l01445" name="l01445"></a><span class="lineno"> 1445</span> </div>
-<div class="line"><a id="l01446" name="l01446"></a><span class="lineno"> 1446</span>#define LongAlignPtr(Ptr) (ALIGN_UP_POINTER(Ptr, LONG))</div>
+<div class="line"><a id="l01446" name="l01446"></a><span class="lineno"> 1446</span>#define WordAlign(Val) (ALIGN_UP(Val, WORD))</div>
 <div class="line"><a id="l01447" name="l01447"></a><span class="lineno"> 1447</span> </div>
-<div class="line"><a id="l01448" name="l01448"></a><span class="lineno"> 1448</span>#define QuadAlign(Val) (ALIGN_UP(Val, ULONGLONG))</div>
+<div class="line"><a id="l01448" name="l01448"></a><span class="lineno"> 1448</span>#define WordAlignPtr(Ptr) (ALIGN_UP_POINTER(Ptr, WORD))</div>
 <div class="line"><a id="l01449" name="l01449"></a><span class="lineno"> 1449</span> </div>
-<div class="line"><a id="l01450" name="l01450"></a><span class="lineno"> 1450</span>#define QuadAlignPtr(Ptr) (ALIGN_UP_POINTER(Ptr, ULONGLONG))</div>
+<div class="line"><a id="l01450" name="l01450"></a><span class="lineno"> 1450</span>#define LongAlign(Val) (ALIGN_UP(Val, LONG))</div>
 <div class="line"><a id="l01451" name="l01451"></a><span class="lineno"> 1451</span> </div>
-<div class="line"><a id="l01452" name="l01452"></a><span class="lineno"> 1452</span>#define IsPtrQuadAligned(Ptr) (QuadAlignPtr(Ptr) == (PVOID)(Ptr))</div>
+<div class="line"><a id="l01452" name="l01452"></a><span class="lineno"> 1452</span>#define LongAlignPtr(Ptr) (ALIGN_UP_POINTER(Ptr, LONG))</div>
 <div class="line"><a id="l01453" name="l01453"></a><span class="lineno"> 1453</span> </div>
-<div class="line"><a id="l01454" name="l01454"></a><span class="lineno"> 1454</span>// Internal-only NT constants from wdm.h / ntifs.h (public callback constants</div>
-<div class="line"><a id="l01455" name="l01455"></a><span class="lineno"> 1455</span>// live in dokan/dokan.h).</div>
-<div class="line"><a id="l01456" name="l01456"></a><span class="lineno"> 1456</span>#ifndef FILE_VALID_OPTION_FLAGS</div>
-<div class="line"><a id="l01457" name="l01457"></a><span class="lineno"> 1457</span>#define FILE_VALID_OPTION_FLAGS 0x00ffffff</div>
-<div class="line"><a id="l01458" name="l01458"></a><span class="lineno"> 1458</span>#endif</div>
+<div class="line"><a id="l01454" name="l01454"></a><span class="lineno"> 1454</span>#define QuadAlign(Val) (ALIGN_UP(Val, ULONGLONG))</div>
+<div class="line"><a id="l01455" name="l01455"></a><span class="lineno"> 1455</span> </div>
+<div class="line"><a id="l01456" name="l01456"></a><span class="lineno"> 1456</span>#define QuadAlignPtr(Ptr) (ALIGN_UP_POINTER(Ptr, ULONGLONG))</div>
+<div class="line"><a id="l01457" name="l01457"></a><span class="lineno"> 1457</span> </div>
+<div class="line"><a id="l01458" name="l01458"></a><span class="lineno"> 1458</span>#define IsPtrQuadAligned(Ptr) (QuadAlignPtr(Ptr) == (PVOID)(Ptr))</div>
 <div class="line"><a id="l01459" name="l01459"></a><span class="lineno"> 1459</span> </div>
-<div class="line"><a id="l01460" name="l01460"></a><span class="lineno"> 1460</span>#ifndef FILE_SUPERSEDED</div>
-<div class="line"><a id="l01461" name="l01461"></a><span class="lineno"> 1461</span>#define FILE_SUPERSEDED 0x00000000</div>
-<div class="line"><a id="l01462" name="l01462"></a><span class="lineno"> 1462</span>#endif</div>
-<div class="line"><a id="l01463" name="l01463"></a><span class="lineno"> 1463</span>#ifndef FILE_OPENED</div>
-<div class="line"><a id="l01464" name="l01464"></a><span class="lineno"> 1464</span>#define FILE_OPENED 0x00000001</div>
-<div class="line"><a id="l01465" name="l01465"></a><span class="lineno"> 1465</span>#endif</div>
-<div class="line"><a id="l01466" name="l01466"></a><span class="lineno"> 1466</span>#ifndef FILE_CREATED</div>
-<div class="line"><a id="l01467" name="l01467"></a><span class="lineno"> 1467</span>#define FILE_CREATED 0x00000002</div>
+<div class="line"><a id="l01460" name="l01460"></a><span class="lineno"> 1460</span>// Internal-only NT constants from wdm.h / ntifs.h (public callback constants</div>
+<div class="line"><a id="l01461" name="l01461"></a><span class="lineno"> 1461</span>// live in dokan/dokan.h).</div>
+<div class="line"><a id="l01462" name="l01462"></a><span class="lineno"> 1462</span>#ifndef FILE_VALID_OPTION_FLAGS</div>
+<div class="line"><a id="l01463" name="l01463"></a><span class="lineno"> 1463</span>#define FILE_VALID_OPTION_FLAGS 0x00ffffff</div>
+<div class="line"><a id="l01464" name="l01464"></a><span class="lineno"> 1464</span>#endif</div>
+<div class="line"><a id="l01465" name="l01465"></a><span class="lineno"> 1465</span> </div>
+<div class="line"><a id="l01466" name="l01466"></a><span class="lineno"> 1466</span>#ifndef FILE_SUPERSEDED</div>
+<div class="line"><a id="l01467" name="l01467"></a><span class="lineno"> 1467</span>#define FILE_SUPERSEDED 0x00000000</div>
 <div class="line"><a id="l01468" name="l01468"></a><span class="lineno"> 1468</span>#endif</div>
-<div class="line"><a id="l01469" name="l01469"></a><span class="lineno"> 1469</span>#ifndef FILE_OVERWRITTEN</div>
-<div class="line"><a id="l01470" name="l01470"></a><span class="lineno"> 1470</span>#define FILE_OVERWRITTEN 0x00000003</div>
+<div class="line"><a id="l01469" name="l01469"></a><span class="lineno"> 1469</span>#ifndef FILE_OPENED</div>
+<div class="line"><a id="l01470" name="l01470"></a><span class="lineno"> 1470</span>#define FILE_OPENED 0x00000001</div>
 <div class="line"><a id="l01471" name="l01471"></a><span class="lineno"> 1471</span>#endif</div>
-<div class="line"><a id="l01472" name="l01472"></a><span class="lineno"> 1472</span>#ifndef FILE_EXISTS</div>
-<div class="line"><a id="l01473" name="l01473"></a><span class="lineno"> 1473</span>#define FILE_EXISTS 0x00000004</div>
+<div class="line"><a id="l01472" name="l01472"></a><span class="lineno"> 1472</span>#ifndef FILE_CREATED</div>
+<div class="line"><a id="l01473" name="l01473"></a><span class="lineno"> 1473</span>#define FILE_CREATED 0x00000002</div>
 <div class="line"><a id="l01474" name="l01474"></a><span class="lineno"> 1474</span>#endif</div>
-<div class="line"><a id="l01475" name="l01475"></a><span class="lineno"> 1475</span>#ifndef FILE_DOES_NOT_EXIST</div>
-<div class="line"><a id="l01476" name="l01476"></a><span class="lineno"> 1476</span>#define FILE_DOES_NOT_EXIST 0x00000005</div>
+<div class="line"><a id="l01475" name="l01475"></a><span class="lineno"> 1475</span>#ifndef FILE_OVERWRITTEN</div>
+<div class="line"><a id="l01476" name="l01476"></a><span class="lineno"> 1476</span>#define FILE_OVERWRITTEN 0x00000003</div>
 <div class="line"><a id="l01477" name="l01477"></a><span class="lineno"> 1477</span>#endif</div>
-<div class="line"><a id="l01478" name="l01478"></a><span class="lineno"> 1478</span> </div>
-<div class="line"><a id="l01479" name="l01479"></a><span class="lineno"> 1479</span>#ifndef FILE_WRITE_TO_END_OF_FILE</div>
-<div class="line"><a id="l01480" name="l01480"></a><span class="lineno"> 1480</span>#define FILE_WRITE_TO_END_OF_FILE 0xffffffff</div>
-<div class="line"><a id="l01481" name="l01481"></a><span class="lineno"> 1481</span>#endif</div>
-<div class="line"><a id="l01482" name="l01482"></a><span class="lineno"> 1482</span>#ifndef FILE_USE_FILE_POINTER_POSITION</div>
-<div class="line"><a id="l01483" name="l01483"></a><span class="lineno"> 1483</span>#define FILE_USE_FILE_POINTER_POSITION 0xfffffffe</div>
-<div class="line"><a id="l01484" name="l01484"></a><span class="lineno"> 1484</span>#endif</div>
-<div class="line"><a id="l01485" name="l01485"></a><span class="lineno"> 1485</span> </div>
-<div class="line"><a id="l01486" name="l01486"></a><span class="lineno"> 1486</span>#ifndef FILE_NOTIFY_CHANGE_EA</div>
-<div class="line"><a id="l01487" name="l01487"></a><span class="lineno"> 1487</span>#define FILE_NOTIFY_CHANGE_EA 0x00000080</div>
-<div class="line"><a id="l01488" name="l01488"></a><span class="lineno"> 1488</span>#endif</div>
-<div class="line"><a id="l01489" name="l01489"></a><span class="lineno"> 1489</span></div>
-<div class="foldopen" id="foldopen01494" data-start="{" data-end="};">
-<div class="line"><a id="l01494" name="l01494"></a><span class="lineno"><a class="line" href="struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html"> 1494</a></span>typedef struct _UNICODE_STRING {</div>
-<div class="line"><a id="l01498" name="l01498"></a><span class="lineno"><a class="line" href="struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html#ac5f9996f13fbe45ff21d5ff13116b8eb"> 1498</a></span>  USHORT Length;</div>
-<div class="line"><a id="l01502" name="l01502"></a><span class="lineno"><a class="line" href="struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html#a2727a9ad0a4bc1a8357d1455600bc084"> 1502</a></span>  USHORT MaximumLength;</div>
-<div class="line"><a id="l01506" name="l01506"></a><span class="lineno"><a class="line" href="struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html#ab2e407b9fc1cf50078c2cde979e0057f"> 1506</a></span>  PWSTR Buffer;</div>
-<div class="line"><a id="l01507" name="l01507"></a><span class="lineno"> 1507</span>} UNICODE_STRING, *PUNICODE_STRING;</div>
+<div class="line"><a id="l01478" name="l01478"></a><span class="lineno"> 1478</span>#ifndef FILE_EXISTS</div>
+<div class="line"><a id="l01479" name="l01479"></a><span class="lineno"> 1479</span>#define FILE_EXISTS 0x00000004</div>
+<div class="line"><a id="l01480" name="l01480"></a><span class="lineno"> 1480</span>#endif</div>
+<div class="line"><a id="l01481" name="l01481"></a><span class="lineno"> 1481</span>#ifndef FILE_DOES_NOT_EXIST</div>
+<div class="line"><a id="l01482" name="l01482"></a><span class="lineno"> 1482</span>#define FILE_DOES_NOT_EXIST 0x00000005</div>
+<div class="line"><a id="l01483" name="l01483"></a><span class="lineno"> 1483</span>#endif</div>
+<div class="line"><a id="l01484" name="l01484"></a><span class="lineno"> 1484</span> </div>
+<div class="line"><a id="l01485" name="l01485"></a><span class="lineno"> 1485</span>#ifndef FILE_WRITE_TO_END_OF_FILE</div>
+<div class="line"><a id="l01486" name="l01486"></a><span class="lineno"> 1486</span>#define FILE_WRITE_TO_END_OF_FILE 0xffffffff</div>
+<div class="line"><a id="l01487" name="l01487"></a><span class="lineno"> 1487</span>#endif</div>
+<div class="line"><a id="l01488" name="l01488"></a><span class="lineno"> 1488</span>#ifndef FILE_USE_FILE_POINTER_POSITION</div>
+<div class="line"><a id="l01489" name="l01489"></a><span class="lineno"> 1489</span>#define FILE_USE_FILE_POINTER_POSITION 0xfffffffe</div>
+<div class="line"><a id="l01490" name="l01490"></a><span class="lineno"> 1490</span>#endif</div>
+<div class="line"><a id="l01491" name="l01491"></a><span class="lineno"> 1491</span> </div>
+<div class="line"><a id="l01492" name="l01492"></a><span class="lineno"> 1492</span>#ifndef FILE_NOTIFY_CHANGE_EA</div>
+<div class="line"><a id="l01493" name="l01493"></a><span class="lineno"> 1493</span>#define FILE_NOTIFY_CHANGE_EA 0x00000080</div>
+<div class="line"><a id="l01494" name="l01494"></a><span class="lineno"> 1494</span>#endif</div>
+<div class="line"><a id="l01495" name="l01495"></a><span class="lineno"> 1495</span></div>
+<div class="foldopen" id="foldopen01500" data-start="{" data-end="};">
+<div class="line"><a id="l01500" name="l01500"></a><span class="lineno"><a class="line" href="struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html"> 1500</a></span>typedef struct _UNICODE_STRING {</div>
+<div class="line"><a id="l01504" name="l01504"></a><span class="lineno"><a class="line" href="struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html#ac5f9996f13fbe45ff21d5ff13116b8eb"> 1504</a></span>  USHORT Length;</div>
+<div class="line"><a id="l01508" name="l01508"></a><span class="lineno"><a class="line" href="struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html#a2727a9ad0a4bc1a8357d1455600bc084"> 1508</a></span>  USHORT MaximumLength;</div>
+<div class="line"><a id="l01512" name="l01512"></a><span class="lineno"><a class="line" href="struct_u_n_i_c_o_d_e___s_t_r_i_n_g.html#ab2e407b9fc1cf50078c2cde979e0057f"> 1512</a></span>  PWSTR Buffer;</div>
+<div class="line"><a id="l01513" name="l01513"></a><span class="lineno"> 1513</span>} UNICODE_STRING, *PUNICODE_STRING;</div>
 </div>
-<div class="line"><a id="l01508" name="l01508"></a><span class="lineno"> 1508</span> </div>
-<div class="line"><a id="l01509" name="l01509"></a><span class="lineno"> 1509</span>#endif // FILEINFO_H_</div>
+<div class="line"><a id="l01514" name="l01514"></a><span class="lineno"> 1514</span> </div>
+<div class="line"><a id="l01515" name="l01515"></a><span class="lineno"> 1515</span>#endif // FILEINFO_H_</div>
 <div class="ttc" id="astruct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n_html"><div class="ttname"><a href="struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html">DOKAN_NT_FILE_STANDARD_LINK_INFORMATION</a></div><div class="ttdoc">Private wire layout matching WDK FILE_STANDARD_LINK_INFORMATION.</div><div class="ttdef"><b>Definition</b> fileinfo.h:345</div></div>
 <div class="ttc" id="astruct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n_html_a3bca4660ede6372918a3ea781fea0a69"><div class="ttname"><a href="struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html#a3bca4660ede6372918a3ea781fea0a69">DOKAN_NT_FILE_STANDARD_LINK_INFORMATION::DeletePending</a></div><div class="ttdeci">BOOLEAN DeletePending</div><div class="ttdef"><b>Definition</b> fileinfo.h:357</div></div>
 <div class="ttc" id="astruct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n_html_a990931ec6c08f37fc0628b6cc3fa9df1"><div class="ttname"><a href="struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html#a990931ec6c08f37fc0628b6cc3fa9df1">DOKAN_NT_FILE_STANDARD_LINK_INFORMATION::TotalNumberOfLinks</a></div><div class="ttdeci">ULONG TotalNumberOfLinks</div><div class="ttdef"><b>Definition</b> fileinfo.h:353</div></div>

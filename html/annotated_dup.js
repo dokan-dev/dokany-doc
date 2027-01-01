@@ -18,6 +18,7 @@ var annotated_dup =
     [ "PDOKAN_OPTIONS", "struct_d_o_k_a_n___o_p_t_i_o_n_s.html", "struct_d_o_k_a_n___o_p_t_i_o_n_s" ],
     [ "PDOKAN_STREAM_DATA", "struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a.html", "struct_d_o_k_a_n___s_t_r_e_a_m___d_a_t_a" ],
     [ "PDOKAN_UNICODE_STRING", "struct_d_o_k_a_n___u_n_i_c_o_d_e___s_t_r_i_n_g.html", "struct_d_o_k_a_n___u_n_i_c_o_d_e___s_t_r_i_n_g" ],
+    [ "PDOKAN_VOLUME_INFORMATION", "struct_d_o_k_a_n___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n.html", "struct_d_o_k_a_n___v_o_l_u_m_e___i_n_f_o_r_m_a_t_i_o_n" ],
     [ "PDOKAN_WRITE_RESULT", "struct_d_o_k_a_n___w_r_i_t_e___r_e_s_u_l_t.html", "struct_d_o_k_a_n___w_r_i_t_e___r_e_s_u_l_t" ],
     [ "PFILE_ACCESS_INFORMATION", "struct_f_i_l_e___a_c_c_e_s_s___i_n_f_o_r_m_a_t_i_o_n.html", "struct_f_i_l_e___a_c_c_e_s_s___i_n_f_o_r_m_a_t_i_o_n" ],
     [ "PFILE_ALIGNMENT_INFORMATION", "struct_f_i_l_e___a_l_i_g_n_m_e_n_t___i_n_f_o_r_m_a_t_i_o_n.html", "struct_f_i_l_e___a_l_i_g_n_m_e_n_t___i_n_f_o_r_m_a_t_i_o_n" ],
