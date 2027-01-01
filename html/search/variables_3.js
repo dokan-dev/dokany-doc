@@ -6,5 +6,5 @@ var searchData=
   ['devicename_3',['DeviceName',['../struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html#a25b00c86e57f02e4684e2281ab6d3d18',1,'DOKAN_MOUNT_POINT_INFO']]],
   ['directory_4',['Directory',['../struct_f_i_l_e___s_t_a_n_d_a_r_d___i_n_f_o_r_m_a_t_i_o_n.html#aa5a99d2c4c8a1267a2372e46a0579d36',1,'FILE_STANDARD_INFORMATION::Directory'],['../struct_d_o_k_a_n___n_t___f_i_l_e___s_t_a_n_d_a_r_d___l_i_n_k___i_n_f_o_r_m_a_t_i_o_n.html#ae2d85bd9d939471a5788776358065cf4',1,'DOKAN_NT_FILE_STANDARD_LINK_INFORMATION::Directory']]],
   ['dokancontext_5',['DokanContext',['../struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a208f636fe8d4ddd3340e51985a08d564',1,'DOKAN_FILE_INFO']]],
-  ['dokanoptions_6',['DokanOptions',['../struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a828c70044de9d74b50bcbfcff5e80ca7',1,'DOKAN_FILE_INFO']]]
+  ['dokanoptions_6',['DokanOptions',['../struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html#a3f8332ff476355ab3e49000dcdab78e6',1,'DOKAN_FILE_INFO']]]
 ];

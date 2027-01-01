@@ -7,6 +7,7 @@ var topics =
     [ "DOKAN_LOG_LEVEL", "group___d_o_k_a_n___l_o_g___l_e_v_e_l.html", "group___d_o_k_a_n___l_o_g___l_e_v_e_l" ],
     [ "DOKAN_INIT_FLAG", "group___d_o_k_a_n___i_n_i_t___f_l_a_g.html", "group___d_o_k_a_n___i_n_i_t___f_l_a_g" ],
     [ "DOKAN_FILE_SYSTEM_TYPE", "group___d_o_k_a_n___f_i_l_e___s_y_s_t_e_m___t_y_p_e.html", "group___d_o_k_a_n___f_i_l_e___s_y_s_t_e_m___t_y_p_e" ],
+    [ "DOKAN_FILE_INFO_FLAG", "group___d_o_k_a_n___f_i_l_e___i_n_f_o___f_l_a_g.html", "group___d_o_k_a_n___f_i_l_e___i_n_f_o___f_l_a_g" ],
     [ "DOKAN_FIND", "group___d_o_k_a_n___f_i_n_d.html", "group___d_o_k_a_n___f_i_n_d" ],
     [ "DokanMainResult", "group___dokan_main_result.html", "group___dokan_main_result" ]
 ];

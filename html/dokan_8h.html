@@ -247,6 +247,11 @@ Macros</h2></td></tr>
 <tr class="memdesc:a1061f6dd3958cc4f68e56c04afa21430"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance to the next <a class="el" href="struct_d_o_k_a_n___m_o_u_n_t___p_o_i_n_t___i_n_f_o.html" title="DOKAN_MOUNT_POINT_INFO">DOKAN_MOUNT_POINT_INFO</a> entry in an arena returned by <a class="el" href="group___dokan.html#gad6dece82b5af1dcb9091f35c2f605e1f" title="DokanGetMountPointList">DokanGetMountPointList</a>.  <br /></td></tr>
 <tr class="memitem:abf1e533cdcd494776d7bb69b82b49c8e" id="r_abf1e533cdcd494776d7bb69b82b49c8e"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#abf1e533cdcd494776d7bb69b82b49c8e">DOKAN_INIT_OPTIONS_V3_0_SIZE</a>&#160;&#160;&#160;16u</td></tr>
 <tr class="memitem:a27589f41bf45337dcf35d32dca06f9ec" id="r_a27589f41bf45337dcf35d32dca06f9ec"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a27589f41bf45337dcf35d32dca06f9ec">DOKAN_OPTIONS_V3_0_SIZE</a>&#160;&#160;&#160;88u</td></tr>
+<tr class="memitem:ga096cef33e763aac45906b627b6cd749d" id="r_ga096cef33e763aac45906b627b6cd749d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___f_i_l_e___i_n_f_o___f_l_a_g.html#ga096cef33e763aac45906b627b6cd749d">DOKAN_FILE_INFO_FLAG_OPEN_CANCELLED</a>&#160;&#160;&#160;(1u &lt;&lt; 0)</td></tr>
+<tr class="memitem:ga539cf69fb83285e85df61bd12b4e4050" id="r_ga539cf69fb83285e85df61bd12b4e4050"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___f_i_l_e___i_n_f_o___f_l_a_g.html#ga539cf69fb83285e85df61bd12b4e4050">DOKAN_FILE_INFO_FLAG_CHILD_PROBE</a>&#160;&#160;&#160;(1u &lt;&lt; 1)</td></tr>
+<tr class="memitem:ga4c6b9816cee1a982078b58fd3c492b29" id="r_ga4c6b9816cee1a982078b58fd3c492b29"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___f_i_l_e___i_n_f_o___f_l_a_g.html#ga4c6b9816cee1a982078b58fd3c492b29">DOKAN_FILE_INFO_FLAG_NESTED</a>&#160;&#160;&#160;(1u &lt;&lt; 2)</td></tr>
+<tr class="memitem:gaf1cabcc45d8313106f9dc31f367590a2" id="r_gaf1cabcc45d8313106f9dc31f367590a2"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___f_i_l_e___i_n_f_o___f_l_a_g.html#gaf1cabcc45d8313106f9dc31f367590a2">DOKAN_FILE_INFO_FLAG_HANDLE_DELETE_ON_CLOSE</a>&#160;&#160;&#160;(1u &lt;&lt; 3)</td></tr>
+<tr class="memitem:ace2124da260f734be3fa0453744a8f99" id="r_ace2124da260f734be3fa0453744a8f99"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ace2124da260f734be3fa0453744a8f99">DOKAN_FILE_INFO_V3_0_SIZE</a>&#160;&#160;&#160;56u</td></tr>
 <tr class="memitem:a8b63d74a624628be52153ee17ed3528d" id="r_a8b63d74a624628be52153ee17ed3528d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8b63d74a624628be52153ee17ed3528d">DOKAN_ALLOCATION_SIZE_ZERO</a>&#160;&#160;&#160;(-(LONGLONG)1)</td></tr>
 <tr class="memitem:ga0640a22207db87d770e79cdb651e796d" id="r_ga0640a22207db87d770e79cdb651e796d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___f_i_n_d.html#ga0640a22207db87d770e79cdb651e796d">DOKAN_FIND_RESTART_SCAN</a>&#160;&#160;&#160;0x00000001</td></tr>
 <tr class="memitem:gaa48004c1035809a0f6a41f3ce20f6245" id="r_gaa48004c1035809a0f6a41f3ce20f6245"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="group___d_o_k_a_n___f_i_n_d.html#gaa48004c1035809a0f6a41f3ce20f6245">DOKAN_FIND_SINGLE_ENTRY</a>&#160;&#160;&#160;0x00000002</td></tr>
@@ -359,6 +364,21 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Change calling convention to standard call </p>
+
+</div>
+</div>
+<a id="ace2124da260f734be3fa0453744a8f99" name="ace2124da260f734be3fa0453744a8f99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace2124da260f734be3fa0453744a8f99">&#9670;&#160;</a></span>DOKAN_FILE_INFO_V3_0_SIZE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DOKAN_FILE_INFO_V3_0_SIZE&#160;&#160;&#160;56u</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Size, in bytes, of the Dokan 3.0.0 <a class="el" href="struct_d_o_k_a_n___f_i_l_e___i_n_f_o.html" title="DOKAN_FILE_INFO">DOKAN_FILE_INFO</a> layout (56 bytes on 32-bit targets, 64 bytes on 64-bit targets). </p>
 
 </div>
 </div>
